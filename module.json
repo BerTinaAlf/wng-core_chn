@@ -1,0 +1,36 @@
+{
+  "id": "wng-core_chn",
+  "title": "Translation: 中文 [怒火与荣耀核心规则]",
+  "description": "为《怒火与荣耀》官方核心规则资料包提供简体中文翻译。中文来源为青甘甬宁战棋俱乐部《怒火与荣耀2E总规则》0.2 版。",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": ["scripts/init.js"],
+  "languages": [
+    {
+      "lang": "cn",
+      "name": "中文",
+      "path": "lang/cn.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      { "id": "wrath-and-glory", "type": "system" }
+    ],
+    "requires": [
+      {
+        "id": "babele",
+        "type": "module",
+        "compatibility": { "minimum": "2.9.1" }
+      },
+      {
+        "id": "wng-core",
+        "type": "module",
+        "compatibility": { "minimum": "7.0.1", "verified": "7.0.1" }
+      }
+    ]
+  }
+}

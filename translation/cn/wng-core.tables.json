@@ -1,0 +1,1241 @@
+{
+  "label": "随机表（核心规则）",
+  "folders": {
+    "Mutations": "变异",
+    "Character Creation": "角色创建",
+    "Distinguishing Features": "显著特征",
+    "Discipline Exchange": "学派兑换"
+  },
+  "entries": {
+    "0BFiT0d78Yf0337m": {
+      "name": "幻象",
+      "results": {
+        "55rRg5TnuHMHq1iP": {
+          "description": "<b>黑暗未来</b>：你窥见前方的未来，其中充满恐怖。幻象结束后，你被挥之不去的死亡宿命感笼罩，本场游戏中你的怒火池 −1。"
+        },
+        "fYBDwgrnsyeiD00f": {
+          "description": "<b>虚假预言</b>：你看见一个可能的未来，预示着你与盟友将遭遇灭顶之灾，且你无力阻止。命运似乎已然注定。你的下一次检定难度值 +1。"
+        },
+        "8Oj8JLHi5szsVDKd": {
+          "description": "<b>真实预言</b>：你看见一个可能的未来，预示着你与盟友将遭遇灭顶之灾。然而，命运之线揭示的信息足以规避这场灾难。你的下一次检定获得 +1 奖励骰。该幻象可能完全虚假，也可能精准得令人不安。"
+        },
+        "k2VKDtajCIhE8phA": {
+          "description": "<b>异界幻象</b>：你体验到一段直接取自亚空间核心的幻象。每次遭遇此幻象时，必须进行一次难度值 9 的腐化检定。"
+        }
+      }
+    },
+    "3em92lYdfoirWisY": {
+      "name": "重创",
+      "results": {
+        "E8XXS57eWaopt4Ux": {
+          "description": "<p>结果：手效果：你遭受严重手部损伤，该手彻底无法使用。掷[[1d6]]：1-3 为左手受损；4-6 为右手受损。若双手尽失，将无法握持任何武器或类似装备。</p>"
+        },
+        "THHDmT2ZfCldTt36": {
+          "description": "<p>结果：手臂效果：你遭受严重手臂损伤。掷[[1d6]]：1-3 为左臂受损；4-6 为右臂受损。若双臂尽失，将无法握持任何武器或类似装备。</p>"
+        },
+        "S95NitaAGWKUA2AV": {
+          "description": "<p>结果：脚效果：你遭受严重脚部损伤。掷[[1d6]]：1-3 为左脚受损；4-6 为右脚受损。若双脚尽失，将无法行走、奔跑或冲刺，仅能爬行（Crawl，详见第180页）。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#crawling]{Crawl}</p>"
+        },
+        "fduYVAnJQsf2aMVZ": {
+          "description": "<p>结果：腿效果：你遭受严重腿部损伤。掷[[1d6]]：1-3 为左腿受损；4-6 为右腿受损。若双腿尽失，将无法行走、奔跑或冲刺，仅能爬行（Crawl，详见第180页）</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#crawling]{Crawl}</p>"
+        },
+        "Q5EbtWzjjnk9RRKJ": {
+          "description": "<b>结果</b>：躯干<br><b>效果</b>：你遭受严重内脏损伤，累及心脏、肺或肝脏等器官。所有基于坚韧（Toughness）的检定难度提升，至少+1 难度等级（DN）惩罚"
+        },
+        "7goAUmqB6GI4hxBI": {
+          "description": "<p>结果：眼睛效果：一只眼睛彻底损坏无法修复。单眼受损会使所有需要视觉的检定承受惩罚，例如+2 DN。掷[[1d6]]：1-3 为左眼受损；4-6 为右眼受损。若双眼尽失，将陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Z60kXcB9yrxH4yVg]{失明}（Blinded，详见第199 页）状态</p>"
+        }
+      }
+    },
+    "5jY4Qiah2VaLmBVT": {
+      "name": "轻度变异",
+      "results": {
+        "20shkDX85r4OIs7R": {
+          "name": "畸形"
+        },
+        "jLNGu4z4oeJV02Zg": {
+          "name": "怪诞"
+        },
+        "GIOEDG71h34IKw8I": {
+          "name": "兽皮"
+        },
+        "IqcUsxEtxcLI3sfM": {
+          "name": "蛮力"
+        },
+        "khaOeahAnhMS10PJ": {
+          "name": "角、棘、牙、爪"
+        },
+        "987nnONwtmFGNzau": {
+          "name": "腐蚀瘴气"
+        },
+        "kDKVjQ2BROs5ND2M": {
+          "name": "毒血"
+        },
+        "JGhEtDCDbDScR2fz": {
+          "name": "重度变异"
+        }
+      }
+    },
+    "6HL2Kly8VEkXaGwN": {
+      "name": "隐性变异",
+      "results": {
+        "qyY4rvUI2qp44I26": {
+          "name": "红眼之兆"
+        },
+        "c9BUCYEMuLhPKEKd": {
+          "name": "奥瑞利安之声"
+        },
+        "t633E6qyGp9ICQOL": {
+          "name": "活影"
+        },
+        "2uM7zHRNUNnwLePY": {
+          "name": "薄纱之肤"
+        },
+        "pjVbfllJNHaly36s": {
+          "name": "幻象"
+        },
+        "HcsGAm2kQ4N8YO26": {
+          "name": "回响"
+        },
+        "2AJUmJQhd3OsTgoV": {
+          "name": "枯魂"
+        },
+        "BY4xHOiE75rhTNeI": {
+          "name": "萌芽"
+        },
+        "3M2cQQipmz1ooaUv": {
+          "name": "轻度变异"
+        }
+      }
+    },
+    "6oUgyURFuYtbKnj2": {
+      "name": "显著特征",
+      "results": {
+        "GXUfI8f4yqmpuaaj": {
+          "name": "显著特征（义体）"
+        },
+        "V6vyQ2cXjCluIU9j": {
+          "name": "显著特征（改造）"
+        },
+        "v6ZWXy1gRld1AfE2": {
+          "name": "显著特征（说话方式）"
+        },
+        "dbGID2l59h5Qge9V": {
+          "name": "显著特征（习惯）"
+        },
+        "JvaDDcxNvAZsbCkA": {
+          "name": "显著特征（小动作）"
+        },
+        "sz5pkNdAwa0cLZvs": {
+          "name": "显著特征（细节）"
+        }
+      }
+    },
+    "6p1cD3OiG8ksl7vv": {
+      "name": "暴击表",
+      "results": {
+        "0FF7zmTrUIdeBkBz": {
+          "description": "<p>爆头：精准射击撕裂对手颅骨，骨与脑浆飞溅，敌人踉跄失神。效果：目标承受+[[1d3]] 承伤值，陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}（Staggered）状态。强化：每消耗1 荣耀点，额外+1 承伤值。</p>"
+        },
+        "XdPZWiW73GF2fkPO": {
+          "description": "<p>残暴破裂：血肉模糊、骨骼碎裂、脏器破裂，敌人在剧痛中休整。效果：目标承受+[[1d3]] 承伤值，陷入妨碍（Hindered）(1)状态。强化：每消耗1 荣耀点，额外+1 承伤值。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{Hindered (1)}</p>"
+        },
+        "K8c6Op8ETt6yHEBh": {
+          "description": "<p>凶暴撕裂：攻击将敌人血肉撕成碎条，使其暴露在攻击下。效果：目标承受+[[1d3]] 承伤值，陷入脆弱（Vulnerable）(2)状态。强化：每消耗1 荣耀点，额外+1 承伤值。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.d902T2RTJxj2qmou]{Vulnerable (2)}</p>"
+        },
+        "kTUtuTBrCG3QFO4Z": {
+          "description": "<b>无情打击</b>：重击夺走敌人肺部的空气，粉碎内脏。效果：目标承受1 点致命伤（Mortal Wound）。强化：每消耗1 荣耀点，额外+1 致命承伤。"
+        },
+        "Kwx8fj5StUl3EkWF": {
+          "description": "<b>野蛮突袭</b>：突袭将敌人蹂躏成一团烂肉，以暴力劈砍、灼烧、击碎或撕裂。效果：目标承受1 点致命承伤。若存活，立即获得一次濒死损伤（Memorable Injury）。强化：每消耗1 荣耀点，额外+1 致命承伤。"
+        },
+        "EWEnIYyHdyiR2zTU": {
+          "description": "<p>恶毒肢解：此击之怒引发剧痛，将敌人肢体解剖成血腥惨状。效果：目标承受+[[1d3]] 致命承伤。每消耗1 荣耀点，额外+1 致命承伤。</p>"
+        },
+        "LDp34HFtbGUntqIb": {
+          "description": "<p>内脏重击：鲜血喷涌满地，战场成为血腥景象。效果：目标承受1 点致命承伤。所有与目标交战的角色需通过敏捷检定（DN 3），否则@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}（Prone）。强化：每消耗1 荣耀点，目标额外+1 致命承伤，并可选择以下一项：• 目标倒地（Prone）• 目标承受2 点震慑（Shock）</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>"
+        },
+        "xcr2IUOT9U17LcKA": {
+          "description": "<p>屠戮猛攻：雷霆一击将目标击飞，碎裂肋骨刺穿脏器，鲜血喷涌，敌人痛苦扭动。效果：目标承受[[1d3 + 1]] 致命承伤，并被击倒（Prone）。强化：每消耗1 荣耀点，额外+1 承伤值。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>"
+        },
+        "UeXF3Fm0f2VdvVtR": {
+          "description": "<p>压制突击：眩晕重击将敌人击退，感官因暴力冲击而模糊。效果：目标承受[[1d6]] 震慑，陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}（Staggered）状态。强化：每消耗1 荣耀点，额外+2 震慑。</p>"
+        },
+        "fj5DQxvABqfhuJo0": {
+          "description": "<p>猩红灰烬：攻击灼烧敌人，将血肉熔为焦黑残痕，使其在燃烧狂怒中挣扎。效果：目标承受[[1d3 + 1]] 承伤值，陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}（On Fire）状态。每消耗1 荣耀点，额外+1 承伤值。</p>"
+        },
+        "zBj7fjptYjZEGUWG": {
+          "description": "<p>碎骨冲击：致残重击粉碎敌人躯体，四肢与肋骨化为骨折裂片。效果：目标承受1d3+1 承伤值。强化：目标陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.o0KWgke6XXhvt6I2]{束缚}（Restrained）状态；每消耗1 荣耀点，额外+1 承伤值。</p>"
+        },
+        "fiyIFT0tm9LSglkV": {
+          "description": "<p>难言屠戮：真正惨烈的一击，展现可怖武艺。血泉从伤口喷涌，肢体残骸散落战场。效果：目标承受[[1d3 + 3]] 致命承伤。强化：每消耗1 荣耀点，额外+1 致命承伤</p>"
+        },
+        "aCpyGh11HEnRd4BP": {
+          "description": "<p>骇人殉爆：不幸击中敌人易爆的战争装备，连锁爆炸将其身躯撕为血红迷雾。效果：目标承受[[1d6]] 承伤值。若携带爆炸物（如手雷/弹药），则引爆并造成1d3 致命承伤。暴击表（CRITICALHITTABLE）暴击名称（CriticalHit）强化：每消耗1 荣耀点，可选择以下一项：• 暴击影响10 米内额外1 个目标• 所有目标额外+1 承伤值</p>"
+        },
+        "6rzYFTyoUULBAi98": {
+          "description": "<b>血腥截肢</b>：敌人肢体被极端暴力切除，身躯划出猩红弧线。效果：目标承受1 点致命承伤，1 条肢体被摧毁。掷1d6：偶数结果由玩家选择肢体；奇数结果由GM 选择。强化：每消耗1 荣耀点，额外+1 致命承伤。"
+        }
+      }
+    },
+    "7LR1oOovQa0iqcJu": {
+      "name": "亚空间灾厄",
+      "results": {
+        "DFicVDaLGMAIHVg3": {
+          "description": "<b>光影摇曳</b>：所有光源在一瞬间闪烁后彻底熄灭。"
+        },
+        "FTafMKGYe21W44tU": {
+          "description": "<p>严霜骤降：温度瞬间下降20 度，你周围25 米内的所有表面都覆盖上一层薄霜，温度会在1 分钟内恢复正常。该霜区视为@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW]{困难地形}，任何在霜区触发异变的角色会直接@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}。</p>"
+        },
+        "f1fTNcJYjgPpFqgY": {
+          "description": "<b>翻涌迷雾</b>：湿冷的雾气从地面翻涌而出，笼罩你周围25 米范围。雾气会遮蔽视野、扭曲声响并产生诡异回声，持续1 轮。在雾中进行的所有依赖视觉或听觉的检定，难度等级+ 2。"
+        },
+        "ScJJddSBMRia7brR": {
+          "description": "<p>黑暗私语：你周围25 米内的所有光源尽数黯淡，阴影浓稠地蔓延开来。邪恶的低语四处回荡，所有能听见的角色必须进行一次难度3 的腐化检定，检定失败者将进入脆弱（2）状态，持续1 轮。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.d902T2RTJxj2qmou]{Vulnerable [2]}</p>"
+        },
+        "Sk7asGH8vWyTfjpc": {
+          "description": "<b>亚空间幽影</b>：约1 分钟内，你周围25 米范围内，诡异生物的灵体虚影不断闪现又消散。这些幽影动作怪异，能径直穿过物体与活物，仿佛对现实世界毫无察觉。所有动物会立刻逃离该区域，所有目击幽影的智慧生物必须进行一次难度3 的恐惧检定。"
+        },
+        "Z0HQVt5IQCpIZuBF": {
+          "description": "<b>殉道者之泪</b>：你周围100 米内的所有画作、雕像或同类造像开始淌血；若范围内无此类事物，墙壁或同类表面便会渗血。流血效果持续1 分钟。所有目击此事件的智慧生物必须进行一次难度3 的恐惧检定。"
+        },
+        "KQ5842mNeZ63CkPP": {
+          "description": "<p>邪异合唱：邪恶的合唱或是低沉的狞笑在你与周围角色的身边盘旋。你周围25 米内的所有智慧生物必须进行一次难度3 的意志力检定，检定失败者将进入妨碍(1) 状态，持续1 轮。同时GM 获得1 点毁灭值。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{Hindered (1)}</p>"
+        },
+        "gX5BYDpjJaIPL3z5": {
+          "description": "<p>窥伺之影：被某种存在暗中注视的强烈偏执感，席卷了你与周围20 米内的所有角色。小型生物与动物会因恐惧蜷缩起来，智慧生物则必须进行一次难度4 的意志力检定；检定失败者会无法控制地反复质疑自己的所有行动，进入妨碍(2) 状态，效果持续至本战役结束。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{Hindered (2)}</p>"
+        },
+        "HaLmxv92G66NcTy0": {
+          "description": "<b>腐朽瘴气</b>：你周围25 米的地面散发出腐肉烂尸的恶臭。范围内的所有生物，哪怕是佩戴了科技呼吸装置的角色，都必须进行一次难度3 的坚韧检定，检定失败者受到1 点精神震慑伤害。"
+        },
+        "ffZ7UXsWkGV4Xg0H": {
+          "description": "<p>女妖尖啸：一声堪比音爆的恐怖咆哮撕裂空气。你周围25 米内的小型动物（昆虫、啮齿动物、鸟类等）会瞬间死亡，其他所有生物受到[[1d3]] 点精神震慑伤害，且必须进行一次难度3 的坚韧检定，检定失败者进入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}状态。</p>"
+        },
+        "0rbMIK8fwJjaklGH": {
+          "description": "<b>反常嗜杀</b>：你周围15 米内的所有生物都会耳鸣不止，口中泛起铁锈的腥苦。在接下来的1 轮中，他们进行的所有近战攻击获得+ 1 额外伤害骰。"
+        },
+        "GoMMiGCMbRfTegGq": {
+          "description": "<p>大地怒颤：你周围50 米的地面突发一场短暂的剧烈地震。震动不会造成实质破坏，但范围内所有角色必须进行一次难度3 的敏捷检定，检定失败者会被震倒在地，并受到1 点精神震慑伤害。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>"
+        },
+        "AD8VlPOgQBXULj0L": {
+          "description": "<p>生命抽取：一股麻木的寒意从你身上席卷而出，榨取着周遭生灵的生命本源。你周围25 米内的所有活物立刻受到[[1d3]] 点精神震慑伤害，所有小型生命（植物、鸟类、昆虫等）直接枯萎死亡。</p>"
+        },
+        "N9HtCktaeAlNk2tw": {
+          "description": "<p>万相幻视：令人作呕的嗡鸣环绕着你，淹没了所有话语，这嗡鸣直抵心智。你周围10 米内所有带有[灵能者]关键词的生物，必须进行一次难度4 的智力检定。检定失败者进入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}状态，并受到[[1d3]] 点精神震慑伤害；检定成功者获得1 点怒火值。</p>"
+        },
+        "uPv7gfgD3OHMRaEo": {
+          "description": "<p>灵能反噬：妖异的粉紫色亚空间闪电在体表窜动，你受到[[1d3+2]] 点精神震慑伤害。</p>"
+        },
+        "YxfTNH6YypucC2s9": {
+          "description": "<p>界壁稀薄：你周围25 米内的空气变得稀薄，活物会感到呼吸困难、头晕目眩。所有未佩戴人工呼吸装置的生物进入妨碍(2) 状态，持续1 分钟。此外，本战役剩余时间内，所有灵能精通（意志）检定必须额外增加1 个怒火骰。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{Hindered (2)}</p>"
+        },
+        "Cp44SaxGDcyTBXCY": {
+          "description": "<p>亚空间触染光环：亚空间的神秘能量席卷了你，并浸染了周围25 米内的整片区域。区域内的所有生物受到[[1d3]] 点精神震慑伤害。此外，流淌在这片区域的无形能量极大增幅了灵能现象的威能—— 本战役剩余时间内，所有灵能精通（意志）检定必须额外增加1 个怒火骰。</p>"
+        },
+        "u5oFvN4HBGUEaHka": {
+          "description": "<p>亚空间能量奔涌：空气泛起涟漪、扭曲变形。你周围25 米内的所有生物受到[[1d6]] 点精神震慑伤害，GM 获得1 点毁灭值。本战役剩余时间内，灵能精通检定中投掷的怒火骰，若结果不是1 也不是6，必须重投一次。</p>"
+        },
+        "MRHw8YizYvwFYRPd": {
+          "description": "<p>反常溢泄：你无法控制地呕吐出污秽的异界物质，其总量远超你身体所能容纳的极限。你受到[[1d6]] 点精神震慑伤害，并进入受制状态，持续[[1d6]] 轮。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.o0KWgke6XXhvt6I2]{束缚}</p>"
+        },
+        "FIXMLKfT5KcHu4qM": {
+          "description": "<p>蠕行之灾：你被无数微小生物在皮肤下游走的诡异感觉彻底淹没。你立刻受到[[1d6+1]] 点精神震慑伤害，且本战役剩余时间内，你的所有检定难度等级+ 2。</p>"
+        },
+        "csNEio0fJ6r97wnS": {
+          "description": "<p>血肉扭曲：亚空间能量释放出腐化之力，侵袭你的躯体与周围10 米内的所有生物。所有受影响的角色必须进行一次难度7 的腐化检定，检定失败者获得[[1d3]] 点腐化值（而非常规的1 点），并受到1 点致命伤。</p>"
+        },
+        "nCckLe32TbN9qgQG": {
+          "description": "<b>墓穴寒冻</b>：你周遭的环境变得刺骨冰冷，超自然的寒意让所有表面都覆上了一层亮冰。你与周围50 米内的所有生物，敏捷与力量属性- 1，效果持续至本战役结束。此外，所有受影响的生物必须进行一次难度5 的韧性检定，检定失败者受到1 点致命伤。"
+        },
+        "uOtPS9Ybyo8Fb1tX": {
+          "description": "<b>异界召唤</b>：现实宇宙与亚空间之间被撕开一道传送门，一只恶魔出现在你周围25 米内。该恶魔的具体位置与种类由GM 决定，它会立刻攻击距离最近的目标。这只恶魔会在3 轮后返回亚空间，若被摧毁则提前消失。"
+        },
+        "jt8Tj5cBf3f5vp72": {
+          "description": "<p>异界之声：你周围25 米内的所有生物，都能听见耳边响起粗粝、喉音浓重的低语，尽管话语听起来完全是毫无意义的乱语。你周围10 米内的所有角色必须进行一次难度5 的恐惧检定，范围内所有智慧生物进入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}状态，持续至本战役结束。</p>"
+        },
+        "5xSvGpWVNUiZtGnf": {
+          "description": "<p>黑暗过客：一只恶魔侵入了你的心智。它透过你的双眼窥视外界，向它效忠的残酷存在汇报一切；每当你触发异变时，它都会试图影响你的行动。除非被驱逐，否则它会在你余下的生命里，不断向你低语污秽的秘密、发表令人不安的言论，或是以其他方式彰显自己的存在。GM 获得1 点毁灭值，且可决定该恶魔采取其他行动。更多信息详见下文的@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.tlvHzKNR1xE71w2u#daemonic-possession]{恶魔附身}侧边栏。</p>"
+        },
+        "KkQZmoA3thRggG6y": {
+          "description": "<b>扭曲畸变</b>：剧痛席卷了你，你瘫倒在地。你受到 1d6 点精神震慑伤害，获得 [[1d3+1]] 点腐化值，并须在 @UUID[Compendium.wng-core.tables.RollTable.5jY4Qiah2VaLmBVT]{轻度变异表}上掷骰。"
+        },
+        "UDqOZbb6ycw87kUw": {
+          "description": "<b>幽魂烈风</b>：裹挟着模糊非人面孔的漩涡从你身边呼啸而过，向四面八方飞散。这些扭曲的面容发出疯狂的尖笑，所有听见笑声的凡人都难以维持思绪的稳定。你周围25 米内的所有活物，必须进行一次难度7 的恐惧检定。"
+        },
+        "epdBqx37P4YAc3Ib": {
+          "description": "<b>诸神之眼</b>：你的心智在一瞬间引来了某位混沌邪神的注视。你与周围 20 米内的所有凡人必须进行一次难度值 7 的腐化检定，成功者获得 1 点怒火。"
+        },
+        "d7AmuU1iHggBB38Y": {
+          "description": "<p>血雨倾盆：以你为中心、半径8 米的范围内，降下滚烫粘稠的血雨。这场超自然风暴起初只是零星滴落，转瞬便化作倾盆血瀑，全程仅持续数分钟。任何肌肤接触到血雨的生物，必须进行一次难度7 的意志力检定，检定失败者进入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.x5l2ljTlQGuUEddC]{狂怒}状态。血雨的恶臭会渗入所有物品，还会让表面变得湿滑难行。</p>"
+        },
+        "yX10VoIlXEueT6zS": {
+          "description": "<p>灵能过载：奔涌的亚空间能量从你的双眼与口中爆发，向四面八方激射，穿透你周围的所有活物。你受到[[2d6]] 点致命伤，获得[[1d3]]点腐化值。你周围10 米内的其他所有生物，受到[[1d3]] 点致命伤，且必须进行一次难度7 的坚韧检定，检定失败者永久@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Z60kXcB9yrxH4yVg]{失明}。</p>"
+        }
+      }
+    },
+    "9Na4hmDRZlV0kX48": {
+      "name": "重度变异",
+      "results": {
+        "oousmhIBqcKfX8mE": {
+          "name": "额外肢体"
+        },
+        "eDpfCw2EYzrGdOrB": {
+          "name": "畸变"
+        },
+        "RZzh0WevR0LDhwbC": {
+          "name": "腐化血肉"
+        },
+        "G1AvQM8lokBbYa9G": {
+          "name": "翼翅"
+        },
+        "QrC5FfdYyhZLyYtY": {
+          "name": "蛇形躯体"
+        },
+        "e6ISRPMbyJJ0GlGE": {
+          "name": "食人冲动"
+        },
+        "y9XU7qlEYWSGgBA5": {
+          "name": "奄奄一息"
+        },
+        "fTgu3Z6Y5NlUtaut": {
+          "name": "邪恶迅捷"
+        },
+        "XSrxQSf9eJGUqroE": {
+          "name": "血肉合金"
+        },
+        "H1UMugxwXQBBTlcF": {
+          "name": "腐蚀胆汁"
+        },
+        "UCr4loKlrqRRNIv4": {
+          "name": "臃肿"
+        },
+        "uBJHohN2epdZEIQq": {
+          "name": "多眼"
+        },
+        "Y2Y9L2vIIvaC9Ohn": {
+          "name": "不朽生机"
+        },
+        "sEkDD3sDSTgJShyl": {
+          "name": "水生"
+        },
+        "V4xNPbN8RkK0hSLO": {
+          "name": "无定形"
+        },
+        "3YTcxkzvzQwVAfHp": {
+          "name": "恶疾缠身"
+        },
+        "Dr7ZsOI28XhixUz9": {
+          "name": "亚空间具象"
+        }
+      }
+    },
+    "DFoDZr84XxY7Cs2h": {
+      "name": "预言系学派兑换",
+      "results": {
+        "6Z2e127F6SrJ7sys": {
+          "description": "@UUID[Compendium.wng-core.items.HWNRPweAGR7rT3gb]{预警}<br /><b>经验值消耗</b> 15"
+        },
+        "Ew6ILpxdkiSnP3DB": {
+          "description": "@UUID[Compendium.wng-core.items.1p7Hi5KsWkeDLK36]{先见}<br /><b>经验值消耗</b> 15"
+        },
+        "IxEIBF3J4cCYxmcS": {
+          "description": "@UUID[Compendium.wng-core.items.v7JwPCMySiGtM0uy]{占卜者凝视}<br /><b>经验值消耗</b> 5"
+        },
+        "3AQVuz8aJvsX08fF": {
+          "description": "@UUID[Compendium.wng-core.items.6pwiAitsWw9YGXqF]{厄运}<br /><b>经验值消耗</b> 15"
+        },
+        "iadJ327nH94e3o8R": {
+          "description": "@UUID[Compendium.wng-core.items.t7MKkal7xPl9LSO4]{灵物占卜}<br /><b>经验值消耗</b> 15"
+        }
+      }
+    },
+    "HcNxbqa3zmmXmpxI": {
+      "name": "显著特征（小动作）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "指尖不停摩挲武器"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "双手止不住颤抖"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "与人对视时目光灼灼"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "说话时掩住口鼻"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "随口吹哼圣歌调调"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "无法自控地大笑"
+        }
+      }
+    },
+    "OVTt0G2SZVr1RvHp": {
+      "name": "战斗异变",
+      "results": {
+        "rZl7f0uatwLTcRAw": {
+          "description": "<b>弹药耗尽</b>：武器弹药耗尽，需装填才能再次开火。若没有弹药，需找到更多弹药才能使用该武器。若武器无需弹药，重新掷骰。"
+        },
+        "Cyi7Magzgd53J6uv": {
+          "description": "<b>武器卡壳</b>：武器发生轻微故障，停止运作。可消耗一次战斗动作进行难度值2 的科技（智力）检定，检定成功则修复武器。若武器无法发生故障（如匕首），重新掷骰。"
+        },
+        "70Ag4oEUvTfcNyJ9": {
+          "description": "<b>武器掉落</b>：手中武器掉落至脚边，需消耗一次简单动作拾取才能再次使用。若没有可掉落的武器，重新掷骰。"
+        },
+        "6VWHjfKoXz03nEce": {
+          "description": "<b>武器故障</b>：武器发生严重故障。可消耗一次战斗动作进行难度值4 的科技（智力）检定，检定成功则修复武器。若武器无法发生故障，重新掷骰。"
+        },
+        "FglU8yRu4LT6gnd2": {
+          "description": "<b>武器卡住</b>：武器卡在环境中（如墙壁、树木或其他物体）。可消耗一次简单动作进行难度值3 的力量检定，检定成功则取回武器。若未使用近战武器，重新掷骰。"
+        },
+        "MqpIcqR4UwORepQz": {
+          "description": "<b>物品掉落</b>：掉落一件战争装备（如手雷、地图、数据板、生存包或其他随身携带的重要物品）。若没有可掉落的物品，重新掷骰。"
+        },
+        "OzxzCiJBeD8yKmZ9": {
+          "description": "<p>摔倒俯卧：攻击导致身体失衡滑倒，陷入俯卧状态。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>"
+        },
+        "q4p32zeeSNK1Mx0Q": {
+          "description": "<p>@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.o0KWgke6XXhvt6I2]{束缚}：攻击导致被束缚（可能是立足点不稳，或被环境中的物体缠绕）。可消耗一次简单动作进行难度值4 的力量检定，检定成功则恢复自由。</p>"
+        },
+        "qOg9BY02exfTk0OY": {
+          "description": "<p>@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Z60kXcB9yrxH4yVg]{失明}：攻击导致暂时失明（可能是攻击击穿了蒸汽管道、扬起灰尘，或其他类似情况遮挡视线）。该状态持续至回合结束，或通过难度值2 的医疗（智力）检定清除。</p>"
+        },
+        "lXzyuATrKW7RJ0PM": {
+          "description": "<b>目标偏差</b>：出现严重失误，攻击命中了当前情境下极为不利的目标（如爆炸性燃料源、正在护送的外交官，或延伸峡谷桥梁的控制装置）。"
+        }
+      }
+    },
+    "SUnpCvSHyJPbvVK5": {
+      "name": "显著特征（说话方式）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "心中所想皆脱口而出"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "说话时仅用嘴角发声"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "嗓音轻柔，如低语呢喃"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "吐字铿锵、字字笃定"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "嗓音沙哑粗粝、呼吸带痰鸣"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "从无问句、句句皆是命令"
+        }
+      }
+    },
+    "TS1fMtmRe1GFA4cA": {
+      "name": "生化系学派兑换",
+      "results": {
+        "Qe6sqzT3P2eVH5ZA": {
+          "description": "@UUID[Compendium.wng-core.items.Q3lVLtFas1rTiX0M]{衰弱}<br /><b>经验值消耗</b> 15"
+        },
+        "5M8PGV6aogz1ParK": {
+          "description": "@UUID[Compendium.wng-core.items.QC4NJR5M5WXwmrDx]{生命汲取}<br /><b>经验值消耗</b> 15"
+        },
+        "MRWLwRWg05iZxGvR": {
+          "description": "@UUID[Compendium.wng-core.items.oxwKyci66Z5XW78J]{幻影形态}<br /><b>经验值消耗</b> 15"
+        },
+        "OCOMfBAS02SpYqfx": {
+          "description": "@UUID[Compendium.wng-core.items.Jp1P8bPO9Xmkqg5K]{再生}<br /><b>经验值消耗</b> 15"
+        },
+        "zODaybZFGikM5uXb": {
+          "description": "@UUID[Compendium.wng-core.items.UF2kQ7LkXHXKhpZP]{血肉塑造}<br /><b>经验值消耗</b> 20"
+        },
+        "vuWHvNtFid2kIaUi": {
+          "description": "@UUID[Compendium.wng-core.items.aUkNyMR4wksepna1]{亚空间疾速}<br /><b>经验值消耗</b> 15"
+        }
+      }
+    },
+    "WtCJyyX6VAgVPuo4": {
+      "name": "发色（人类）",
+      "results": {
+        "IxC6l4GSiFVGJsxn": {
+          "description": "土棕"
+        },
+        "JUOIJCcmlrcRdnDC": {
+          "description": "沙棕"
+        },
+        "nk7QjzwQ1vxBCWC5": {
+          "description": "黑色"
+        },
+        "0f0q7hFF49OrXwa3": {
+          "description": "脏金"
+        },
+        "kTJtl4xG4oveNFdr": {
+          "description": "灰金"
+        },
+        "AjyJpJGIMWhSKEXE": {
+          "description": "灰色"
+        },
+        "ROUBhMgQnqlExW9f": {
+          "description": "莹白"
+        },
+        "TIrrQylsKYrFGK0j": {
+          "description": "焦红"
+        },
+        "jziB3QhlCdHH6fcE": {
+          "description": "砖红"
+        }
+      }
+    },
+    "XXPBHDY17rPpuRuD": {
+      "name": "次级灵能兑换",
+      "results": {
+        "X3qj5B9VTwyYb3sy": {
+          "description": "@UUID[Compendium.wng-core.items.KlfSjb1rKKdlYFhc]{拟态伪装}<br /><b>经验值消耗</b> 8"
+        },
+        "3a7SlxPLqKqC6xK1": {
+          "description": "@UUID[Compendium.wng-core.items.jbIQTvBy7CwO2h5z]{强迫}<br /><b>经验值消耗</b> 10"
+        },
+        "uaZxirBcUFwRRheh": {
+          "description": "@UUID[Compendium.wng-core.items.9AnDpmrRMN5HuerR]{异象隐匿}<br /><b>经验值消耗</b> 5"
+        },
+        "q5gewyiyl7BTnTn5": {
+          "description": "@UUID[Compendium.wng-core.items.hR56lZzY4JEW2JPC]{召焰术}<br /><b>经验值消耗</b> 10"
+        },
+        "BKNVuzpmdjBodpzP": {
+          "description": "@UUID[Compendium.wng-core.items.oIHSFm0K5bAMjIvi]{痛觉钝化}<br /><b>经验值消耗</b> 8"
+        },
+        "jNjbJwIprOfsfpcI": {
+          "description": "@UUID[Compendium.wng-core.items.osDMPEt7SXTRS7bS]{闪光爆震}<br /><b>经验值消耗</b> 8"
+        },
+        "bWiP2cVXn0aTY1sn": {
+          "description": "@UUID[Compendium.wng-core.items.3FHZYIJhjgW9IIWB]{祈运术}<br /><b>经验值消耗</b> 10"
+        },
+        "Xgwk5R064XGgp72V": {
+          "description": "@UUID[Compendium.wng-core.items.49mSzarl5rOSp2Cb]{痛觉施加}<br /><b>经验值消耗</b> 8"
+        },
+        "OqrtONskcJXGeSdo": {
+          "description": "@UUID[Compendium.wng-core.items.I3705lKAu41owyp3]{机械侵控}<br /><b>经验值消耗</b> 10"
+        },
+        "6NUiJB9YImG77oB9": {
+          "description": "@UUID[Compendium.wng-core.items.sNtFVD9vHeZmrRO4]{悬浮}<br /><b>经验值消耗</b> 7"
+        },
+        "DBTt5oS40AuauWJi": {
+          "description": "@UUID[Compendium.wng-core.items.cb8NYMnLIkt8dp4j]{灵能火炬}<br /><b>经验值消耗</b> 5"
+        },
+        "7eaUSjGTANE7wVYp": {
+          "description": "@UUID[Compendium.wng-core.items.pITmVVUIbdcsigzp]{幻影擒握}<br /><b>经验值消耗</b> 8"
+        },
+        "ri4rFhCyJgvBXbfQ": {
+          "description": "@UUID[Compendium.wng-core.items.XaPBgatbPT7tqArI]{精神力场}<br /><b>经验值消耗</b> 8"
+        },
+        "8Jydsqw6rSeXSAao": {
+          "description": "@UUID[Compendium.wng-core.items.rLmWz3gH7TBmf5IH]{异界之声}<br /><b>经验值消耗</b> 5"
+        }
+      }
+    },
+    "ZuRpr2o0Mf0BVxj5": {
+      "name": "发色（灵族）",
+      "results": {
+        "IxC6l4GSiFVGJsxn": {
+          "description": "乌黑"
+        },
+        "JUOIJCcmlrcRdnDC": {
+          "description": "蓝黑"
+        },
+        "nk7QjzwQ1vxBCWC5": {
+          "description": "红褐"
+        },
+        "0f0q7hFF49OrXwa3": {
+          "description": "赤金"
+        },
+        "kTJtl4xG4oveNFdr": {
+          "description": "栗色"
+        },
+        "AjyJpJGIMWhSKEXE": {
+          "description": "纯白"
+        },
+        "ROUBhMgQnqlExW9f": {
+          "description": "银灰"
+        },
+        "TIrrQylsKYrFGK0j": {
+          "description": "焰红"
+        },
+        "jziB3QhlCdHH6fcE": {
+          "description": "铂金"
+        }
+      }
+    },
+    "gpS4BVFdPApXZ0tL": {
+      "name": "邪术系学派兑换",
+      "results": {
+        "AK8pjLAUht2u5yP6": {
+          "description": "@UUID[Compendium.wng-core.items.N3EDHavmDPmtlG0m]{暗焰术}<br /><b>经验值消耗</b> 15"
+        },
+        "juZJuW5nexqcodsv": {
+          "description": "@UUID[Compendium.wng-core.items.0tN7cum0v2jnKdhD]{躯体附身}<br /><b>经验值消耗</b> 20"
+        },
+        "SQWIbt0Vmclf56Qu": {
+          "description": "@UUID[Compendium.wng-core.items.pl0oAW4UVcNcIjyM]{灵魂枯萎}<br /><b>经验值消耗</b> 20"
+        },
+        "eztSLT01eGWjWwXR": {
+          "description": "@UUID[Compendium.wng-core.items.8ySGona7JS92BnEO]{腐化之触}<br /><b>经验值消耗</b> 15"
+        },
+        "vHv82uKhD7OiA58Z": {
+          "description": "@UUID[Compendium.wng-core.items.bVBFLMD5upP4myaM]{炼狱凝视}<br /><b>经验值消耗</b> 10"
+        }
+      }
+    },
+    "h8YBR3y7XmcuGWqq": {
+      "name": "显著特征（细节）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "眼睑厚重、眼神倦怠"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "鼻梁严重扭曲（旧伤）"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "脸上布着星星点点的雀斑"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "眉心刻着深深的皱眉纹"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "门牙尖利突出、格外醒目"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "从不眨眼"
+        }
+      }
+    },
+    "iEvTNo85XKlNG3TQ": {
+      "name": "显著特征（习惯）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "不停低声祈祷"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "始终手持点燃的蜡烛"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "痴迷收集颅骨"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "遇人便记录其信息"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "喋喋不休、话不停歇"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "总在低声咒骂"
+        }
+      }
+    },
+    "ikP3UyIvFurJ46pe": {
+      "name": "额外肢体",
+      "results": {
+        "xYJnEVyKNYqkcstU": {
+          "name": "额外肢体（头部）"
+        },
+        "YbTrH6pmemqUEQzR": {
+          "name": "额外肢体（畸形手臂）"
+        },
+        "lR3EMyKHJpviux88": {
+          "name": "额外肢体（强壮手臂）"
+        },
+        "ie8dJ65yIjNoUdQf": {
+          "name": "额外肢体（畸形腿）"
+        },
+        "X1MFXZOINePX7Mw9": {
+          "name": "额外肢体（强壮腿）"
+        },
+        "SDrRL3U3t3MvPH9s": {
+          "name": "额外肢体（卷握尾）"
+        }
+      }
+    },
+    "kIHG13B2pE92Bt2p": {
+      "name": "传心系学派兑换",
+      "results": {
+        "sWJM2pPIG4PgEYZU": {
+          "description": "@UUID[Compendium.wng-core.items.tdDqvp9ksNmR4Iwb]{心智迷雾}<br /><b>经验值消耗</b> 15"
+        },
+        "EZcIKiRiCd042U4W": {
+          "description": "@UUID[Compendium.wng-core.items.91VIsp0f3YmkSr0a]{心智探察}<br /><b>经验值消耗</b> 15"
+        },
+        "xaJAoCG3747lr0lf": {
+          "description": "@UUID[Compendium.wng-core.items.VVr4xUcGlifpKVxY]{灵能尖啸}<br /><b>经验值消耗</b> 10"
+        },
+        "TXgPlpb6RoADBTEy": {
+          "description": "@UUID[Compendium.wng-core.items.rYplUAtrDHaGrsZW]{传心系}<br /><b>经验值消耗</b> 5"
+        },
+        "zqm1zDEqPlLshJiv": {
+          "description": "@UUID[Compendium.wng-core.items.z0yVCoSxjKpyDrXw]{恐惧}<br /><b>经验值消耗</b> 15"
+        },
+        "GUpexSm9LG8PVKET": {
+          "description": "@UUID[Compendium.wng-core.items.fCSk2T0AbpNE6M6V]{心智抹除}<br /><b>经验值消耗</b> 15"
+        }
+      }
+    },
+    "km5r03R6xKZcVpjj": {
+      "name": "瞳色",
+      "results": {
+        "snOQ2Ewc7ph7PwpB": {
+          "description": "墨黑"
+        },
+        "fntYZlQBA7E6NGTM": {
+          "description": "深棕"
+        },
+        "DEJCOTKPl8Dehhrv": {
+          "description": "星斑"
+        },
+        "6VsFXxgnziE5ftSI": {
+          "description": "浅蓝"
+        },
+        "8H2JPIEpvqUDt5Bz": {
+          "description": "暗蓝"
+        },
+        "mXlgjtuZyExPkKTK": {
+          "description": "冰蓝"
+        },
+        "XV5dSxnjwasZ8AXQ": {
+          "description": "灰眸"
+        },
+        "NEWkYjDnVgmwq7Wd": {
+          "description": "病态绿"
+        },
+        "VvMyvPJJfa15158x": {
+          "description": "暗琥珀色"
+        },
+        "GEMkzxUF4sjJe89Q": {
+          "description": "淡紫"
+        },
+        "i027QrfS5YT2jl4r": {
+          "description": "异瞳，重掷两次"
+        }
+      }
+    },
+    "lnmO3bDsfH4H2yEo": {
+      "name": "显著特征（义体）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "手部义体"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "手臂义体"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "足部义体"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "腿部义体"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "躯干义体"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "眼部义体"
+        }
+      }
+    },
+    "o3hyCxyv7wbHVObE": {
+      "name": "显著特征（改造）",
+      "results": {
+        "UuRT9jXwRdPlyOEj": {
+          "description": "承载情感寄托的战纹涂装"
+        },
+        "7mjqi3NbVGRpC3LE": {
+          "description": "铭刻珍贵记忆的纹身"
+        },
+        "Y9iNgH5g64stUahd": {
+          "description": "可作简易武器的穿刺饰品"
+        },
+        "iOE3AN41BvAXZi6g": {
+          "description": "标识所属阵营的全息电纹"
+        },
+        "sWDzS6T4tBFJF2Xz": {
+          "description": "发光宗教符号的以诺圣文皮肤植入物"
+        },
+        "bhdQ15LW7lXasAk0": {
+          "description": "皮下植入的珍藏纪念物"
+        }
+      }
+    },
+    "ocbmSJc9gNyUKGeq": {
+      "name": "濒死损伤",
+      "results": {
+        "aj1XQznNH5Gwk16I": {
+          "description": "<b>初始损伤</b>：战痕<br><b>损伤升级</b>：断指"
+        },
+        "LEt3GFNBXeJiIIfX": {
+          "description": "<b>初始损伤</b>：集中灼伤<br><b>损伤升级</b>：重度灼伤"
+        },
+        "pNxXbv7SST8PFIjK": {
+          "description": "<b>初始损伤</b>：下颌骨折<br><b>损伤升级</b>：割舌"
+        },
+        "dcwrZlxak5XvTG2I": {
+          "description": "<b>初始损伤</b>：抽搐<br><b>损伤升级</b>：坏膝"
+        },
+        "qpKZsGtA8BIPqvID": {
+          "description": "<b>初始损伤</b>：撕裂耳廓<br><b>损伤升级</b>：隐痛旧伤"
+        }
+      }
+    },
+    "q2EgY5oLSUcXopfD": {
+      "name": "小饰品表",
+      "results": {
+        "btZb30VIdjMXjhPd": {
+          "description": "一颗兽人牙齿，牙釉上刻着一串数字。"
+        },
+        "bGaV20lXqzEWuVIF": {
+          "description": "一瓶来自母星的土壤。"
+        },
+        "SIC9JJiPi0Byy38B": {
+          "description": "一把巢都世界工厂里的弯曲扳手。"
+        },
+        "5taVPrNjyw9diU0s": {
+          "description": "用零件废料打造的小型太空猿人（Jok-aero）玩偶。"
+        },
+        "sBK4THi12L9Vb8ut": {
+          "description": "一本装订在《圣朱莉安娜・基列德编年史》封皮内的低俗诗集。"
+        },
+        "0RwMjwbNJ4pcK2Yf": {
+          "description": "用蜡纸包裹的三片干制异形水果。"
+        },
+        "ZaFGy61L0zq2tz9m": {
+          "description": "一把战斗匕首的刀柄，刀刃已被酸液腐蚀殆尽。"
+        },
+        "48crbHBIfrlEaRBk": {
+          "description": "一壶用尸体淀粉与推进器冷却液酿造的劣质酒。"
+        },
+        "eKzDKol2bfT6xMLq": {
+          "description": "一尊圣朱莉安娜・基列德圣像，面部被遮挡，仿佛在哭泣。"
+        },
+        "0JTQRTiIOflxB0V7": {
+          "description": "一块灵骨碎片。无人注视时，碎片会自动朝向奥斯提亚（Ostia）。"
+        },
+        "F2qszVtHnNcZW18n": {
+          "description": "一颗悬浮在防腐液瓶中的星语者奶白色眼球。"
+        },
+        "GV4cGTmeaBFsxBlc": {
+          "description": "一块与所有已知帝国技术都不兼容的能量电池。"
+        },
+        "oyCn5DXQYslI3dlp": {
+          "description": "一包未开封的星界军制式厚袜。"
+        },
+        "eHHtidsv07aLBtYW": {
+          "description": "一瓶在圣所帝国酿造的顶级阿玛塞克酒。"
+        },
+        "VHBsXsP4jgUaa9DR": {
+          "description": "一个装有1d6 颗种子的皮袋。"
+        },
+        "E8UdsvWoL3W8rany": {
+          "description": "一本蓝黄封面、共81 页的难解谜语集。"
+        },
+        "Yl3T0Acfj3sDLX9R": {
+          "description": "一个鞋油罐，内装1d6 根lho 烟。"
+        },
+        "TJBBl5ZIRpft7ge3": {
+          "description": "一条银链串起五枚弑君棋子制成的项链。"
+        },
+        "ASfcvaP46Yuno10p": {
+          "description": "用旧衬衫缝制的星际战士玩偶。"
+        },
+        "x8C3vvquTr1fZgZv": {
+          "description": "一块用骨头粗雕的十边形，每面都刻有诡异符号。"
+        },
+        "FsWayKbW1CG8nFcP": {
+          "description": "一块数据板，存着一艘迷失在亚空间的远古舰船的残缺星图。"
+        },
+        "XYRKIkw4OInsEdNZ": {
+          "description": "一本厚重的帝国教义典籍，封皮被古旧锁具封死。"
+        },
+        "spwwbmffyzvKvSmn": {
+          "description": "一名已故星界军士兵的身份牌。"
+        },
+        "gcfxGy52SIFcfKQj": {
+          "description": "用淀粉块雕刻的伪造行政庭公证印章。"
+        },
+        "QtBS6k90VA1ZlNAq": {
+          "description": "一桶气味刺鼻、无法洗净的红色油漆。"
+        },
+        "DJsPPVVdXZhVrby0": {
+          "description": "一叠未填写的星界军入伍文书。"
+        },
+        "u8jCBvO7sfplxitI": {
+          "description": "一根星际战士动力拳套的断指，其标识与任何已知战团都不匹配。"
+        },
+        "SpWTyr1xE1ELrj7D": {
+          "description": "一个精致的儿童益智盒。解开后，盒内会露出一个令人不安的符号。"
+        },
+        "XXReghDAgEVkLz4U": {
+          "description": "一张远亲的画像，其面部带有细微的突变痕迹。"
+        },
+        "sJjoNQYeVrwmofD3": {
+          "description": "一本探索者日志，页间夹着奇异的植物标本与昆虫压片。"
+        },
+        "71hVEmsrUhThZBsN": {
+          "description": "一张帝皇塔罗牌，牌面以鲜血仓促写就一个名字。"
+        },
+        "PBFlQpztkhwrCIMM": {
+          "description": "一块磁化废金属，刻有兽人符文。一旦吸附，需用极大力量才能取下。"
+        },
+        "NiJBCYTjpsijWLBD": {
+          "description": "一本《帝国步兵手册》，书页沾满血污，被能量武器的冲击烧得焦黑。"
+        },
+        "wcM7x79IwzXGookU": {
+          "description": "一封来自你生命中重要之人的未读讯息。"
+        },
+        "o3up507qgeJlCaCb": {
+          "description": "一顶毛皮帽，由灵族方舟司战（Eldar Exarch）头盔的簇状冠毛制成。"
+        },
+        "5bq5NUY3U13KKYjq": {
+          "description": "一枚来自神圣泰拉的朝圣者信物。"
+        },
+        "uvJcQRiGSnlgyxe7": {
+          "description": "一枚廉价仿造的国教印玺，由模制树脂制成，表面镀有金属铜绿。"
+        },
+        "N1RoV8WlbdD9AMUa": {
+          "description": "一支临时改装的多形安瓿，用于保存一份血样。"
+        },
+        "c41uvENkApOc5ec4": {
+          "description": "一块“不屈级” （Dauntless-class）轻巡洋舰的奉献铭牌，该舰据信在基列德圣战期间失踪。"
+        },
+        "TmUbIiC0u8dSJ9tX": {
+          "description": "一段模糊的通讯录音，内容是父母的临终遗言。"
+        },
+        "qv6WTAXUdu3KyDfC": {
+          "description": "一页从帝国教义圣典上撕下的纸，中央有一块黑色污痕。"
+        },
+        "CROIUL1AKcMEoxGi": {
+          "description": "一枚来自封建世界的王冠，边缘装饰着异形利爪。"
+        },
+        "JvBKFhm7pesQucNO": {
+          "description": "一块古董计时仪，始终快15 分钟。"
+        },
+        "8BnKT0lLWdT76WHr": {
+          "description": "一块据称是圣徒颌骨，表面以精细雕纹刻有高哥特语铭文。"
+        },
+        "4b3ru6ZUzJ5OgwtV": {
+          "description": "一枚未击发的爆弹，弹体刻有姓名首字母。"
+        },
+        "CKHFvR78nN703jdj": {
+          "description": "一条帝国钱币项链，由来自不同世界的硬币串在银丝上，总价值刚好够支付一场葬礼。"
+        },
+        "Oh7oeXhl8eNEG1rR": {
+          "description": "一件用陨铁打造的管乐器，需要每只手六根手指才能正常演奏。"
+        },
+        "IbdCNnV4VTZGPASm": {
+          "description": "一枚印有咧嘴骷髅的纯洁印玺。"
+        },
+        "IIi0B2nLH7clPmtw": {
+          "description": "一本用低哥特语写满下流打油诗与艳俗诗句的书。"
+        },
+        "zu4mlfqBEe34qi4b": {
+          "description": "一个密封的半透明盒子，内装金属液体，液体会分裂、移动以避开你的直视。"
+        },
+        "ZOvSDmP4fsrEoUrF": {
+          "description": "一个由据信原产于神圣泰拉鸟类残骸制成的微型机仆，歌声甜美，从不重复曲调。"
+        },
+        "J5NnwZGBvYTHvLAr": {
+          "description": "一条薄如蝉翼的深红色饰带，由曾用于绞杀叛国次星区总督的单丝纤维编织而成。"
+        },
+        "evJzqtCCQam7np0I": {
+          "description": "一只从帝国纪念碑上敲下的大理石断手，表面沾染着兽人血迹。"
+        },
+        "KvxhdqWbubLBScJa": {
+          "description": "三颗锈蚀、磁化的滚珠轴承，每颗都刻有模仿异形世界大陆的纹路。"
+        },
+        "BneYkDFwg2afuGUb": {
+          "description": "一把造型为紧凑型激光手枪的打火机，扣动扳机时，枪管会喷出稳定的微小化学火焰。"
+        },
+        "SMFXQUR3joafeBdp": {
+          "description": "一叠墓碑拓片，所有拓片上的姓名相同，但生卒日期各不相同。"
+        },
+        "G0g7I5rGkl2xNmg3": {
+          "description": "一块从倒塌大教堂中取出的彩色玻璃碎片。"
+        },
+        "Kx52QCTKLVGoWgnS": {
+          "description": "一颗钛星脉冲手枪的耗尽能量电池。"
+        },
+        "vNahbCAiwhEs82bb": {
+          "description": "一套高度特化的智天使机仆指令代码。"
+        },
+        "QNYh7OSmr8JHXtaG": {
+          "description": "一枚图章戒指，印着自大裂隙开启后便销声匿迹的内瑟伦帝国调查官的纹章。"
+        },
+        "Adm33fRdlGXu8ONe": {
+          "description": "一个破旧的星界军生存包，物资已耗尽，仅剩三片净水片。"
+        },
+        "KVajcHQk9u9moJWr": {
+          "description": "一个水晶瓶，内装由吉林克斯麝香腺制成的致幻香水。"
+        },
+        "woudrRBHnN0IuuHy": {
+          "description": "一面破旧旗帜，印着臭名昭著的流寇船长马格・加卢兹（Mag Galluz）的兽人纹章。"
+        },
+        "OOS0EOebHMNI268n": {
+          "description": "一瓶密封的红色修正墨水瓶，标签属于行政庭。"
+        },
+        "ISaVnKhahvZYkYSO": {
+          "description": "一缕编织而成的人造发丝。"
+        },
+        "TGzGKqL1RwCzBEnU": {
+          "description": "一本帝国英雄回忆录的签名第二卷。"
+        },
+        "jDWPL8yhcZ8yMo7n": {
+          "description": "一颗机仆颅骨中烧毁的模因线圈。"
+        },
+        "A51TV7847gmKcCl8": {
+          "description": "一封写给已故基列德掘墓人元帅的密封命令。"
+        },
+        "vxTz9RoE5I06yB8A": {
+          "description": "一枚战斗受损的钛星火战士身份芯片。"
+        },
+        "zXR3LQ6aJ3XSdTDR": {
+          "description": "一块来自军务部政委的硬饼干，硬度足以挡下滑膛弹—— 弹痕就是最好的证明。"
+        },
+        "AnhI6sR4cIWBFANV": {
+          "description": "一把钻石音叉，刻有国教唱诗班班长的纹章。"
+        },
+        "AkcqgWBdTxcGcncd": {
+          "description": "一副扑克牌，每张牌上都印着帝国之敌的形象。"
+        },
+        "39JJrciUO8XceKSx": {
+          "description": "一段萦绕心头的异形音乐通讯录音，来自一个早已被认定灭绝的种族。"
+        },
+        "BIO0yadZmir0U4W5": {
+          "description": "一尊战斗修女修道院长形象的死亡面具。"
+        },
+        "vPFPbDMvPus2DdV0": {
+          "description": "一个圣骨匣，内装一块晶莹剔透的冰屑，永不会融化。"
+        },
+        "3BuvGQNeTbGjwVqL": {
+          "description": "一张薄如蝉翼的灵骨片，表面刻满相互连通的灵族符文。"
+        },
+        "ED6VlRi7IhTWKDvX": {
+          "description": "一个简易摆锤，由一段光纤与一颗自动枪子弹制成。"
+        },
+        "ZMXHzLvVF6VRaTpD": {
+          "description": "一台改装过的便携自动羽笔，可打印兽人符文。"
+        },
+        "lvT8pbXcT3yw3agN": {
+          "description": "一支用保存完好的兽角雕刻而成的尖锐哨子。"
+        },
+        "iDcui02BfLylV4c3": {
+          "description": "一份帝国贵族的委任卷轴，经签名公证，日期为M43。"
+        },
+        "laUyldVNEoGJsa4Z": {
+          "description": "一块从陷落的帝国堡垒防御墙上撬下的钢筋混凝土砖。"
+        },
+        "ccy3zS9UTKjP10C8": {
+          "description": "一张基列德主星正直淀粉公会出具的伪造期票。"
+        },
+        "tG4V68VPrsmH8GsB": {
+          "description": "一串钥匙，每一把都对应着不同世界的一个静止力场金库。"
+        },
+        "49aESKFKiw59oHEP": {
+          "description": "一份看似无关的机械零件清单，字迹潦草生硬。"
+        },
+        "7uVWxua20jgr2w5D": {
+          "description": "一个华丽的银制鼻烟盒，盒内鼻烟掺有微量异形花粉。"
+        },
+        "nf9P6EPmTdoEZkzC": {
+          "description": "一个用火山玻璃雕刻的护身符，描绘了一位坐在哥特式王座上的骷髅脸神祇。"
+        },
+        "DSIMQRTDhQR6qN69": {
+          "description": "一张被国教禁演的歌剧演出票根。"
+        },
+        "M3wlD3x71A5mx64I": {
+          "description": "一本卷边、插图精美的帝国历史儿童启蒙读本。"
+        },
+        "ZgsRvxCywBbF5ysy": {
+          "description": "一份机密文件，所有文字均被涂黑，仅余一词，可读作“坩埚” 或“立方体”。"
+        },
+        "hD9N0Oit4MnLKzHq": {
+          "description": "一块加密数据板，记录着一个重要人类血脉的基因信息，显示出可能的突变与异形基因嫁接痕迹。"
+        },
+        "gNuBIa96AvzhaUY7": {
+          "description": "一个带刻痕的沙漏，装满来自火星的红棕色沙粒。"
+        },
+        "xnL4dKoWZHpJYnx5": {
+          "description": "半块破碎的面具，刻着一张因恐惧而扭曲的脸。"
+        },
+        "N50wr2lfEp9DzMhj": {
+          "description": "一块光滑的河石，表面刻有一个灵族符文。"
+        },
+        "cqYJcEOcyqPBDQ6F": {
+          "description": "一个八辐齿轮。"
+        },
+        "896n2s0FbTvcSPsG": {
+          "description": "一幅小型三联画，描绘了神皇升天、殉道与安坐黄金王座的形象，合页已锈死无法打开。"
+        },
+        "MyDYMVjlcdGliMS6": {
+          "description": "刑罚兵团士兵爆炸项圈的遥控引爆器。"
+        },
+        "2nhbkOpXegl0lfyk": {
+          "description": "一个异形皮袋，内装一具未知生物的木乃伊化心脏。"
+        },
+        "LcF27S07FQfYSDvD": {
+          "description": "一份受辐射损坏的等离子反应堆设计蓝图，存在一处致命设计缺陷。"
+        },
+        "cv4HUgToslqYfw7R": {
+          "description": "一本详尽的短语手册，用于低哥特语多方言间的常用语互译。"
+        },
+        "05LudNOwDE5I21UF": {
+          "description": "一个灵能小子引导杖末端的旋钮。"
+        },
+        "jLS6ILKYq3mmZduL": {
+          "description": "一个攻击摩托的发条复制品，受损时会迸出火花并原地打转。"
+        },
+        "dWMcEhmk6oIXAnsh": {
+          "description": "一条饰带，由处女世界爬行动物的交叠鳞片编织而成。"
+        },
+        "hAK5FjHwLscjFyXc": {
+          "description": "一本带插图的日课经，其中许多祷文被用红墨水修改过。"
+        },
+        "f7U8vuAl2fY6HqB6": {
+          "description": "一块棱镜状的镜子碎片，凝视镜中倒影会引发强烈幻觉。"
+        },
+        "4OTPfSVS9S5VB1Xt": {
+          "description": "一块陶钢，刻有“赦罪者战团” 的纹章。"
+        },
+        "m2MJCugaC8fpIoos": {
+          "description": "几段带棱线缆，可缠绕在头颈处，让佩戴者看似拥有数个高品质义体。"
+        },
+        "4Jnhvig8zUe6cuPM": {
+          "description": "一瓶由大执事梅拉马尔・克莱德祝福的圣餐酒。"
+        },
+        "lWAODqGZtutWiK61": {
+          "description": "一枚廉价仿造的法务部官徽。"
+        }
+      }
+    },
+    "qW8vD3BUxfeLYptb": {
+      "results": {
+        "oiK7F2Ij4LgvKDNu": {
+          "name": "隐性变异"
+        },
+        "aNIwbalF2Kbl5ws3": {
+          "name": "轻度变异"
+        },
+        "OcwGe1rGZDgL1jyR": {
+          "name": "重度变异"
+        }
+      }
+    },
+    "sNlHt4SH3bg4Gm9m": {
+      "name": "畸变",
+      "results": {
+        "vg60IuKYC6mF4A8i": {
+          "name": "马科（马）"
+        },
+        "HUl9wOecA1GEH5Ly": {
+          "name": "龟科（陆龟）"
+        },
+        "5E1DDxpNbUtMGM9Y": {
+          "name": "羊科（山羊）"
+        },
+        "L1q54l7hbRBLDZGO": {
+          "name": "鼠鲨科（鲨鱼）"
+        },
+        "mu6VtFPtOxHIVBqT": {
+          "name": "犬科（狗）"
+        },
+        "KLCAQWw27mDfaNiW": {
+          "name": "鹰科（鹰）"
+        }
+      }
+    },
+    "te2faqF8IrN5aKLc": {
+      "name": "火卜系学派兑换",
+      "results": {
+        "QZxj4Rmjdru31Lkh": {
+          "description": "@UUID[Compendium.wng-core.items.asbBwaHtowGKA3CA]{烈焰形态}<br /><b>经验值消耗</b> 15"
+        },
+        "JDLv3g6CoDw21J9r": {
+          "description": "@UUID[Compendium.wng-core.items.9hqSaFDzcJ3kanOw]{火焰呼吸}<br /><b>经验值消耗</b> 5"
+        },
+        "Y874BcxEOOlz4kuS": {
+          "description": "@UUID[Compendium.wng-core.items.0hbWC523sxdOmDgk]{熔火光束}<br /><b>经验值消耗</b> 20"
+        },
+        "JSkFDprkOipVGzar": {
+          "description": "@UUID[Compendium.wng-core.items.eFvEt5p9zuzsfa8e]{自燃术}<br /><b>经验值消耗</b> 10"
+        },
+        "iLe8JAlO0YgDLGdM": {
+          "description": "@UUID[Compendium.wng-core.items.BzxssgJvXTIe46nw]{火墙术}<br /><b>经验值消耗</b> 15"
+        },
+        "NHutxLKYpQvDVaT5": {
+          "description": "@UUID[Compendium.wng-core.items.OfAIRqgEn2VCnwrd]{心智焚燃}<br /><b>经验值消耗</b> 15"
+        }
+      }
+    },
+    "w6IdVsNjFwSDMKTs": {
+      "name": "异变后果",
+      "results": {
+        "9JBUw9EUH9BmN4MT": {
+          "description": "<b>物品遗失</b>：你丢失了部分战争装备。可能是重要武器，也可能是弹药这类小件物品。丢失可能是暂时的，也可能是永久的。"
+        },
+        "p5qpL3u5iopPUMEI": {
+          "description": "<b>意外状况</b>：你一时笨拙或语无伦次，做错了事或说错了话，引发了麻烦。"
+        },
+        "RAqRRjOkIGcYXOSt": {
+          "description": "<b>过往纠葛</b>：过往的某件事卷土重来，困扰着你。旧伤突然剧痛，或某段回忆让你分心。"
+        },
+        "eK1GTRfYXmMJOcX3": {
+          "description": "<b>机魂作祟</b>：场景中的某件科技造物出现故障。可能是你拥有的物品、正在交互的设备，或是环境中的物件，比如失控的伺服颅骨或小天使。"
+        },
+        "K1Fnl1Ob90comd3n": {
+          "description": "<b>环境突变</b>：环境发生变化。砖石坍塌，露出新的路径或潜在的敌人，地形变得崎岖难行、积水泛滥，或能见度降低。"
+        },
+        "cVJIX3oCR3S3Xeot": {
+          "description": "<b>亚空间干扰</b>：混沌诸神正在注视。这一刻，你能感受到某位毁灭之力的目光。它们可能会恐吓你、窥探你的秘密，或引发一场超自然意外。"
+        }
+      }
+    },
+    "wRBIDnkV8M5aG9JV": {
+      "name": "战斗符文学派兑换",
+      "results": {
+        "OYpZfhrvwjgrJAoF": {
+          "description": "@UUID[Compendium.wng-core.items.uQKBlm3iW0GYDy83]{隐匿/揭示}<br /><b>经验值消耗</b> 20"
+        },
+        "yvK8IcKw7tZsjFVF": {
+          "description": "@UUID[Compendium.wng-core.items.33nu3kaw8zNOPx8h]{鼓舞/ 惊惧}<br /><b>经验值消耗</b> 20"
+        },
+        "AW6TrB0jR7N2lUxw": {
+          "description": "@UUID[Compendium.wng-core.items.ehGa28RU82KxCDrZ]{赋能/ 衰颓}<br /><b>经验值消耗</b> 30"
+        },
+        "e7H0W8AajIiunamD": {
+          "description": "@UUID[Compendium.wng-core.items.qPAsmaoh7YuxMAbt]{强化/ 汲能}<br /><b>经验值消耗</b> 30"
+        },
+        "o6nBcUSwmbKooNco": {
+          "description": "@UUID[Compendium.wng-core.items.6uxTxs8yqfJygqsG]{守护/ 厄咒}<br /><b>经验值消耗</b> 20"
+        },
+        "t2ctjuUGu3Kj2Qqc": {
+          "description": "@UUID[Compendium.wng-core.items.rWQj4yseWbT0ffSf]{加速/ 束缚}<br /><b>经验值消耗</b> 20"
+        }
+      }
+    },
+    "yT7xbiTFZ67f7e1P": {
+      "name": "念力系学派兑换",
+      "results": {
+        "JBNnnojRA9se4rBr": {
+          "description": "@UUID[Compendium.wng-core.items.JD2W2WGHL7tGzB8j]{猛击}<br /><b>经验值消耗</b> 10"
+        },
+        "nnfYbWNw3qtQfD6F": {
+          "description": "@UUID[Compendium.wng-core.items.y1M2pnCq0WahubRE]{粉碎}<br /><b>经验值消耗</b> 10"
+        },
+        "SmfvHhDjwVBLSGia": {
+          "description": "@UUID[Compendium.wng-core.items.jiyyj2yAfQqSGW1v]{浮空术}<br /><b>经验值消耗</b> 8"
+        },
+        "zenAmuAHeN4cjAlU": {
+          "description": "@UUID[Compendium.wng-core.items.OEx8YFyTngGWuis0]{念动护罩}<br /><b>经验值消耗</b> 15"
+        },
+        "mVMkd6VQDNJ2vxkF": {
+          "description": "@UUID[Compendium.wng-core.items.QZt3nSVD2e5STR3q]{冲击波}<br /><b>经验值消耗</b> 15"
+        },
+        "1XUXFjUXwez3r21f": {
+          "description": "@UUID[Compendium.wng-core.items.SQtI7kz3uqv5BL1w]{重力扭曲}<br /><b>经验值消耗</b> 20"
+        }
+      }
+    }
+  }
+}
