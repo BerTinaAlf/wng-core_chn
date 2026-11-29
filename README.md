@@ -1,1 +1,28 @@
-# wng-core_chn
+# 怒火与荣耀核心规则 · Foundry VTT 简体中文汉化
+
+本模组通过 Babele 为官方核心规则资料包 `wng-core` 提供简体中文。适用于 Foundry VTT 14 的《怒火与荣耀》（Wrath & Glory）世界。
+
+## 依赖
+
+- 《怒火与荣耀》游戏系统（`wrath-and-glory`）。[系统页面](https://foundryvtt.com/packages/wrath-and-glory)
+- 官方核心规则模组 `wng-core` 7.0.1 或更高版本。译文按 7.0.1 的资料包制作。[核心规则模组页面](https://foundryvtt.com/packages/wng-core)
+- Babele 2.9.1 或更高版本。Babele 需要 libWrapper。[Babele](https://foundryvtt.com/packages/babele) · [libWrapper](https://foundryvtt.com/packages/lib-wrapper)
+
+## 安装与启用
+
+1. 下载仓库 ZIP 并解压，将解压出的 `wng-core_chn-main` 文件夹改名为 `wng-core_chn`。[下载 ZIP](https://github.com/BerTinaAlf/wng-core_chn/archive/refs/heads/main.zip)
+2. 把改名后的文件夹放到 Foundry 用户数据目录的 `Data/modules` 下，确认 `module.json` 位于 `Data/modules/wng-core_chn/module.json`。如果 Foundry 正在运行，放好后重启。
+3. 进入《怒火与荣耀》世界，在「管理模组」中启用官方核心规则模组、Babele、libWrapper 和 **Translation: 中文 [怒火与荣耀核心规则]**。
+4. 将 Foundry 客户端语言切换为「中文」（`cn`），重新载入世界。在「资料包」侧栏打开「核心规则」文件夹。若玩家仍看到英文，请先让 GM 用中文进入世界，再让玩家重新载入。
+
+角色卡、检定窗口等系统界面可搭配独立的系统汉化模组。[《怒火与荣耀》系统汉化](https://github.com/BerTinaAlf/wrath-and-glory_chn)
+
+## 汉化范围
+
+当前版本为 `0.1.0`，覆盖角色、物品、随机表、日志和场景五类资料包。部分日志正文、物品说明和角色内嵌能力仍为英文。系统按英文名称查找的关键词和「Mutation Severity」随机表保留英文名称。
+
+Babele 会在读取官方资料包时应用译文。如果你之前已把英文条目导入世界，想获得中文副本，可以从中文资料包重新导入。
+
+## 译本来源
+
+中文内容以青甘甬宁战棋俱乐部翻译的《怒火与荣耀2E总规则》0.2 版为基础。
