@@ -10,10 +10,16 @@
 
 ## 安装与启用
 
-1. 下载仓库 ZIP 并解压，将解压出的 `wng-core_chn-main` 文件夹改名为 `wng-core_chn`。[下载 ZIP](https://github.com/BerTinaAlf/wng-core_chn/archive/refs/heads/main.zip)
-2. 把改名后的文件夹放到 Foundry 用户数据目录的 `Data/modules` 下，确认 `module.json` 位于 `Data/modules/wng-core_chn/module.json`。如果 Foundry 正在运行，放好后重启。
-3. 进入《怒火与荣耀》世界，在「管理模组」中启用官方核心规则模组、Babele、libWrapper 和 **Translation: 中文 [怒火与荣耀核心规则]**。
-4. 将 Foundry 客户端语言切换为「中文」（`cn`），重新载入世界。在「资料包」侧栏打开「核心规则」文件夹。若玩家仍看到英文，请先让 GM 用中文进入世界，再让玩家重新载入。
+在 Foundry 设置页打开「附加模组 → 安装模组」，把以下地址粘贴到「Manifest URL」并安装。
+
+```text
+https://github.com/BerTinaAlf/wng-core_chn/releases/latest/download/module.json
+```
+
+也可以下载发布版 ZIP，将其中的文件解压至 Foundry 用户数据目录下的 `Data/modules/wng-core_chn`，并确认 `module.json` 直接位于该文件夹内。若手动安装时 Foundry 正在运行，解压后重启。[下载发布版 ZIP](https://github.com/BerTinaAlf/wng-core_chn/releases/latest/download/wng-core_chn.zip)
+
+1. 进入《怒火与荣耀》世界，在「管理模组」中启用官方核心规则模组、Babele、libWrapper 和 **Translation: 中文 [怒火与荣耀核心规则]**。
+2. 将 Foundry 客户端语言切换为「中文」（`cn`），重新载入世界。在「资料包」侧栏打开「核心规则」文件夹。若玩家仍看到英文，请先让 GM 用中文进入世界，再让玩家重新载入。
 
 角色卡、检定窗口等系统界面可搭配独立的系统汉化模组。[《怒火与荣耀》系统汉化](https://github.com/BerTinaAlf/wrath-and-glory_chn)
 
