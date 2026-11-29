@@ -2,10 +2,10 @@
   "id": "wng-core_chn",
   "title": "Translation: 中文 [怒火与荣耀核心规则]",
   "description": "为《怒火与荣耀》官方核心规则资料包提供简体中文翻译。中文来源为青甘甬宁战棋俱乐部《怒火与荣耀2E总规则》0.2 版。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "url": "https://github.com/BerTinaAlf/wng-core_chn",
   "manifest": "https://github.com/BerTinaAlf/wng-core_chn/releases/latest/download/module.json",
-  "download": "https://github.com/BerTinaAlf/wng-core_chn/releases/download/v0.1.0/wng-core_chn.zip",
+  "download": "https://github.com/BerTinaAlf/wng-core_chn/releases/download/v0.1.1/wng-core_chn.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14",

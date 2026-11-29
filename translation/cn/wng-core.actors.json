@@ -18,6 +18,10 @@
           "documentType": "ActiveEffect",
           "cardinality": "many",
           "fallbackPolicy": "source-first"
+        },
+        "potency": {
+          "path": "system.potency",
+          "converter": "wngCoreChinesePotency"
         }
       }
     }
@@ -26,7 +30,7 @@
     "1kVdjKmUaRQ4XBsu": {
       "name": "时序剪刀角斗士",
       "tokenName": "时序剪刀角斗士",
-      "description": "<p>二次突击（Second Strike）：多次攻击惩罚降低-2 难度等级（DN），效果等同于拥有双持天赋（见第133 页）。</p><p>行动（ACTION）：动力刃（Power Blades）：9 +3 额外伤害骰/ 穿甲值-2 / 射程1 / 格挡（Parry）</p><p>相关条目：@UUID[Compendium.wng-core.actors.Kp0UZ7HTE2G4kjaC]{时空角斗士}</p><blockquote>\n<p>Your blood sings to me when it hits the sand.</p>\n<p style=\"text-align: right;\"><em>&mdash;Grax Steelheart, Champion of Portonian</em></p>\n</blockquote>",
+      "description": "<p>二次突击（Second Strike）：多次攻击惩罚降低-2 难度等级（DN），效果等同于拥有双持天赋（见第133 页）。</p><p>相关条目：@UUID[Compendium.wng-core.actors.Kp0UZ7HTE2G4kjaC]{时空角斗士}</p>",
       "items": {
         "1pn3ufodwubfnyxt": {
           "name": "毅力",
@@ -57,6 +61,14 @@
         },
         "zsrwifuiisy7fyye": {
           "description": "<p>机械修会（ADEPTUS MECHANICUS）</p><p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
+        },
+        "5qqdgY0vz5twq2SM": {
+          "name": "二次突击",
+          "description": "<p>多次攻击惩罚降低-2 难度等级（DN），效果等同于拥有双持天赋（见第133 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器}</p>"
+        },
+        "lfq7bg6wgpt4nupz": {
+          "name": "借时续命",
+          "description": "<p>以自由动作，对射程内任意目标发动一次攻击。</p>"
         }
       }
     },
@@ -103,13 +115,25 @@
               "name": "着火"
             }
           }
+        },
+        "8w31lhth0f76w1ke": {
+          "name": "可怖形态",
+          "description": "<p>所有能看见该敌人的单位，必须进行难度3 的恐惧检定。</p>"
+        },
+        "gnsfo73q2srrwguf": {
+          "name": "恶魔之毅",
+          "description": "<p>花费1 点毁灭点，投掷3d6 进行检定。恶魔可对致命伤进行毅力检定，被抵消的承伤将直接无视，而非转化为震慑值。</p>"
+        },
+        "ksmai3xt2irz0cbe": {
+          "name": "分裂",
+          "description": "<p>粉色惧妖被击杀后，会分裂为两只蓝色惧妖。</p><p>相关条目：@UUID[Compendium.wng-core.actors.FMUN8WgN1bQrAXay]{Blue Horrors}</p>"
         }
       }
     },
     "6RByHP3INpgJFvah": {
       "name": "鲜血收割者",
       "tokenName": "鲜血收割者",
-      "description": "<p>鲜血收割者会在战场上统领放血鬼，使用基础相同的数值，仅作如下调整：技能默认技能9，警觉11（被动6），威吓10，格斗11奖励（BONUSES）血流成河！：每当10 米内有单位承受暴击或陷入流血状态，GM 获得1 点毁灭点。能力</p><p>行动：狂怒咆哮（Howl of Rage）鲜血收割者发动一次威吓互动攻击，每有1 名放血鬼在其5 米内，便获得+1 奖励骰。怒火：怒啸召唤（Wrathful Summoning:）每当鲜血收割者在怒火骰掷出6，便从亚空间召唤一名放血鬼。</p><p>相关条目：@UUID[JournalEntry.9gZW49WLsLbdbLxr.JournalEntryPage.smu35801387BbVqb]{奈瑟瑞斯}</p><blockquote><p>Slay without pity; triumph without remorse. You are the legions of Khorne, His favourite warriors. You shall bring defeat and death to His enemies. You shall crush </p><p style=\"text-align: right\"><em>—Rorath’rath the Skullweaver</em></p></blockquote>",
+      "description": "<p>鲜血收割者会在战场上统领放血鬼，使用基础相同的数值，仅作如下调整：技能默认技能9，警觉11（被动6），威吓10，格斗11奖励（BONUSES）血流成河！：每当10 米内有单位承受暴击或陷入流血状态，GM 获得1 点毁灭点。能力</p><p>相关条目：@UUID[JournalEntry.9gZW49WLsLbdbLxr.JournalEntryPage.smu35801387BbVqb]{奈瑟瑞斯}</p>",
       "items": {
         "5kQMIEoeX9k9CL36": {
           "name": "混沌",
@@ -148,13 +172,25 @@
               "name": "血流成河！"
             }
           }
+        },
+        "G1FINGmcMTZ2oNVt": {
+          "name": "狂怒咆哮",
+          "description": "<p>鲜血收割者发动一次威吓互动攻击，每有1 名放血鬼在其5 米内，便获得+1 奖励骰。</p>"
+        },
+        "aM8d7hnNtnT1jbLH": {
+          "name": "怒啸召唤",
+          "description": "<p>每当鲜血收割者在怒火骰掷出6，便从亚空间召唤一名@UUID[Compendium.wng-core.actors.mrGL9ZBxwYyR2d0v]{放血鬼}。</p>"
+        },
+        "sI4KAaLK04EUaQ8O": {
+          "name": "恐怖形态",
+          "description": "<p>任何能看到该敌人的角色都必须进行难度3 的恐惧检定。</p>"
         }
       }
     },
     "7UKeYNcz4mQ6dpIU": {
       "name": "兽人老大",
       "tokenName": "兽人老大",
-      "description": "<blockquote><p>Pretty flag. I will strip it from its pole and hang your flesh in its place.</p><p style=\"text-align: right\"><em>—Barrukk Life-breaker</em></p></blockquote><p>Ork Nobz are organic sledgehammers, hulking brutes whose fists are large enough to clamp around a man’s head and strong enough to rip it from his shoulders. To rise through an Ork mob is to be even tougher and more brutal than those clambering for power around you, and Nobz are born to the task. Larger than normal Orks, a Nob’s already massive musculature continues to thicken as they grow, as does their appetite for violence. Brawlers by nature, Nobz are always where the fighting is thickest, second only to a Warboss.</p><p>While lone Nobz tend to act as crude leaders for the Orks around them, a Warboss often forms his Nobz into a single mob, acting as his personal bodyguard. Crashing into battle wearing a nigh-impregnable suit of Mega Armour equipped with massive mechanical Power Klaws and wrist-mounted Shootas, these Mega Nobz tear through armoured vehicles and fortifications in their rush to get stuck in. Nobz work best when lording it over other Orks, though they are much more likely to charge than hang back behind a wall of Troops.</p><p>See the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.D1tKYYahjFParEtd]{兽人老大} Archetype for more information on these Orky elites. </p><blockquote class=\"sidebar\"><h3><em>@UUID[Compendium.wng-core.actors.I5SUiinbakm4GYTO]{超重装老大}</em></h3><p><em>What’s bigger, fightier, and shootier than an Ork Nob? A Nob in Mega-Armour — a Meganob! Ork Meganobz often lead other Nobz and mobs of Boyz into battle.</em></p></blockquote>",
+      "description": "<p>好靓的布啊。俺要把它从旗杆上扯下来，再把你的虾皮挂在上面。</p><p>——巴鲁克·碎命者（Barrukk Life-breaker）</p><p>@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.D1tKYYahjFParEtd]{兽人老大}是活体攻城锤，身形魁梧的猛兽，双拳大到能箍住人类头颅，力气足以将其从肩膀上生生扯下。要在兽人群体中上位，必须比周围所有争权夺利的家伙更凶悍、更残暴，而老大天生就是干这个的。</p><p>它们比普通兽人更高大，本就惊人的肌肉会随成长愈发壮硕，对暴力的渴望也愈发强烈。它们天生就是斗殴高手，永远冲在战斗最激烈的地方，地位仅次于战争头目。</p><p>单独的老大通常会充当周围兽人的粗野领袖，而战争头目常会把麾下老大编成一支帮派，作为自己的贴身护卫。那些身着近乎无敌的巨型机甲、配备巨型动力爪与腕部射枪的@UUID[Compendium.wng-core.actors.I5SUiinbakm4GYTO]{超重装老大}（Meganobz），会在冲锋中撕裂装甲载具与防御工事。</p><p>老大最擅长统领其他兽人，但它们更爱冲锋陷阵，而非躲在炮灰墙后指挥。更多关于这些精英兽人的信息，参见第115 页兽人老大。</p>",
       "items": {
         "3tlxd7ixmoguuso5": {
           "name": "重甲"
@@ -173,7 +209,8 @@
             "tYljDm26T8mH3X77": {
               "name": "俺们上"
             }
-          }
+          },
+          "description": "<p>若该威胁在回合开始时已陷入近战，则其近战攻击获得+2 伤害</p>"
         },
         "PYOM5wTElx910VBX": {
           "name": "突突枪",
@@ -183,10 +220,11 @@
           "name": "兽人"
         },
         "j4sultux8ijh5hm8": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
         },
         "oEgrBITIh9ymRwtK": {
-          "name": "棒棒雷"
+          "name": "棒棒雷",
+          "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
         },
         "rhy4q2bw7asmgmec": {
           "description": "<p>兽人（ORK）</p><p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
@@ -207,13 +245,25 @@
               "name": "决心"
             }
           }
+        },
+        "6lhkm43ch8uw7uzo": {
+          "name": "俺是老大！",
+          "description": "<p>消耗1 毁灭点数。10 米内所有带有兽人（<a class=\"keyword\">ORK</a>）关键词的友军，在格斗（反应）检定中获得+2 奖励骰。</p>"
+        },
+        "era9ACr81dzSz8Qd": {
+          "name": "兽人不败",
+          "description": "<p>每当10 米内有带有兽人（<a class=\"keyword\">ORK</a>）关键词的敌人死亡时，老大可消耗1 点震慑值。若如此，该兽人敌人可在死亡前立即发动一次攻击。</p>"
+        },
+        "tqrzefrpubcneahc": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点俺们上（’Ere We Go!）：若该威胁在回合开始时已陷入近战，则其近战攻击获得+2 伤害</p>"
         }
       }
     },
     "7vZ9TK64cLFVy49O": {
       "name": "灵族海盗",
       "tokenName": "灵族海盗",
-      "description": "<blockquote><p>Betrayal is inevitable. Each of us walks the stars alone. What I do not take from you, you will only use as means to take from me.</p><p style=\"text-align: right\"><em>—Drasar Yl’aqir</em></p></blockquote><p>Like Rangers, Eldar Corsairs have abandoned the relative safety of their Craftworld to follow the path of the Outcast, but Corsairs find little peace in simply wandering the stars. Unable to look inwards for meaning, they cast ambitious eyes out into the galaxy, hoping to find purpose in adventure, pleasure, and riches. It is this innate insecurity and fragility of self that leads Corsairs to be far more aggressive, even indirectly, than other Aeldari.</p><p>A Corsair is often found in lavish attire — fine tunics buttoned under flowing jackets or expensive cloaks. Their armour, too, is more decadent than that of other Aeldari with gilded or baroque plates forged into ceremonial battle-suits. Others bare their flesh, asserting their individuality through tattoos, piercings, and ritual scarring. Even a Corsair’s weapons are designed to accentuate the persona they embody, while some wield golden Shuriken Pistols and delicate rapiers, others carry wicked blades and toxic Needle weapons.</p><p>Aeldari Corsairs work with whoever serves their purposes best, whether other Corsairs with a common goal or mercenaries of other Species who are willing to throw themselves into the fray. Of course, when the going gets tough, such alliances rarely last long.</p><p>See the @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族} faction or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.EFsgMTl7Qf6mPudI]{灵族海盗} Archetype for more information on these pleasure-seeking, fast-fighting privateers.</p><blockquote class=\"sidebar\"><h3><em>@UUID[Compendium.wng-core.actors.RSs2LPfLNA3VRpc5]{海盗劫掠长}</em></h3><p><em>A Felarch is an accomplished veteran warrior who may lead a Mob of Corsairs. They replace their Shuriken Pistol and Corsair Sword with a Fusion Gun and a Power Sword.</em></p></blockquote>",
+      "description": "<p>背叛无可避免。我们每个人都独行于星海。我不从你这里夺取的东西，你只会用来反过来掠夺我。</p><p>—— 德拉萨尔・伊尔阿希尔（Drasar Yl’aqir）和游侠一样，@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}海盗抛弃了方舟世界相对安稳的生活，走上放逐之道，但海盗们并不满足于单纯在星海中漫游。</p><p>他们无法向内探寻存在的意义，于是将野心投向银河，试图在冒险、欢愉与财富中寻找目标。正是这种与生俱来的不安与自我脆弱，让海盗远比其他灵族更具侵略性，即便这种侵略性并不直白显露。</p><p>海盗通常身着华丽装束—— 精致束腰外衣外罩飘逸夹克，或是昂贵斗篷。他们的甲胄也比其他灵族更为奢靡，鎏金与繁复雕花板锻造成仪式战甲。也有海盗袒露身躯，以纹身、穿刺与仪式伤疤彰显个性。就连海盗的武器也在刻意烘托他们的形象：有人手持鎏金星镖手枪与精巧细剑，有人则挥舞凶戾利刃与剧毒针刺武器。</p><p>@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.EFsgMTl7Qf6mPudI]{灵族海盗}与任何能为其所用的人合作，无论是目标一致的其他海盗，还是愿意投身厮杀的异族佣兵。当然，一旦局势恶化，这类同盟极少能够长久。</p><p>更多关于这些寻欢作乐、迅捷善战的私掠者信息，参见第76 页灵族阵营，或第97 页海盗职业。</p><p>相关条目：@UUID[Compendium.wng-core.actors.RSs2LPfLNA3VRpc5]{海盗劫掠长}</p>",
       "items": {
         "cHkAWptlKxokOcgg": {
           "name": "灵族"
@@ -256,6 +306,21 @@
         "ueTuXr4xkzevIL4X": {
           "name": "星镖手枪",
           "description": "<p>易于使用、后坐力几乎为零，星镖手枪常被灵族使用——对他们而言，近距离的精准星镖齐射足以确保胜利。</p>"
+        },
+        "405xfnu7sron7w4r": {
+          "description": "<p>海盗团是灵族海盗的集体，这群投机的太空海盗皆抛弃过往生活，投身冒险与享乐。海盗团以情谊与共同目标维系的松散组织，可吸纳方舟灵族与黑暗灵族成员。</p><p>示例：绿钢海盗团、伊瑞尔的诡谲掠夺者、阳焰兄弟会、虚空之龙（Greensteel Corsairs,Yriel’s Eldritch Raiders, Sunblitz Brotherhood, Void Dragons）</p>"
+        },
+        "57Zf1fyRmZsI4bzz": {
+          "name": "非凡平衡",
+          "description": "<p>海盗在使用体能（S）进行互动攻击时，获得+ 1 奖励骰。鲁莽弃置（Reckless Abandon）：海盗在全力攻击时，额外获得+ 2 奖励骰。</p>"
+        },
+        "ezOQjRFksBtoyxug": {
+          "name": "鲁莽弃置",
+          "description": "<p>海盗在全力攻击时，额外获得+ 2 奖励骰。</p>"
+        },
+        "z2yySSUfYTDKy0z0": {
+          "name": "割袍同盟",
+          "description": "<p>海盗帮派在击杀一名敌人之前，所有检定获得+ 2 奖励骰；若其中一名海盗被击杀，则该奖励骰移除。</p>"
         }
       }
     },
@@ -306,13 +371,17 @@
         "vCcnusGgdQ19MGRO": {
           "name": "破片手雷",
           "description": "<p>结构紧凑、易于制造，简单到哪怕最原始的蛮荒世界人都会使用，破片手雷是全帝国最常用的反人员爆破物。</p>"
+        },
+        "gChe1nIaEcDoftgM": {
+          "name": "坚守！",
+          "description": "<p>老兵可将一次行动或检定替换为领导力。</p>"
         }
       }
     },
     "BOaMSQb8f6tYscnr": {
       "name": "寻道者",
       "tokenName": "寻道者",
-      "description": "<blockquote><p>To wander the stars without destination is to fall to the deepest agonies. The light of each moment is too fleeting, too fragile a thing to discern purpose from. </p><p style=\"text-align: right\"><em>—Taldar Asuleth</em></p></blockquote><p>Armed with a specialised Long Rifle and shrouded by chameleon cloaks, Rangers are able to blend into almost any environment. Most enemies will not know what hit them when a Long Rifle shot finds its mark. Decades, sometimes centuries of exploring the most inhospitable environments and ruined worlds mean that Rangers can move through even the densest terrain as though it were open ground, leaving their prey little hope of escape. </p><p>Rangers are often forced to cooperate with those they cross paths with to survive or advance their own agenda and have been known to offer up their services as scouts, trackers, and assassins. Though a Ranger may occasionally accompany a Rogue Trader or Inquisitor, their presence is only ever temporary. A Ranger’s only true allegiance is to the Path, and where it calls, they will follow. Like all Eldar, they are agile, swift, and highly intelligent — traits honed by exposure to strange stars and distant planets.</p><p>At higher Tiers, a squadron of highly trained Rangers working together efficiently to neutralise targets makes for an interesting and dramatic Threat. See the @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族} Faction or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.LcbgptXi6NHREX4T]{游侠} Archetype for more information on the webway wanderers still loyal to their Craftworlds.</p><blockquote class=\"sidebar\"><h3><em>@UUID[Compendium.wng-core.actors.BOaMSQb8f6tYscnr]{寻道者}</em></h3><p><em>Rarely, Rangers walk the Path of the Outcast for centuries, becoming especially adept at survival and infiltration.</em></p></blockquote>",
+      "description": "<p>极少数@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.LcbgptXi6NHREX4T]{游侠}会在放逐之道上行走数百年，成为生存与渗透的极致专家。@UUID[Compendium.wng-core.actors.BOaMSQb8f6tYscnr]{寻道者}使用与@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}游侠相同的基础数据，仅作如下强化：</p>",
       "items": {
         "5pn36kzrxc78u0bg": {
           "description": "<p>方舟灵族（ASURYANI）</p><p>灵族对居住在方舟世界、恪守戒律的族人的称呼。</p>"
@@ -363,6 +432,13 @@
         },
         "z37sbk4a762v5xfl": {
           "name": "狙击"
+        },
+        "5yea8iwuomfn9ind": {
+          "description": "<p>方舟世界是如小型行星般巨大的灵骨虚空舰，居住着大量方舟灵族。每个方舟世界都有独特文化，由收纳逝者灵魂的无限回路供能。</p><p>示例：乌卡里(Ul-Khari)、艾达洛克(Alaitoc)、贝尔坦(Biel-Tan)、伊扬登(Iyanden)</p>"
+        },
+        "34qulq780fbw5xnp": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有2 点NPC 毁灭点（Ruin）。</p>"
         }
       }
     },
@@ -382,7 +458,8 @@
           "description": "<p>这些大型手枪吵闹又粗糙。发射的弹药塞满了过量火药，几乎只有在极近距离才有用。</p>"
         },
         "JB3d3QPIqTVC2QZy": {
-          "name": "棒棒雷"
+          "name": "棒棒雷",
+          "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
         },
         "Qk79MtS5zMrjSXhH": {
           "name": "兽人",
@@ -402,17 +479,19 @@
           }
         },
         "ixozmahb4oa3al54": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
         },
         "j449fmzs0n5r613s": {
           "name": "毅力",
           "description": "消耗 1 点毁灭点，投掷 4d6。"
         },
         "prm1yrlmxssryrld": {
-          "name": "深陷鏖战"
+          "name": "杀进去！",
+          "description": "<p>兽人小子向最近的敌人发起冲锋，胡乱射击手枪。作为冲锋的一部分，进行一次射击（敏捷）检定对抗目标防御；若命中则不造成伤害，但兽人小子30 米内的所有敌人必须进行难度3 的恐惧检定。</p>"
         },
         "z5Zn70CYtRH9RosK": {
-          "name": "棒棒雷"
+          "name": "棒棒雷",
+          "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
         },
         "zCg3aku6t9knvNIe": {
           "name": "砍砍",
@@ -423,7 +502,7 @@
     "CUBuUvFe1mnJGAc9": {
       "name": "时空追猎角斗士",
       "tokenName": "时空追猎角斗士",
-      "description": "<p>属性调整：防御（Defence）5，抗性（Resilience）8，速度（Speed）5行动（ACTION）：电击鞭（Shock Whip）：8 +2 额外伤害骰/ 射程4 / 剧痛（Agonising）、破甲(2)（Rending (2)）</p><p>毅力（DETERMINATION）：风暴盾（Storm Shield）消耗1 点毁灭点，投掷4d6 进行检定。该威胁可对致命伤（Mortal Wounds）进行毅力检定。</p><p>相关条目：@UUID[Compendium.wng-core.actors.Kp0UZ7HTE2G4kjaC]{时空角斗士}</p><blockquote>\n<p>Your blood sings to me when it hits the sand.</p>\n<p style=\"text-align: right;\"><em>&mdash;Grax Steelheart, Champion of Portonian</em></p>\n</blockquote>",
+      "description": "<p>属性调整：防御（Defence）5，抗性（Resilience）8，速度（Speed）5</p><p>相关条目：@UUID[Compendium.wng-core.actors.Kp0UZ7HTE2G4kjaC]{时空角斗士}</p>",
       "items": {
         "CLDZkdTy15v1uSx1": {
           "name": "机械修会",
@@ -452,7 +531,8 @@
             "iVQcA0tr1tpyTgj9": {
               "name": "风暴盾"
             }
-          }
+          },
+          "description": "<p>消耗1 点毁灭点，投掷4d6 进行检定。该威胁可对致命伤（Mortal Wounds）进行毅力检定。</p>"
         },
         "twlanjkpz4t27vml": {
           "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
@@ -462,13 +542,17 @@
         },
         "zsrwifuiisy7fyye": {
           "description": "<p>机械修会（ADEPTUS MECHANICUS）</p><p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
+        },
+        "lfq7bg6wgpt4nupz": {
+          "name": "借时续命",
+          "description": "<p>以自由动作，对射程内任意目标发动一次攻击。</p>"
         }
       }
     },
     "CcdEM9bli0Sc4xAn": {
       "name": "伺服颅骨",
       "tokenName": "伺服颅骨",
-      "description": "<blockquote>\n<p>Whirr. Click.</p>\n<p style=\"text-align: right;\"><em>&mdash;&lsquo;Skully&rsquo;, beloved Servo-Skull of Inquisitor Lucetta Gargreve</em></p>\n</blockquote>\n<p>Servo-Skulls are Human skulls that have been fitted with support systems and an anti-grav motor, usually the sacrificed remains of a terminal favoured servant, or a low-ranking member of the Adeptus Mechanicus. Often seen flitting around laboratories of Tech-Priests, Administratum archives, and along the trenches of battlefields on the fringes of Imperial space, their small size and manoeuvrability allow them to enter otherwise inaccessible spaces or hazardous areas, as well as the ability to act as additional &lsquo;eyes and ears&rsquo; for their masters. The Adeptus Mechanicus regard these creations as excellent servants, and their Machine Spirits as exceptionally faithful and pure. Some Inquisitors use Servo-Skulls as a proxy for their own senses. It is rumoured that Inquisitor Lucetta Gargreve invested parts of her consciousness in a specially-customised Servo-Skull, but such an act would be heresy; after her death, Gargreve&rsquo;s Servo-Skull was never found.</p>\n<p>Servo-Skulls are capable of communication but their Machine Spirits are rudimentary, only able to provide information drawn from their data banks. Most Servo-Skulls possess a variety of useful devices: a Vox system, Illuminator, Ident Scanner, a Pict-Relay, and Cogitator link to its master. Some are&nbsp;optimised for a specific purpose, possessing a built-in Medicae Diagnostor,&nbsp; Laud Hailer, or Multi-Tool. Dissector Skulls have a disturbing selection of sharp Monoscalpels, while Gun-Skulls possess a pistol-sized weapon wielded with machined accuracy.&nbsp;</p>\n<p>Servo-Skulls are difficult to hit due to their small size, and are most likely to be the scout or assistant for a larger force.</p>\n<blockquote class=\"sidebar\">\n<h3><em>OTHER SERVO-SKULLS</em></h3>\n<p><em>@UUID[Compendium.wng-core.actors.rDrFsjzv1JBP9p1N]{枪炮颅骨}: Some Servo-Skulls are upgraded to Gun-Skulls armed with pistol weapons. A Laspistol is the most common armament.</em></p>\n<p><em>@UUID[Compendium.wng-core.actors.gX21zTs43QIx8UXV]{解剖颅骨}: A few Servo-Skulls are equipped with medical or interrogation tools, suited for close combat if necessary.</em></p>\n</blockquote>",
+      "description": "<p>“嗡……咔哒。”——“骷髅头”，审判官卢塞塔·加格雷夫（Rlucetta Gargreve）心爱的伺服颅骨</p><p>伺服颅骨是植入了生命维持系统与反重力引擎的人类颅骨，通常来自牺牲的忠心仆人，或是机械教低阶成员。</p><p>它们常穿梭于技术神甫的实验室、行政星球的档案库，以及帝国边境的战场战壕中。小巧的体型与极强的机动性，让它们能进入常人无法抵达的空间或危险区域，同时为主人充当额外“耳目”。</p><p>机械修会将这些造物视为绝佳的仆人，认为机魂无比忠诚纯粹。部分审判官会用伺服颅骨延伸自身的感官。有流言称，审判官卢塞塔·加格雷夫将部分意识注入了一台特制伺服颅骨中——虽然此行为本属异端；而在她死后，这台颅骨便彻底失踪了。</p><p>伺服颅骨具备通讯能力，但机魂极为原始，仅能调取数据库中的信息。大多数伺服颅骨搭载了多种实用设备：音阵通讯器、照明器、身份扫描仪、影像中继器，以及与主人相连的沉思者接口。</p><p>部分型号为特定用途优化，内置医疗诊断仪、布道扬声器或多功能工具。@UUID[Compendium.wng-core.actors.gX21zTs43QIx8UXV]{解剖颅骨}配备了令人不安的锋利单刃解剖刀，而@UUID[Compendium.wng-core.actors.rDrFsjzv1JBP9p1N]{枪炮颅骨}则以机械精度操控手枪级武器。</p><p>伺服颅骨因体型极小而极难击中，通常作为大部队的侦察兵或辅助单位登场。</p><p>其他伺服颅骨型号</p><p>枪炮颅骨（GUN-SKULL）：部分伺服颅骨被升级为枪炮颅骨，配备手枪类武器，最常见的是激光手枪。</p><p>激光手枪：7 +1 额外伤害骰/ 射程6-12-18 / 射速1 / 手枪、可靠</p><p>解剖颅骨（DISSECTOR-SKULL）：少数伺服颅骨配备医疗或审讯工具，必要时可用于近战。</p><p>单分子刃：6 +2 额外伤害骰/ 穿甲值-1 / 射程1 / 撕裂(1)</p>",
       "items": {
         "6nzeyz4k068q3egl": {
           "description": "<p>机仆（SERVITOR）</p><p>人工智能，即可憎的智能，是机械神教的禁忌之罪。教团制造的诸多机械仆从，皆以生物大脑为核心，辅以神圣机械构造。</p>"
@@ -499,6 +583,14 @@
               "name": "毅力"
             }
           }
+        },
+        "j291bhz6d5k79c4c": {
+          "name": "辅助者",
+          "description": "<p>10 米范围内的所有友方精英或敌手，在所有技能检定中获得+2 奖励骰。</p>"
+        },
+        "tv3lctfaozncuvk8": {
+          "name": "钢魂",
+          "description": "<p>不受任何针对心智的能力影响，且永远无需进行决心检定即可持续作战。辅助者（Assistant）：10 米范围内的所有友方精英或敌手，在所有技能检定中获得+2 奖励骰。</p>"
         }
       }
     },
@@ -536,6 +628,10 @@
         },
         "nwbvr64lfi8m7m8h": {
           "description": "<p>纳垢（NURGLE）</p><p>混沌邪神之一，瘟疫之神，主宰疾病、腐朽与熵灭。</p>"
+        },
+        "gjubt78uf5jo1zgm": {
+          "name": "行尸走肉",
+          "description": "<p>该威胁自动通过决心检定。</p>"
         }
       }
     },
@@ -572,13 +668,47 @@
         },
         "w0r4g2Y1Xhoia7cX": {
           "name": "阿斯塔特修会"
+        },
+        "48rtii0vsptmy7cb": {
+          "name": "湮灭（ANNIHILATION）痛苦之训",
+          "description": "<p>当NPC 死亡时，GM 获得2 点毁灭点。</p>"
+        },
+        "94yfsfhekrrcuqip": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）扭曲触须（Writhing Tentacles）：可对所有陷入近战纠缠的敌人发动多次攻击，不受难度等级惩罚</p>"
+        },
+        "9hi4mv8d4eux1qj7": {
+          "description": "<p>崇拜混沌邪神者可能获赐混沌印记，是黑暗诸神恩宠的邪恶显现，标志着凡人成为混沌仆从。多数叛徒身上烙有混沌无分的八芒星印记，也有部分人专一崇拜某位邪神，获得专属印记。</p>"
+        },
+        "fn0exgc8rq42stgq": {
+          "description": "<p>混沌星际战士的叛变军团各自以不同方式崇拜混沌诸神，却皆是卑劣的叛徒。有的军团人数成千上万，有的则是由共同目标维系的小型战帮，散布于银河与恐怖的亚空间之中。</p><p>示例：黑色军团、死亡守卫、怀言者</p>"
+        },
+        "lpA3rsKbPvlqikpf": {
+          "name": "长战老兵",
+          "description": "<p>消耗1 点毁灭点，本回合该NPC 的所有攻击，额外增加等同于游戏阶位的额外伤害骰。</p>"
+        },
+        "lw3o4heoirlj29w2": {
+          "name": "恶魔之毅",
+          "description": "<p>花费1 点毁灭点，投掷9d6 进行检定。恶魔可对致命伤进行毅力检定，被抵消的承伤将直接无视，而非转化为震慑值。</p>"
+        },
+        "lx1a97w6n2cbghj7": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有4 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "qdoovjtofo5vge8t": {
+          "name": "扭曲触须",
+          "description": "<p>可对所有陷入近战纠缠的敌人发动多次攻击，不受难度等级惩罚</p>"
+        },
+        "zg6LcBBbR72E8daa": {
+          "name": "变异之海",
+          "description": "<p>恶魔扭曲宿主形态，为战斗做准备。在任何与该NPC 的战斗开始时，为其施加一项@UUID[RollTable.9Na4hmDRZlV0kX48]{重度变异}。你可在遭遇该敌人时，或是跑团前，在重度变异表（第288 页）上掷骰决定。</p>"
         }
       }
     },
     "FHkT3lbtKMUpw2Cb": {
       "name": "混沌星际战士",
       "tokenName": "混沌星际战士",
-      "description": "<blockquote>\n<p>A hundred lifetimes of murder and still the thrill of combat calls to me.</p>\n<p style=\"text-align: right;\"><em>&mdash;Ashesh Kushal Siddhran, Pleasure Prince of Slaanesh</em></p>\n</blockquote>\n<p>The fall of a Space Marine is a tragedy, the dark echo of the best that Humanity has to offer. Treacherous, narcissistic warmongers, they fight for no cause save their own.</p>\n<p>The corrupting influence of the Warp twists and mutates his ceramite armour, sprouting grotesque growths of bone and glowing daemonic runes. As an Astartes succumbs further to the dark will of the Ruinous Powers, his armour may even fuse with his flesh in a hideous mockery of the Black Carapace. Their weapons, too, are reforged &mdash; gun barrels take on the form of leering mouths, and swords become cruel talons. Their frightening visage is a physical manifestation of their traitorous allegiance, adorned with skulls and strips of tattered flesh.</p>\n<p>No Space Marine&rsquo;s fall is alike. Some simply thirsted for power, giving themselves wholly to the Dark Gods. Some believed Horus to be right, and followed him willingly from the Emperor&rsquo;s light. Others were caught in Warp-storms, left with little choice but to beg the Dark Gods for salvation, and damn themselves in the process.</p>\n<p>Most are ancient, having turned their backs on the Imperium at the dawn of the Horus Heresy, but time moves differently in the Realm of Chaos, the churning currents of the Warp distorting temporal logic. Many Chaos Space Marines emerge into real space having lost only a few moments since the siege of the Emperor&rsquo;s Palace. Others have travelled untold plains, explored vast swathes of the galaxy, and amassed power close to that of a towering Daemon Prince.</p>\n<p>Whatever their past, all Chaos Space Marines are united by one purpose: to see the galaxy consumed by war. They know only hatred, a gnawing hunger for the utter and total destruction of the worlds they once crusaded to save. A Chaos Space Marine makes a truly terrifying Adversary as a lasting enemy &mdash; Humanity&rsquo;s corruption given form.</p>\n<blockquote class=\"sidebar\">\n<h3><em>ASPIRING CHAMPION</em></h3>\n<p><em>An @UUID[Compendium.wng-core.actors.HpwVd3kCDxCpOfij]{野心勇士} is a Chaos Space Marine who leads a band of heretic Astartes.</em></p>\n</blockquote>",
+      "description": "<p>“历经百世杀戮，战斗悸动仍在召唤。”</p><p>—— 阿什什・库沙尔・西德兰（Ashesh Kushal Siddhran），色孽欢愉亲王星际战士的堕落是一场悲剧，是人类至强之躯投下的黑暗倒影。他们是背信弃义、自恋残暴的战争狂人，不为任何大义而战，只为自身私欲厮杀。</p><p>亚空间腐化力量扭曲、变异着他们的陶钢装甲，滋生出怪诞的骨质增生与发光的恶魔符文。当阿斯塔特越发屈从于毁灭大能的黑暗意志时，他们的装甲甚至会与血肉熔为一体，化作对黑色甲壳的丑恶亵渎仿制品。</p><p>武器也被重铸—— 枪管化为狞嘴，剑身变成残爪。可怖的面容正是其背叛效忠的实体显现，装饰着颅骨与破碎的血肉布条。没有两名星际战士的堕落之路完全相同。</p><p>有人单纯渴求力量，将自身彻底献给黑暗诸神；有人坚信荷鲁斯的正义，自愿追随他背离帝皇之光；还有人困于亚空间风暴，别无选择只能向黑暗诸神祈求救赎，就此堕入万劫不复。</p><p>他们中的大多数都极为古老，在荷鲁斯叛乱之初便背弃帝国，但在混沌领域中，时间的流逝截然不同，翻涌的亚空间之流扭曲了时空法则。</p><p>许多混沌星际战士踏入现实空间时，距离帝皇宫围城之战仿佛只过去片刻；另一些则穿行过无数位面，探索了银河的广袤疆域，积攒起近乎恶魔亲王的恐怖力量。</p><p>无论过往如何，所有混沌星际战士都怀着同一个目标：见证银河被战火吞噬。他们心中唯有憎恨，以及对那些曾为之远征守护的世界，施以彻底毁灭的饥渴。混沌星际战士作为宿敌，是真正令人恐惧的强敌—— 是人类自身腐化堕落的具现。</p><p>相关条目：@UUID[Compendium.wng-core.actors.HpwVd3kCDxCpOfij]{野心勇士}</p>",
       "items": {
         "7b2xcPWBB7up65PM": {
           "name": "爆弹手枪",
@@ -649,13 +779,27 @@
               "name": "恐虐"
             }
           }
+        },
+        "79qtjk6vcure9l0x": {
+          "description": "<p>混沌星际战士的叛变军团各自以不同方式崇拜混沌诸神，却皆是卑劣的叛徒。有的军团人数成千上万，有的则是由共同目标维系的小型战帮，散布于银河与恐怖的亚空间之中。</p><p>示例：黑色军团、死亡守卫、怀言者</p>"
+        },
+        "xulp72fyrlyepexe": {
+          "description": "<p>崇拜混沌邪神者可能获赐混沌印记，是黑暗诸神恩宠的邪恶显现，标志着凡人成为混沌仆从。多数叛徒身上烙有混沌无分的八芒星印记，也有部分人专一崇拜某位邪神，获得专属印记。</p>"
+        },
+        "OwxS2oBvW35nI5uy": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）。</p>"
+        },
+        "ebipfh0cd8p0sklv": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有1 点NPC 毁灭点（Ruin）。</p>"
         }
       }
     },
     "FMUN8WgN1bQrAXay": {
       "name": "蓝色惧妖",
       "tokenName": "蓝色惧妖",
-      "description": "<blockquote>\n<p>I am many made one.</p>\n<p style=\"text-align: right;\"><em>&mdash;Tyzek V&rsquo;th, Changebringer of Tzeentch</em></p>\n</blockquote>\n<p>Horrors claim a mastery of the Warp far beyond most mortals, revelling in their progenitor Tzeentch&rsquo;s status as the greatest sorcerer in any realm. Horrors manifest their power as spheres of change-fire that bypass armour to burn and mutate body and soul, or psychic bolts that rip asunder any physical form in their path. The largest of these Daemons are @UUID[Compendium.wng-core.actors.2b6robnVsrxATcUR]{Pink Horrors}, which caper across the battlefield like leering, excited children, burning everything in their wake. A slain @UUID[Compendium.wng-core.actors.2b6robnVsrxATcUR]{粉色惧妖} splits into two Blue Horrors, coalescing into two smaller Daemons until there is not enough Warp energy left to sustain further manifestations. The Blue Horror splits further into two @UUID[Compendium.wng-core.actors.M71NBL8NIqKkQYLp]{Brimstones} when damaged, tiny Daemons of living Warpfire that burn with hatred and swarm forward to consume their foe. Horrors care nothing for their own safety, gleeful at the prospect of the change their deaths will cause to their forms. The replicating nature of Horrors makes them a devastating adversary, but also gives characters opportunities to learn and adapt their strategy. Adding more than one at lower Tiers may make the fight overwhelming for the Agents, but at higher Tiers a capering group of Horrors are a constantly changing challenge.</p>",
+      "description": "<p>@UUID[Compendium.wng-core.actors.2b6robnVsrxATcUR]{粉色惧妖}被击杀后，会分裂为两只蓝色惧妖。蓝色惧妖的基础属性与粉色惧妖完全一致，仅需调整以下内容：</p><p>相关条目：@UUID[Compendium.wng-core.actors.2b6robnVsrxATcUR]{Pink Horrors}、@UUID[Compendium.wng-core.actors.M71NBL8NIqKkQYLp]{Brimstones}</p>",
       "items": {
         "ZRRWUwnKdreAlgz3": {
           "name": "混沌",
@@ -688,6 +832,14 @@
         },
         "lx7ql8s3q88tv58x": {
           "description": "<p>奸奇（TZEENTCH）</p><p>混沌邪神之一，万变之主，主宰命运、野心与巫术。</p>"
+        },
+        "ksmai3xt2irz0cbe": {
+          "name": "分裂",
+          "description": "<p>蓝色惧妖被击杀后，会分裂为两只硫磺惧妖。</p><p>相关条目：@UUID[Compendium.wng-core.actors.M71NBL8NIqKkQYLp]{Brimstone Horrors}</p>"
+        },
+        "8w31lhth0f76w1ke": {
+          "name": "恐怖形态",
+          "description": "<p>任何能看到该敌人的角色都必须进行难度3 的恐惧检定。</p>"
         }
       }
     },
@@ -767,14 +919,38 @@
             "TPPNoiPssy6hgMaU": {
               "name": "星际战士植入体"
             }
-          }
+          },
+          "description": "<p>从星际战士植入体规则（见第75 页）中，为行动获得额外奖励骰与选项。混沌印记（Mark of Chaos）：拥有混沌印记（见第136 页）</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp#space-marine-implants]{19 implants}</p>"
+        },
+        "3ih53zfmfj3vvjw7": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）。</p>"
+        },
+        "79qtjk6vcure9l0x": {
+          "description": "<p>混沌星际战士的叛变军团各自以不同方式崇拜混沌诸神，却皆是卑劣的叛徒。有的军团人数成千上万，有的则是由共同目标维系的小型战帮，散布于银河与恐怖的亚空间之中。</p><p>示例：黑色军团、死亡守卫、怀言者</p>"
+        },
+        "ebipfh0cd8p0sklv": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有1 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "jDbKE9zM4PT8zEuH": {
+          "name": "长战老兵",
+          "description": "<p>消耗1 点毁灭点，本回合该NOC 的所有攻击，额外增加等同于游戏阶位的额外伤害骰。</p>"
+        },
+        "xulp72fyrlyepexe": {
+          "description": "<p>崇拜混沌邪神者可能获赐混沌印记，是黑暗诸神恩宠的邪恶显现，标志着凡人成为混沌仆从。多数叛徒身上烙有混沌无分的八芒星印记，也有部分人专一崇拜某位邪神，获得专属印记。</p>"
+        },
+        "xZuZ7cb0TGveWYdR": {
+          "name": "伪帝去死！",
+          "description": "<p>消耗1 点毁灭进行冲锋，攻击检定获得+ 2 奖励骰。</p>"
         }
-      }
+      },
+      "description": "<p>野心勇士是统领着一群异端阿斯塔特的混沌星际战士，拥有以下额外装备与毁灭能力：动力剑：13 +4 额外伤害骰/ 穿甲值- 3 / 射程1 / 格挡</p><p>毁灭：伪帝去死！消耗1 点毁灭进行冲锋，攻击检定获得+ 2 奖励骰。混沌星际战士（CHAOS SPACE MARINE）</p>"
     },
     "I5SUiinbakm4GYTO": {
       "name": "超重装老大",
       "tokenName": "超重装老大",
-      "description": "<blockquote><p>Pretty flag. I will strip it from its pole and hang your flesh in its place.</p><p style=\"text-align: right\"><em>—Barrukk Life-breaker</em></p></blockquote><p>Ork Nobz are organic sledgehammers, hulking brutes whose fists are large enough to clamp around a man’s head and strong enough to rip it from his shoulders. To rise through an Ork mob is to be even tougher and more brutal than those clambering for power around you, and Nobz are born to the task. Larger than normal Orks, a Nob’s already massive musculature continues to thicken as they grow, as does their appetite for violence. Brawlers by nature, Nobz are always where the fighting is thickest, second only to a Warboss.</p><p>While lone Nobz tend to act as crude leaders for the Orks around them, a Warboss often forms his Nobz into a single mob, acting as his personal bodyguard. Crashing into battle wearing a nigh-impregnable suit of Mega Armour equipped with massive mechanical Power Klaws and wrist-mounted Shootas, these Mega Nobz tear through armoured vehicles and fortifications in their rush to get stuck in. Nobz work best when lording it over other Orks, though they are much more likely to charge than hang back behind a wall of Troops.</p><p>See the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.D1tKYYahjFParEtd]{兽人老大} Archetype for more information on these Orky elites. </p><blockquote class=\"sidebar\"><h3><em>MEGANOBZ</em></h3><p><em>What’s bigger, fightier, and shootier than an Ork Nob? A Nob in Mega-Armour — a Meganob! Ork Meganobz often lead other Nobz and mobs of Boyz into battle.</em></p></blockquote>",
+      "description": "<p>什么比老大更大、更能打、火力更猛？穿巨型机甲的老大——超级大佬！兽人超重装老大常率领其他老大与小子帮派作战，基础属性与@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.D1tKYYahjFParEtd]{兽人老大}完全一致，仅需调整以下内容：</p><p>属性力量：10，抗性：15，速度：6（无法奔跑或冲刺）</p>",
       "items": {
         "4u1plc4mdm6ulmao": {
           "name": "毅力",
@@ -809,10 +985,11 @@
           }
         },
         "j4sultux8ijh5hm8": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
         },
         "kyuyBRDhliuWFW25": {
-          "name": "动力爪"
+          "name": "动力爪",
+          "description": "<p>这些笨重的钳形武器依靠液压驱动凶悍爪刃，每片刃都被炽烈力场包裹，紧紧咬住不幸的目标，以无情的力量碾压、切割。</p><p>兽人近战武器（ORKMELEEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度关键词</p><p>砍砍(力量</p>"
         },
         "rhy4q2bw7asmgmec": {
           "description": "<p>兽人（ORK）</p><p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
@@ -824,6 +1001,10 @@
               "name": "俺们上"
             }
           }
+        },
+        "tqrzefrpubcneahc": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p>"
         }
       }
     },
@@ -858,10 +1039,12 @@
             "tYljDm26T8mH3X77": {
               "name": "俺们上"
             }
-          }
+          },
+          "description": "<p>若该威胁在回合开始时已陷入近战，则其近战攻击获得+2 伤害</p>"
         },
         "UyVMMbYfK2vC0CVV": {
-          "name": "动力爪"
+          "name": "动力爪",
+          "description": "<p>这些笨重的钳形武器依靠液压驱动凶悍爪刃，每片刃都被炽烈力场包裹，紧紧咬住不幸的目标，以无情的力量碾压、切割。</p><p>兽人近战武器（ORKMELEEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度关键词</p><p>砍砍(力量</p>"
         },
         "gwz323l4qgu322im": {
           "description": "<p>兽人（ORK）</p><p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
@@ -871,14 +1054,33 @@
           "description": "消耗 1 点毁灭点，投掷 4d6。"
         },
         "vjbl8qzaglt3a1y5": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
+        },
+        "7oYCEZsL2bwuNsRa": {
+          "name": "疯医盲盒",
+          "description": "<p>痛苦小子以一个简单动作，对一名友军进行难度3 的医疗（智力）检定。每灵活调整1 个卓越标识，目标额外恢复1 点承伤。若痛苦小子掷出异变，则检定失败，目标额外承受1 点承伤。</p><p>·动力爪（Power Klaw）：伤害11 +5ED / 穿甲- 3 / 射程1 / 残暴、笨重（3）、WAAAGH！</p><p>·脏针筒（’Urty Syringe）：伤害8 +2ED / 破甲（6）</p>"
+        },
+        "k2fwjh6pz5qha8zl": {
+          "name": "速修",
+          "description": "<p>痛苦小子立即执行一次疯医盲盒简单动作。</p>"
+        },
+        "qzFKhrgkFOF2yfnY": {
+          "name": "·战地手术"
+        },
+        "z9lvl8w7jfp862uy": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "zkvk546056tcprg6": {
+          "name": "生化小子",
+          "description": "<p>伴随痛苦小子作战的兽人敌人中，可拥有与本局阶位数量相等的个体配备生化义体。俺们上（’Ere We Go!）：若该威胁在回合开始时已陷入近战，则其近战攻击获得+2 伤害</p>"
         }
       }
     },
     "Kp0UZ7HTE2G4kjaC": {
       "name": "时空角斗士",
       "tokenName": "时空角斗士",
-      "description": "<blockquote>\n<p>Your blood sings to me when it hits the sand.</p>\n<p style=\"text-align: right;\"><em>&mdash;Grax Steelheart, Champion of Portonian</em></p>\n</blockquote>\n<p>A brutal union of flesh and metal, a Chrono Gladiator is forced to undergo extreme augmetic enhancement to become a killing machine. A clock in their nervous system constantly ticks down to their death, only reset through the act of killing. Some are criminals sentenced to &lsquo;death by Chrono&rsquo;, while others are victims of enslavement, or unfortunate debtors who give their lives to settle their account.</p>\n<p>Few escape the toll their gross augmentation takes on their sanity. Those that are able to make their peace with their new life rise to new heights of power as bodyguards and assassins. Others are warped in both mind and body: the Timekeeper of Hive Testimonium on Gilead Primus marks their kills with the precise time of death daubed on the walls above their victims, sustaining decades of life through bursts of violence.</p>\n<p>Chronos are physically powerful, with augmentations such as oversized hydraulic claws, buzz-saw arms, iron lungs and piston-driven legs. Most have subdermal armour and chemically-induced resistance to pain. A Chrono&rsquo;s behaviour depends on how much of their humanity they retain &mdash; some protect fragile lives outside their bloody business. Others have lost themselves to a red rage, immune to reason or compassion. All of them know it is only a matter of time, and may attack allies when their precious seconds are running slim. Chrono Gladiators are a terrifying foe to throw against characters, whether fighting for their lives in a Scum Pit or hunting them down through the chaotic corridors of a Hive.&nbsp;</p>\n<blockquote class=\"sidebar\">\n<h3><em>CUSTOM CHRONO</em></h3>\n<p><em>Some Chrono Gladiators are outfitted with different weapons.</em></p>\n<p><em>@UUID[Compendium.wng-core.actors.1kVdjKmUaRQ4XBsu]{时空剪刀手}</em></p>\n<p><em>@UUID[Compendium.wng-core.actors.CUBuUvFe1mnJGAc9]{时空追猎者}</em></p>\n</blockquote>",
+      "description": "<p>“鲜血溅在沙地上时，简直是在为我歌唱。”</p><p>——格拉克斯·钢心(Grax Steelheart)，波托尼亚(Portonian)角斗冠军</p><p>时空角斗士是血肉与金属的残暴结合。他们被迫接受极端的机械强化改造，沦为彻头彻尾的杀戮机器。一套嵌入神经系统的计时装置，正一刻不停地倒数着死亡，唯有亲手杀戮，才能重置致命倒计时。</p><p>他们中有的是罪犯，被判处“时空死刑”；有的是被奴役的受害者；还有些是走投无路的债务人，以生命偿还债务。</p><p>极少有人能在这种扭曲重度改造下保住心智。少数接受了自身命运的角斗士，会以保镖或刺客身份攀上力量的新高峰。另一些则身心彻底畸变——比如基列德主星“证言巢都”(Hive Testimonium)的时空看守者(Timekeeper)，会在受害者尸体旁的墙壁上，用鲜血精确涂下死亡时间，靠场场暴力续命数十年。</p><p>时空角斗士体魄强悍，改造五花八门：巨型液压利爪、电锯臂、铁肺、活塞驱动的双腿等等。大多数人皮下植入装甲，并通过药物彻底钝化痛觉。</p><p>一名时空角斗士的行为，完全取决于他们还保留着多少人性：有人会在血腥生涯之外，守护脆弱生命；另一些则彻底沉沦在猩红狂怒中，不讲道理、毫无怜悯。</p><p>所有人都清楚，死亡只是时间问题。当宝贵生命秒数所剩无几时，他们甚至可能对盟友出手。</p><p>无论在渣滓斗兽场里为活命而战，还是在巢都混乱的廊道中追杀玩家角色，时空角斗士都是足以令玩家胆寒的恐怖敌人。</p><p>相关条目：@UUID[Compendium.wng-core.actors.1kVdjKmUaRQ4XBsu]{时空剪刀手}、@UUID[Compendium.wng-core.actors.CUBuUvFe1mnJGAc9]{时空追猎者}</p>",
       "items": {
         "1pn3ufodwubfnyxt": {
           "name": "毅力",
@@ -909,6 +1111,10 @@
         },
         "zsrwifuiisy7fyye": {
           "description": "<p>机械修会（ADEPTUS MECHANICUS）</p><p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
+        },
+        "lfq7bg6wgpt4nupz": {
+          "name": "怒火（WRATH）借时续命",
+          "description": "<p>以自由动作，对射程内任意目标发动一次攻击。</p>"
         }
       }
     },
@@ -931,7 +1137,7 @@
           "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
         },
         "x2HzIXdNEWBt1KeN": {
-          "name": "翼翅"
+          "name": "翅膀"
         },
         "yhKWdTP3ZAoJSw8m": {
           "name": "混沌",
@@ -952,13 +1158,21 @@
               "name": "腐化"
             }
           }
+        },
+        "hh78gv5xzgpeyem9": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动。</p>"
+        },
+        "ibrtvo8mxy9e0mda": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）。</p>"
         }
       }
     },
     "LsN6yrCKZBSK2JRC": {
       "name": "游侠",
       "tokenName": "游侠",
-      "description": "<blockquote><p>To wander the stars without destination is to fall to the deepest agonies. The light of each moment is too fleeting, too fragile a thing to discern purpose from. </p><p style=\"text-align: right\"><em>—Taldar Asuleth</em></p></blockquote><p>Armed with a specialised Long Rifle and shrouded by chameleon cloaks, Rangers are able to blend into almost any environment. Most enemies will not know what hit them when a Long Rifle shot finds its mark. Decades, sometimes centuries of exploring the most inhospitable environments and ruined worlds mean that Rangers can move through even the densest terrain as though it were open ground, leaving their prey little hope of escape. </p><p>Rangers are often forced to cooperate with those they cross paths with to survive or advance their own agenda and have been known to offer up their services as scouts, trackers, and assassins. Though a Ranger may occasionally accompany a Rogue Trader or Inquisitor, their presence is only ever temporary. A Ranger’s only true allegiance is to the Path, and where it calls, they will follow. Like all Eldar, they are agile, swift, and highly intelligent — traits honed by exposure to strange stars and distant planets.</p><p>At higher Tiers, a squadron of highly trained Rangers working together efficiently to neutralise targets makes for an interesting and dramatic Threat. See the @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族} Faction or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.LcbgptXi6NHREX4T]{游侠} Archetype for more information on the webway wanderers still loyal to their Craftworlds.</p><blockquote class=\"sidebar\"><h3><em>@UUID[Compendium.wng-core.actors.BOaMSQb8f6tYscnr]{寻道者}</em></h3><p><em>Rarely, Rangers walk the Path of the Outcast for centuries, becoming especially adept at survival and infiltration.</em></p></blockquote>",
+      "description": "<p>漫无目的地漫游星海，只会坠入最深的痛苦。每一刻的光芒都太过转瞬即逝、太过脆弱，无从从中寻得意义。</p><p>—— 塔尔达・阿苏莱斯@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.LcbgptXi6NHREX4T]{游侠}配备特制长步枪，身披伪装斗篷，能融入几乎任何环境。当长枪的子弹命中目标时，绝大多数敌人甚至不知道是什么击中了自己。</p><p>数十年、有时甚至数百年探索最恶劣的环境与废土世界，让游侠能在最茂密的地形中如履平地，猎物几乎没有逃脱的希望。</p><p>游侠常被迫与途中遇到的势力合作以求生存，或推进自身目标，也会以侦察兵、追踪者、刺客的身份提供服务。尽管游侠偶尔会随行商浪人或审判官行动，但他们的停留永远只是暂时的。</p><p>游侠唯一真正的效忠对象是道途，道途指引何方，便去往何方。和所有@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}一样，他们敏捷、迅捷、高度聪慧—— 这些特质在陌生星辰与遥远星球的历练中被打磨得愈发精湛。</p><p>在高阶位，一支训练有素的游侠小队高效协同、精准清除目标，会构成极具戏剧性的威胁。更多关于仍效忠于方舟世界的网道漫游者的信息，参见第76 页灵族阵营章节，或第107页游侠职业章节。</p><p>相关条目：@UUID[Compendium.wng-core.actors.BOaMSQb8f6tYscnr]{寻道者}</p>",
       "items": {
         "0HgAqBwr3cbUA9At": {
           "name": "灵族",
@@ -1008,7 +1222,15 @@
           "description": "消耗 1 点毁灭点，投掷 3d6。"
         },
         "z37sbk4a762v5xfl": {
-          "name": "狙击"
+          "name": "狙击",
+          "description": "<p>当该威胁在远程攻击中，于怒火骰上掷出6 点时，本次造成的所有承伤均为致命伤。</p>"
+        },
+        "34qulq780fbw5xnp": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有1 点NPC 毁灭点</p>"
+        },
+        "5yea8iwuomfn9ind": {
+          "description": "<p>方舟世界是如小型行星般巨大的灵骨虚空舰，居住着大量方舟灵族。每个方舟世界都有独特文化，由收纳逝者灵魂的无限回路供能。</p><p>示例：乌卡里(Ul-Khari)、艾达洛克(Alaitoc)、贝尔坦(Biel-Tan)、伊扬登(Iyanden)</p>"
         }
       }
     },
@@ -1036,7 +1258,12 @@
           "description": "<p>以多层吸能材料压制而成，防弹甲的烧蚀表层对弹片与爆炸伤害有着尤为出色的抵御效果。</p>"
         },
         "wSJOv4Sre6LbqbBF": {
-          "name": "震击槌"
+          "name": "震击槌",
+          "description": "<p>法务庭的审判者与执法者使用这种带电的断骨警棍，用来击晕嫌疑人、驱散非法集会。</p><p>特殊近战武器（EXOTICMELEEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度</p><p>关键词</p><p>鞭（Whip）(力量</p><p>剧痛</p>"
+        },
+        "EOlrMi8nhMdoaB4O": {
+          "name": "严酷纪律",
+          "description": "<p>对带有匪帮（SCUM）或异端（HERETIC）关键词的目标进行检定时，获得+ 2 奖励骰。</p>"
         }
       }
     },
@@ -1076,6 +1303,10 @@
         },
         "lx7ql8s3q88tv58x": {
           "description": "<p>奸奇（TZEENTCH）</p><p>混沌邪神之一，万变之主，主宰命运、野心与巫术。</p>"
+        },
+        "8w31lhth0f76w1ke": {
+          "name": "恐怖形态",
+          "description": "<p>任何能看到该敌人的角色都必须进行难度3 的恐惧检定。</p>"
         }
       }
     },
@@ -1088,23 +1319,30 @@
           "description": "<p>泰伦虫族（TYRANID）</p><p>来自银河之外的群居异形种族，一心吞噬所有生命。它们演化出多种适应型生物形态（包括可怖的基因窃取者），受虫巢意志统御，目标单一且致命，使用污秽的生化武器作战。</p>"
         },
         "2digiv2y6x6udpkh": {
-          "name": "战吼（BATTLECRY）：迅疾致命"
+          "name": "迅疾致命",
+          "description": "<p>该敌人无需消耗毁灭点数即可抢占先机，并发动冲锋。作为冲锋的一部分，其攻击检定额外获得+ 1 奖励骰。</p>"
         },
         "6oe2ytx0ufcdvhqf": {
-          "name": "毅力（DETERMINATION）：闪电反射"
+          "name": "闪电反射",
+          "description": "<p>消耗1 点毁灭点数，投掷6d6。该敌人可对致命伤使用毅力检定。</p>"
         },
         "r3noy7s7eu0meabs": {
           "description": "<p>基因窃取者教派（GENESTEALER CULT）</p><p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
+        },
+        "mp2fm5el7ba2n393": {
+          "name": "二次突击",
+          "description": "<p>该敌人将多次攻击惩罚降低2 点难度，视同拥有双持天赋（第133 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器}</p>"
         }
       }
     },
     "NnFVhDIviKarlIAq": {
       "name": "流浪灵能者",
       "tokenName": "流浪灵能者",
-      "description": "<blockquote><p>I pity you, standing there with your cherished Wargear. How naive of you to think such trinkets can keep me from the power that is my birthright. I will wipe you from existence with a single thought.</p><p style=\"text-align: right\"><em>—High Adept Sywethan of the Divine Path</em></p></blockquote><p>A Rogue Psyker can manipulate reality by channelling the power of the Warp, unconstrained — and unprotected — by the teachings of the @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.HdlCsNFK3pcg1c69]{星语庭}. Unsanctioned Psykers are illegal citizens, and those that avoid the torturous tithes of the Black Ships and the wrath of Ordo Hereticus witch hunters commonly fall to Chaos. The malignant power of the Warp flows through their blood, tainting their every thought — when the Ruinous Powers tempt them with offers, the corruption is already half complete.</p><p>Whatever their background, Rogue Psykers are lonely, unstable individuals with everything to lose. Rogue Psykers often ally with others for safety, hiring mercenaries or working with Chaos Cultists out of necessity, but their connection to the Warp makes them fundamentally unpredictable. They are uncommon and unstable enough that they are unlikely to band together with others like them, though there are a few rare cases of two working together as master and apprentice.</p><p>Rogue Psykers will fight for their lives, either willingly serving Chaos or unable to control the Warp power as it oozes from them. </p><blockquote class=\"sidebar\"><h3><em>YOUR ROGUE PSYKER</em></h3><p><em>A Rogue Psyker could focus on any of the Disciplines presented in @UUID[JournalEntry.PA2r8GQau2kyGwCO]{灵能力量} — use whatever best fits your sorcerer. You might also like to add the following ability to turn a Rogue Psyker into a potential recurring Threat:</em></p><p><em><strong>湮灭</strong>: <strong>恶魔附身</strong> When this Threat exceeds its Maximum Wounds, roll a Wrath Die. If you roll a Complication, a daemon possesses the Threat, turning it into a @UUID[Compendium.wng-core.actors.dL8CCpTPRFjAkXIx]{附身凡人} that has suffered 5 Wounds. </em></p></blockquote>",
+      "description": "<p>“我怜悯你，守着那堆宝贝装备站在那里。竟天真地以为这些小玩意儿，能挡下我与生俱来的力量？只需一个念头，就能将你从世间抹除。”</p><p>—— 神途高阶贤者赛维坦流浪灵能者可通过引导亚空间之力操纵现实，不受@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.HdlCsNFK3pcg1c69]{星语庭}的约束—— 也因此失去了庇护。</p><p>未经核准的灵能者是帝国的非法公民，那些躲过黑船的残酷献纳、逃过异端审判庭猎巫人的怒火，大多最终堕入混沌。亚空间邪力在血脉中奔涌，玷污每一个念头；当毁灭大能以诱惑找上门时，腐化早已完成了一半。</p><p>无论出身如何，流浪灵能者都是孤独、不稳定的个体，随时可能失去一切。他们常为求安全与他人结盟，受雇于佣兵，或迫于形势与混沌邪教徒合作，但与亚空间的联结让他们从根本上不可预测。</p><p>他们罕见而狂躁，极少与同类为伍，仅在极少数情况下，会以师徒之名结伴行动。流浪灵能者会为生存而战：或是心甘情愿侍奉混沌，或是无法控制从体内溢出的亚空间力量。</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO]{灵能力量}、@UUID[Compendium.wng-core.actors.dL8CCpTPRFjAkXIx]{附身凡人}</p>",
       "items": {
         "1VLo9G5ad1cj81Os": {
-          "name": "邪术系"
+          "name": "邪术",
+          "description": "<p>尝试激活「@UUID[Compendium.wng-core.items.n0bj5UJjgglDzFcB]{惩戒}」或任意邪术类灵能（见第280页）。</p><p>激光手枪（Laspistol）：7 +1 额外伤害骰（ED）/ 射程6-12-18 / 射速1 / 手枪、可靠</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#maleficarum-discipline]{邪术系}</p>"
         },
         "KYF4pOKCOZnTVr4j": {
           "name": "人类"
@@ -1131,14 +1369,15 @@
         },
         "QgejQ082tLSuvCiL": {
           "name": "破除法术",
-          "description": "<p>激活动作：动作*</p><p>效果：你可以瓦解其他灵能者操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p><p>关键词：<a class=\"keyword\">PSYKER</a></p>"
+          "description": "<p>你可以瓦解其他灵能者（<a class=\"keyword\">PSYKER</a>）操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p>"
         },
         "STrmO2xhRZgClDSR": {
           "name": "激光手枪",
           "description": "<p>体型小巧、易于操控且性能可靠，激光手枪是无数人的首选副武器。这把不起眼的手枪发出的脆响，回荡在帝国的战场与暗巷之中，往往是大人物与小人物们最后的抵抗，是对抗黑暗的最后一点微光。</p>"
         },
         "SohpX4Ykxs50ojqB": {
-          "name": "惩戒"
+          "name": "惩戒",
+          "description": "<p>你将毁灭性能量以意志凝聚，召唤原始灵能箭矢，将敌人轰成灰烬。选择范围内一名敌人，进行对抗其防御值的灵能精通（意志）检定。成功则目标受到[[/r 1d3]] 致命伤。</p>"
         },
         "a1343moxkjpfdh81": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
@@ -1152,6 +1391,10 @@
         },
         "g0llf8njygmgyf81": {
           "description": "<p>灵能者（PSYKER）</p><p>你是一名灵能者，能够引导亚空间的原始能量。拥有该关键词的角色：</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}</p>"
+        },
+        "b7mro7wvyp5dt7ts": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有2 点NPC 毁灭点黑暗诸神的祭司（Priest of the Dark Gods）：在所有互动攻击中获得+2 奖励骰。</p>"
         }
       }
     },
@@ -1161,7 +1404,8 @@
       "description": "<p>“喂小子们，看好杂碎怎么惨叫。”——戈格什纳格·割喉（Gogsnag Throatslitter）</p><p>兽人从不以精细著称。事实上，大多数帝国指挥官都认为它们根本不懂战术，大部分时候，事实也确实如此。但@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.SzHllRAbPsA7wdbF]{特战小子}（Kommandos）却是例外。它们专精于狡诈伎俩，行进在兽人大军前列，充当侦察兵、破坏者与游击战士。</p><p>其他兽人对特战小子的态度是猜忌与鄙夷交织，大肆嘲讽它们缺乏兽人的本色。但特战小子却以这份“不像兽人”的作风为荣。有些兽人最终会回归正牌帮派，有些则在自我放逐中沦为本能的猎杀杀手，伏击其他兽人跟伏击敌人一样顺手。</p><p>特战小子配备各式武器与工具，从大刀、棍棒到Stikk 炸弹（粘弹）、切割器一应俱全。但即便擅长潜行，作为兽人，它们也必定随身带着一把噪音惊人的射枪。</p><p>凭借独特的装备配置，每一名特战小子都在战场上扮演特定角色，通常还有相应的荣誉头衔，比如奥德希平原的恶徒“碎脾者（Spleenstabber）”——他用匕首刺杀了整支帝国步兵排；还有赫巴沙（Hedbasha），他扛着巨型大锤闯入吉特火隘（Gitfyre pass）的战壕，一路敲杀成名。</p><p>特战小子的真正强项是潜行。若能让它们利用潜伏偷袭角色，并用极其致命的近战武器收割敌人，这场遭遇战将令人刻骨铭心。</p><p>详见第108 页关于这些稀有的、纪律严明的兽人特工的更多信息。兽人特战小子（KOMMANDO）</p><p>相关条目：@UUID[Compendium.wng-core.items.BfcIQcvK9NflPkUI]{烧烧枪}、@UUID[Compendium.wng-core.items.VWY38VuvFYqKYhk4]{大突突}、@UUID[Compendium.wng-core.items.MxPF7AKrctxn9qYw]{Rokkit Launcher}</p>",
       "items": {
         "1FGtm3CII7arJvpe": {
-          "name": "棒棒雷"
+          "name": "棒棒雷",
+          "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
         },
         "5za77lwc2ou1lpmh": {
           "name": "毅力",
@@ -1171,13 +1415,14 @@
           "name": "兽人"
         },
         "PxZ3IpjAOlY5zHvU": {
-          "name": "棒棒雷"
+          "name": "棒棒雷",
+          "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
         },
         "aureypa8utccox6q": {
           "description": "<p>兽人（ORK）</p><p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
         },
         "gshb9fh51vjxckdn": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
         },
         "jyZ8n21b8puAf41z": {
           "name": "打个响",
@@ -1203,13 +1448,17 @@
         "zCg3aku6t9knvNIe": {
           "name": "砍砍",
           "description": "<p>通常是年轻兽人拿起的第一件武器，砍砍刀是简单厚重的刃具，配合兽人天生的蛮力，足以将敌方步兵砸成血肉泥浆。</p>"
+        },
+        "ifu0djj28t81a6ka": {
+          "name": "鬼祟小子",
+          "description": "<p>当特战小子在第一回合伏击对手时，可将潜行骰池的8 用于任意检定。</p>"
         }
       }
     },
     "QRrU2AghCJHXiqow": {
       "name": "屁精",
       "tokenName": "屁精",
-      "description": "<blockquote>\n<p>What&rsquo;s it? What&rsquo;s it? Give Sniklat the shiny.</p>\n<p style=\"text-align: right;\"><em>&mdash;Sniklat Daggerback</em></p>\n</blockquote>\n<p>Grots are the smaller, weaker cousins of the Orks, but what they lack in size, they more than make up for in raw cunning and natural spite. Sometimes referred to as runts, or Gretchin, a Grot&rsquo;s greatest natural weapons are their rows of razor-sharp teeth.&nbsp;</p>\n<p>For all their apparent weaknesses, Grots are integral to Ork society. Far smarter than most Orks, and possessing spindly limbs they use to tinker with tiny gears and levers, Grots provide Ork Meks with invaluable pilots, mechanics, and test subjects. Grots are also responsible for making sure an Ork&rsquo;s weapon fires on demand, and often carries said weapon to battle if the Ork has more guns than hands.</p>\n<p>Grots are smart enough to know when to be selfish and may cut deals where Orks would shoot first and ask questions later. They may even be willing to try to persuade their larger brethren to go along with an alliance. Grots have much better eyesight than Orks, which makes them ideal sharpshooters &mdash; at least in comparison to the average mob of Boyz.&nbsp;</p>\n<p>They tend to be armed with archaic guns such as blunderbusses, stub pistols, and whatever else they can loot from the dead. Grots are ideal to use as a large Mob, either for a deceptively tough challenge or supporting other Orks. They harry their targets with hit-and-run tactics and draw them into traps, and will retreat to fight another day if overwhelmed.</p>\n<blockquote class=\"sidebar\">\n<h3><em>@UUID[Compendium.wng-core.actors.WtkORLvRwvibUwlK]{矬子牧人}</em></h3>\n<p><em>The rare Orks with the necessary patience to lead Grots on the battlefield are known as Runtherds. These unusual Orks exhibit slightly less violent tendencies than the average greenskin, taking the time to train the Grots in their care to fight more effectively. However, a Runtherd knows that Ork authority is always underpinned by size and punishment, the latter of which they dole out with custom weaponry. A Runtherd uses the same statistics as an Ork Boy with the following changes:&nbsp;</em></p>\n</blockquote>",
+      "description": "<p>啥玩意儿？啥玩意儿？给斯尼克拉特那亮闪闪的玩意儿！</p><p>—— 斯尼克拉特・背刺者（Sniklat Daggerback）屁精是兽人身材更小、力量更弱的表亲，但它们在体型上的欠缺，完全能用十足的狡诈与天生的恶意弥补。有时也被称作“小鬼” 或“小屁崽子（Gretchin）”，屁精最天然的武器，就是一口锋利如剃刀的尖牙。</p><p>尽管看似孱弱，屁精却是兽人社会不可或缺的一环。它们远比大多数兽人聪明，纤细的四肢能摆弄细小的齿轮与杠杆，为技师提供宝贵的飞行员、机修工与实验体。屁精还负责确保兽人的武器能正常击发，若兽人手里的枪多到拿不过来，它们甚至会扛着武器陪兽人上战场。</p><p>屁精精明到懂得何时该自私自利，在兽人只会先开枪再问话的场合，它们却能讨价还价，甚至会试图说服体型更大的同类缔结同盟。它们的视力远胜兽人，这让它们成为绝佳的射手—— 至少和普通兽人小子帮派相比是如此。</p><p>屁精通常配备古董枪械，比如喇叭枪、短管手枪，或是任何从死者身上搜刮来的玩意儿。它们最适合以大规模帮派的形式登场，既能制造看似难缠的挑战，也能为其他兽人提供支援。它们以打带跑战术骚扰目标，将敌人诱入陷阱，若兵力悬殊便会撤退，择日再战。</p><p>相关条目：@UUID[Compendium.wng-core.actors.WtkORLvRwvibUwlK]{矬子牧人}</p>",
       "items": {
         "4yy3woc4l1iunoyk": {
           "name": "毅力",
@@ -1243,7 +1492,7 @@
     "RSs2LPfLNA3VRpc5": {
       "name": "海盗劫掠长",
       "tokenName": "海盗劫掠长",
-      "description": "<p>海盗劫掠长是技艺精湛的老兵勇士，可率领海盗帮派作战。他们将星镖手枪与海盗细剑替换为了热熔枪与动力剑，并获得以下属性、技能与特殊能力：</p><p>技能（SKILLS）默认值5，运动7、警觉8（被动4）、射击7、欺诈6、格斗9奖励（BONUSES ABILITIES）冠军（Champion）：该敌人可使用毁灭行动。行动（ACTIONS）熔合枪（Fusion Gun）：伤害16 +2ED / 穿甲- 4 / 射程6-12-18 / 射速1 /突击、热熔</p><p>动力剑（Power Sword）：伤害7 +4ED / 穿甲- 3 / 射程1 / 格挡</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}、@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.EFsgMTl7Qf6mPudI]{灵族海盗}</p><blockquote><p>Betrayal is inevitable. Each of us walks the stars alone. What I do not take from you, you will only use as means to take from me.</p><p style=\"text-align: right\"><em>—Drasar Yl’aqir</em></p></blockquote><blockquote class=\"sidebar\"><h3><em>@UUID[Compendium.wng-core.actors.RSs2LPfLNA3VRpc5]{海盗劫掠长}</em></h3><p><em>A Felarch is an accomplished veteran warrior who may lead a Mob of Corsairs. They replace their Shuriken Pistol and Corsair Sword with a Fusion Gun and a Power Sword.</em></p></blockquote>",
+      "description": "<p>@UUID[Compendium.wng-core.actors.RSs2LPfLNA3VRpc5]{海盗劫掠长}是技艺精湛的老兵勇士，可率领海盗帮派作战。他们将星镖手枪与海盗细剑替换为了热熔枪与动力剑，并获得以下属性、技能与特殊能力：</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}、@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.EFsgMTl7Qf6mPudI]{灵族海盗}</p>",
       "items": {
         "AbLV34V1WVXeJfOD": {
           "name": "灵族",
@@ -1290,13 +1539,20 @@
         "viakgF78eXTNvlpH": {
           "name": "熔合枪",
           "description": "<p>功能与热熔武器相似，融合枪将目标分子过度搅动，达到恐怖效果。由此产生的热射与能量会造成瞬间焚灭，将目标周围的一切汽化。</p>"
+        },
+        "1d6lMjAttDC3uUQH": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动。</p>"
+        },
+        "405xfnu7sron7w4r": {
+          "description": "<p>海盗团是灵族海盗的集体，这群投机的太空海盗皆抛弃过往生活，投身冒险与享乐。海盗团以情谊与共同目标维系的松散组织，可吸纳方舟灵族与黑暗灵族成员。</p><p>示例：绿钢海盗团、伊瑞尔的诡谲掠夺者、阳焰兄弟会、虚空之龙（Greensteel Corsairs,Yriel’s Eldritch Raiders, Sunblitz Brotherhood, Void Dragons）</p>"
         }
       }
     },
     "S97pvykkStKsNS3g": {
       "name": "突击星际战士",
       "tokenName": "突击星际战士",
-      "description": "<blockquote><p>Their number is unimportant. If they are enemies of the Emperor, they shall be slain.  If they are powerful, we shall adapt. To each their due</p><p style=\"text-align: right\"><em>—Remiel, Tactical Space Marine of the Absolvers Chapter</em></p></blockquote><p>See @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会} or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士} Archetype for more information on the Emperor’s Champions.</p><p>Each Space Marine is a genetically-engineered superhuman. Trained to their limits in adolescence and gen-hanced with superior organs, they are Humanity’s greatest warriors. Physically and mentally beyond any of the other children of the sprawling Imperium, each Adeptus Astartes can go toe to toe with an Ork and is psycho-conditioned to do so in a tactically advanced manner. Tactical Space Marines are trained to adapt to any situation and use it to their advantage, but prefer surprise deployment and withering concentrated Bolter fire. </p><p>Though few in number, Space Marines are daunting foes and are likely to be major antagonists in any game where they are a Threat.</p>",
+      "description": "<p>星际战士小队通常会配备一名军士。他们的承伤值增加2 点，并替换原本的爆弹枪与阿</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}、@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士}</p>",
       "items": {
         "KNOhFhTGRMDut38R": {
           "name": "爆弹手枪",
@@ -1344,10 +1600,11 @@
             "ckG2RwYlrPhGXUrX": {
               "name": "死亡天使"
             }
-          }
+          },
+          "description": "<p>消耗1 点毁灭点，本回合所有攻击获得等同游戏位阶的额外伤害骰。</p>"
         },
         "vu9yu6e42hmqjx36": {
-          "description": "<p>Every Space Marine belongs to a Chapter, an organisation of 1,000 Adeptus Astartes with their own strictures, cultures, traditions, and inherited gene-seed.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
+          "description": "<p>每位星际战士都隶属于一个战团，由1000 名阿斯塔特战士组成，拥有专属戒律、文化、传统与传承基因种子。</p><p>示例：参见第73 页</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
         },
         "z6ImmpYnDqAEQnk6": {
           "name": "跳跃背包",
@@ -1355,6 +1612,14 @@
         },
         "zfdol892goewgj7r": {
           "description": "<p>阿斯塔特修会（ADEPTUS ASTARTES）</p><p>星际战士，经基因改造的超人战士，无所畏惧。</p>"
+        },
+        "msyl8gxoz3nxx8e6": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "qsihu0k2bpj2fdsl": {
+          "name": "无所畏惧",
+          "description": "<p>在决心检定中，重掷所有失败的骰子。</p>"
         }
       }
     },
@@ -1393,13 +1658,17 @@
         },
         "tazdoowyes8bsqpl": {
           "description": "<p>匪帮（SCUM）</p><p>活跃于其他阵营之外、游走于法律边缘的帝国底层渣滓。</p>"
+        },
+        "p41vs42inoza4g2a": {
+          "name": "毫无荣誉",
+          "description": "<p>匪帮在任何战斗中都会耍阴招。在战斗的第一回合，该威胁可使用潜行技能替代格斗或射击进行检定。</p>"
         }
       }
     },
     "TaGwxXDrCrQYbZy6": {
       "name": "魅魔侍女",
       "tokenName": "魅魔侍女",
-      "description": "<p>魅魔侍女可率领欲魔作战，基础属性与欲魔完全一致，仅需调整以下内容：</p><p>技能（SKILLS）默认值9，警觉11（被动6）、格斗10</p><p>奖励（BONUS）巧舌如簧（Alacrity of Speech）：魅魔侍女在交互攻击中获得+2 奖励骰。</p><p>能力（ABILITIES）怒火（WRATH）：怒啸召唤（Wrathful Summoning:）每当魅魔侍女在怒火骰掷出6，便从亚空间召唤一名欲魔。</p><blockquote>\n<p>Your desires betray you, mortal. The lies of your heart are sweet as nectar on my tongue.</p>\n<p style=\"text-align: right;\"><em>&mdash;Lyssa&rsquo;har, Pleasureherald of Slaanesh</em></p>\n</blockquote>",
+      "description": "<p>魅魔侍女可率领欲魔作战，基础属性与欲魔完全一致，仅需调整以下内容：</p>",
       "items": {
         "3utjacjpjj7xknid": {
           "description": "<p>色孽（SLAANESH）</p><p>混沌邪神之一，纵欲之主——灵族称其为饥渴女士，主宰堕落、享乐与对极致完美的追逐。</p>"
@@ -1429,6 +1698,14 @@
         },
         "qd0nuy3n3943krvf": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
+        },
+        "8CoCt2WSFsbagTjj": {
+          "name": "巧舌如簧",
+          "description": "<p>魅魔侍女在交互攻击中获得+2 奖励骰。</p>"
+        },
+        "t7pXGpzaIArMaK5I": {
+          "name": "怒啸召唤",
+          "description": "<p>每当魅魔侍女在怒火骰掷出6，便从亚空间召唤一名欲魔。</p><p>相关条目：@UUID[Compendium.wng-core.actors.yUcB8q3TE61JycrP]{色孽欲魔}</p>"
         }
       }
     },
@@ -1438,7 +1715,8 @@
       "description": "<p>不必担忧预兆——若他们找上门来，便是选择了死亡。</p><p>——梅延南，乌卡里守护者卫士灵族是一个衰亡中的种族：长寿族群正缓慢走向灭绝，在数千年的战争、悲剧与不可避免的熵蚀中，人口不断缩减。</p><p>因此，每一位方舟世界的公民都必须接受优雅的灵族战争艺术训练，随时准备在这充满敌意的银河中保卫家园。尽管全体灵族人都能成为守护者，但奔赴战场时他们往往数量处于劣势，只能依靠先进科技与精妙的打带跑战术，以极小的代价击败数量庞大的敌人。</p><p>每位卫士都可能走过不同的方舟道途。工匠被从工坊中召来，冥思者离开深度冥想，所有人都配备先进的星镖武器，身着防护性灵族网甲。每个人都会将自己在道途中习得的智慧带上战场。</p><p>与世隔绝的乌卡里方舟世界的守护者们，已有上百年未曾被征召参战，他们的先知精心规划航线，在银河中规避一切潜在危险。技艺未曾衰退，却如今必须在陌生的地形上作战——在特罗留斯变幻的浮冰上保卫破碎的方舟世界。他们橙色甲胄在冰封星球的冷蓝色调中格外醒目，但他们不愿舍弃这象征着古老方舟世界纹章荣耀的色彩。</p><p>许多踏入风雪的守护者归来时都已改变：有些异常沉默，有些则燃起压抑怒火，最终爆发出令人惊骇的凶暴。</p><p>守护者卫士（GUARDIAN DEFENDER）</p>",
       "items": {
         "8u36m6velz4p2u7w": {
-          "name": "毁灭"
+          "name": "毁灭行动",
+          "description": "<p>消耗1 点毁灭点数。防卫者守护者可直接触发打带跑，视同于在检定中掷出了怒火暴击。</p>"
         },
         "CRlEuAGNAT1odxXe": {
           "name": "灵族"
@@ -1481,6 +1759,13 @@
               "name": "毅力"
             }
           }
+        },
+        "fovftmor5fkpu8ye": {
+          "name": "打带跑",
+          "description": "<p>若防卫者守护者在任意检定中掷出怒火暴击，可在检定结算后，移动最多两倍自身速度的距离。</p>"
+        },
+        "xyek881eqvmrb5du": {
+          "description": "<p>方舟世界是如小型行星般巨大的灵骨虚空舰，居住着大量方舟灵族。每个方舟世界都有独特文化，由收纳逝者灵魂的无限回路供能。</p><p>示例：乌卡里(Ul-Khari)、艾达洛克(Alaitoc)、贝尔坦(Biel-Tan)、伊扬登(Iyanden)</p>"
         }
       }
     },
@@ -1496,7 +1781,7 @@
           "name": "兽人"
         },
         "ixozmahb4oa3al54": {
-          "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+          "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
         },
         "j449fmzs0n5r613s": {
           "name": "毅力",
@@ -1521,13 +1806,16 @@
               "name": "决心"
             }
           }
+        },
+        "bJUSrPn93rbpvraW": {
+          "name": "大即权威"
         }
       }
     },
     "YKHWsp3aYjkVpaps": {
       "name": "星界军士兵",
       "tokenName": "星界军士兵",
-      "description": "<p>在地狱里多待一分钟又算得了什么？告诉我该去哪、该朝谁开枪就好。——耶格尔·布罗林（Jäger Brolin）中士，卡律布迪翁（Charybdian）第三次入侵战最后一名有记录的幸存者</p><p>想要了解更多关于帝国战争机器鲜活脊梁的信息，可参阅第60 页的@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.Vixv979UnRtg9QhA]{星界军}阵营介绍，或第93 页的@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.qMDB6I5J1VIBsSNF]{帝国卫队士兵}职业。</p><p>星界军士兵接受严苛操练，畏惧政委铁腕，以对帝皇信仰为指引，从不知退缩为何物，是当之无愧的人类战争机器搏动核心，令敌人闻风丧胆。帝国卫队的每一支兵团，都以截然不同的方式训练麾下的海量士兵，最终造就了如同人类本身般千差万别的战斗风格。即便如此，依靠压倒性兵力与集中火力作战的战果无可辩驳，也让星界军内部形成了一系列通用战术。作为帝国的常备军，许多士兵会长期驻守在母星受训，承担安保与执法职责。</p><p>星界军士兵</p><p>相关条目：@UUID[Compendium.wng-core.items.telJRS8B2dxA7ILp]{喷火}、@UUID[Compendium.wng-core.items.u2zLgRyAio8qM4Cx]{热熔枪}、@UUID[Compendium.wng-core.items.LwNPeFUPCDbiKHfR]{Grenade Launcher}、@UUID[Compendium.wng-core.items.oDG9YpSKSiSUFLIY]{破片手雷}、@UUID[Compendium.wng-core.items.SJ8UaYHEMtF71W1M]{穿甲手雷}、@UUID[Compendium.wng-core.items.DJngdOZoq4f7ZuTW]{等离子枪}、@UUID[Compendium.wng-core.items.9DfD3HEoGmpIWLoC]{自动炮}、@UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪}、@UUID[Compendium.wng-core.items.x1Ouy4jFDseOnm26]{激光炮}、@UUID[Compendium.wng-core.items.Ir3TL7qFOrdSzgJs]{导弹发射器}、@UUID[Compendium.wng-core.items.FHwIBN0uKcGPMnxn]{破片导弹}、@UUID[Compendium.wng-core.items.YOwhm6xcXXT7BxDO]{穿甲导弹}</p><blockquote><p style=\"text-align: left;\">What’s another minute in hell? Tell me where to go and who to shoot at.</p><p style=\"text-align: right\"><em>—Sergeant Jäger Brolin, last recorded survivor of the third Charybdian incursion</em></p></blockquote><blockquote class=\"sidebar\"><p><em>The rare Troopers who survive their first battles are left changed. Some become stronger, grizzled soldiers; others break, but instead of running away from the enemy, they charge straight in. </em></p><p><em>Defector Veterans make great Elites, perhaps leading a band of Scum, acting as a bodyguard for a Rogue Psyker, or working in partnership with a hulking Chrono Gladiator. Veteran Troopers are typically armed as Troopers, however you may wish to give them unique weapons loadouts — many carry a Laspistol and a Chainsword to maximise their versatility. Particularly seasoned Veterans can work well as Adversaries for Tier 1 and 2.</em></p><p><em>@UUID[Compendium.wng-core.actors.87FcraKpmJSZY9Sp]{老兵／中士}</em></p></blockquote>",
+      "description": "<p>在地狱里多待一分钟又算得了什么？告诉我该去哪、该朝谁开枪就好。——耶格尔·布罗林（Jäger Brolin）中士，卡律布迪翁（Charybdian）第三次入侵战最后一名有记录的幸存者</p><p>想要了解更多关于帝国战争机器鲜活脊梁的信息，可参阅第60 页的@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.Vixv979UnRtg9QhA]{星界军}阵营介绍，或第93 页的@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.qMDB6I5J1VIBsSNF]{帝国卫队士兵}职业。</p><p>星界军士兵接受严苛操练，畏惧政委铁腕，以对帝皇信仰为指引，从不知退缩为何物，是当之无愧的人类战争机器搏动核心，令敌人闻风丧胆。帝国卫队的每一支兵团，都以截然不同的方式训练麾下的海量士兵，最终造就了如同人类本身般千差万别的战斗风格。即便如此，依靠压倒性兵力与集中火力作战的战果无可辩驳，也让星界军内部形成了一系列通用战术。作为帝国的常备军，许多士兵会长期驻守在母星受训，承担安保与执法职责。</p><p>星界军士兵</p><p>相关条目：@UUID[Compendium.wng-core.actors.87FcraKpmJSZY9Sp]{老兵／中士}、@UUID[Compendium.wng-core.items.telJRS8B2dxA7ILp]{喷火}、@UUID[Compendium.wng-core.items.u2zLgRyAio8qM4Cx]{热熔枪}、@UUID[Compendium.wng-core.items.LwNPeFUPCDbiKHfR]{军务部风暴兵榴弹发射器}、@UUID[Compendium.wng-core.items.oDG9YpSKSiSUFLIY]{破片手雷}、@UUID[Compendium.wng-core.items.SJ8UaYHEMtF71W1M]{穿甲手雷}、@UUID[Compendium.wng-core.items.DJngdOZoq4f7ZuTW]{等离子枪}、@UUID[Compendium.wng-core.items.9DfD3HEoGmpIWLoC]{自动炮}、@UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪}、@UUID[Compendium.wng-core.items.x1Ouy4jFDseOnm26]{激光炮}、@UUID[Compendium.wng-core.items.Ir3TL7qFOrdSzgJs]{导弹发射器}、@UUID[Compendium.wng-core.items.FHwIBN0uKcGPMnxn]{破片导弹}、@UUID[Compendium.wng-core.items.YOwhm6xcXXT7BxDO]{穿甲导弹}</p>",
       "items": {
         "1e55KNRlffbKuoQW": {
           "name": "人类"
@@ -1547,7 +1835,8 @@
           "description": "<p>激光枪是人类制造最广泛、改装型号最多的武器。制式标准的火星型激光枪遍布整个帝国，此外还有无数其他型号。尽管各有独特之处，所有这些坚固的步枪都拥有共同的起源。</p>"
         },
         "EdmB6P0wyDJdo9ZO": {
-          "name": "喷火"
+          "name": "喷火",
+          "description": "<p>结构粗暴简单：将粘稠的液态钷素推射出枪管，越过稳定的引信火舌。点燃的液态流体会黏附在一切接触的表面，融化血肉与塑钢。</p>"
         },
         "JenekrXtJTigD73D": {
           "name": "星界军",
@@ -1589,13 +1878,20 @@
         "vCcnusGgdQ19MGRO": {
           "name": "破片手雷",
           "description": "<p>结构紧凑、易于制造，简单到哪怕最原始的蛮荒世界人都会使用，破片手雷是全帝国最常用的反人员爆破物。</p>"
+        },
+        "Xk8L6f9YORJUcK6s": {
+          "name": "人海浪潮"
+        },
+        "waITMYRbnI9Pcc3k": {
+          "name": "全力歼敌",
+          "description": "<p>当集群内所有成员攻击同一目标时，该集群获得+ 2 额外伤害骰（ED）。</p>"
         }
       }
     },
     "YYIbblClkOM1azYD": {
       "name": "战斗机仆",
       "tokenName": "战斗机仆",
-      "description": "<blockquote>\n<p style=\"text-align: left;\">Halt. Halt. Hch&hellip; alt</p>\n<p style=\"text-align: right;\"><em>&mdash;Unit XY118, Gun Servitor.</em></p>\n</blockquote>\n<p>Servitors are Humans whose brains have been lobotomised and reprogrammed by the Adeptus Mechanicus, and whose bodies have been heavily modified with technology &mdash; an apt supporter for the Imperium war machine, requiring no thoughts, only actions. They are perfectly adapted to their purpose, whether as a living weapon, a technical toolkit, or a portable cogitator. While the Human components of some Servitors are grown in vats, and others are condemned criminals, some well-connected crime lords and tyrants turn those who have failed them into Servitors. The infamous Commissar Nero Domitius went rogue with a unit of loyal soldiers to avoid investigation into his re-use of troops as illegally-programmed Combat Servitors. Once caught he stated it was so that they could continue to protect the Imperium, even in death.</p>\n<p>Many Servitors have the capacity to speak in binary cant, and some nobles have luxury models that can speak Low Gothic, but all Servitor communication is functional and pre-programmed at best. At worst, the fractured mind of the Human it once was misfires, producing incoherent, unnerving speech patterns. Servitors are all but immune to pain, with reinforced plating hammered into their torsos and armoured mesh wrapping their vital organs. Those marked for death by a Combat Servitor&rsquo;s programming best beware the heavy weapon in place of one arm, aided by the targeting array on the other. More specialised models may have a different weapon instead of an off hand, ranging from fairly standard @UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{Heavy Bolters} and @UUID[Compendium.wng-core.items.UyVMMbYfK2vC0CVV]{Power Claws} to more dangerous and unstable weapons such as @UUID[Compendium.wng-core.items.MrX6ET197CT2qEYF]{Plasma Cannons}. The eyes of most Combat Servitors are replaced with targeting optics that allow them to see in all light conditions. Some are given tracks or mechanical talons rather than legs.&nbsp;</p>\n<p>Combat Servitors are effective in a Mob or under the control of a commander, and are utterly implacable until forcibly stopped, as their programming overrides anything left of their free will.</p>\n<blockquote class=\"sidebar\">\n<h3><em>GUN SERVITOR</em></h3>\n<p><em>The Adeptus Mechanicus also equips Combat Servitors for ranged combat. @UUID[Compendium.wng-core.actors.hzLSaz4qXrGDmKvG]{Gun Servitors} have Ballistic Skill 5 and a @UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪} instead of a Servo Arm.</em></p>\n</blockquote>",
+      "description": "<p>“停下。停下。停……停下。”——枪炮机仆单元XY118</p><p>机仆是大脑被机械神教施行脑叶切除并重新编程的人类，躯体也经过了重度的机械改造——它们是帝国战争机器称职的辅助者，不需要思想，只需要执行指令。</p><p>无论作为活体武器、移动工具包，还是便携运算器，它们都完美适配自身用途。有些机仆的人类躯体是培养缸中培育的，有些则来自判刑的罪犯，还有一些手眼通天的匪首与暴君，会将忤逆自己的人改造成机仆。</p><p>臭名昭著的政委尼禄·多米提乌斯曾带着一队忠诚士兵叛逃，以逃避调查——他被指控非法将部下重编程为战斗机仆。被捕后他声称，这么做是为了让部下即使在死后，也能继续守护帝国。</p><p>许多机仆能够使用二进制语交流，部分贵族拥有的豪华型号甚至能说低哥特语，但所有交流都只是功能性的，至多是预设程序的重复。更糟的情况下，它们体内残存的人类意识会发生错乱，发出混乱、令人毛骨悚然的语音。</p><p>机仆几乎免疫痛楚，躯干内植入加固装甲板，重要器官外包裹着装甲网。被战斗机仆程序锁定为猎杀目标，最好警惕它们替换手臂的重型武器，以及另一只手臂上的瞄准阵列。更特化的型号会在非主手位置装配不同武器，从较为标准的@UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪}、@UUID[Compendium.wng-core.items.UyVMMbYfK2vC0CVV]{动力爪}，到更危险也更不稳定的@UUID[Compendium.wng-core.items.MrX6ET197CT2qEYF]{等离子炮}等应有尽有。</p><p>大多数战斗机仆的双眼被替换为瞄准光学镜，可在任何光照条件下视物。有些机仆没有双腿，取而代之的是履带或机械利爪。</p><p>战斗机仆在集群中或受指挥官控制时效率极高，除非被强行摧毁，否则绝不会停下——它们的程序早已压过了一切残存的自由意志。</p><p>相关条目：@UUID[Compendium.wng-core.actors.hzLSaz4qXrGDmKvG]{Gun Servitors}、@UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪}</p>",
       "items": {
         "66b6i9jv8g348snj": {
           "description": "<p>机械修会（ADEPTUS MECHANICUS）</p><p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
@@ -1621,7 +1917,8 @@
           "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
         },
         "dia11kaa0s97iv2s": {
-          "name": "异变（COMPLICATION）：故障"
+          "name": "故障",
+          "description": "<p>机仆陷入力竭（Exhausted）状态，持续1 回合。该效果可由一名友方通过一次难度等级3的技术（学识）检定成功来抵消。</p>"
         },
         "jg89bivh033xkzhf": {
           "name": "毅力",
@@ -1632,6 +1929,10 @@
         },
         "ztsxfo76v19nycvf": {
           "description": "<p>机仆（SERVITOR）</p><p>人工智能，即可憎的智能，是机械神教的禁忌之罪。教团制造的诸多机械仆从，皆以生物大脑为核心，辅以神圣机械构造。</p>"
+        },
+        "biel8ipjdl4fr4n7": {
+          "name": "钢魂",
+          "description": "<p>不受任何针对心智的能力影响，且永远无需进行决心检定即可持续作战。</p>"
         }
       }
     },
@@ -1668,6 +1969,14 @@
         },
         "vxt35rj0va44zwwj": {
           "description": "<p>恶魔（DAEMON）</p><p>诞生于亚空间的扭曲造物，由亚空间能量构成，被视作混沌邪神的爪牙。</p>"
+        },
+        "K1a5zCVamqxYpwYJ": {
+          "name": "蝇群之云",
+          "description": "<p>携疫者被一团由污秽黑蝇构成的超自然云团环绕，遮挡身形，并威胁窒息靠近的敌人。携疫者始终处于完全掩护状态（+2 奖励骰，已计入上述防御值）。</p>"
+        },
+        "zp51kq51q9rhy71k": {
+          "name": "可怖形态",
+          "description": "<p>所有能看见该敌人的单位，必须进行难度3 的恐惧检定。</p>"
         }
       }
     },
@@ -1713,13 +2022,25 @@
         },
         "xgiibdruv72wfieo": {
           "description": "<p>恶魔（DAEMON）</p><p>诞生于亚空间的扭曲造物，由亚空间能量构成，被视作混沌邪神的爪牙。</p>"
+        },
+        "20d5bvp3t87lem7w": {
+          "name": "恶魔之毅",
+          "description": "<p>花费1 点毁灭点，投掷4d6 进行检定。恶魔可对致命伤进行毅力检定，被抵消的承伤将直接无视，而非转化为震慑值。</p>"
+        },
+        "oppb28f8ezrdjuiu": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有2 点NPC 毁灭点</p>"
+        },
+        "t8pad56m8pak9op9": {
+          "name": "恐怖形态",
+          "description": "<p>所有能看见该敌人的单位，必须进行一次难度等级3 的恐惧检定。</p>"
         }
       }
     },
     "eUsfF80GZXl6blfs": {
       "name": "星际战士军士",
       "tokenName": "星际战士军士",
-      "description": "<blockquote><p>Their number is unimportant. If they are enemies of the Emperor, they shall be slain.  If they are powerful, we shall adapt. To each their due</p><p style=\"text-align: right\"><em>—Remiel, Tactical Space Marine of the Absolvers Chapter</em></p></blockquote><p>See @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会} or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士} Archetype for more information on the Emperor’s Champions.</p><p>Each Space Marine is a genetically-engineered superhuman. Trained to their limits in adolescence and gen-hanced with superior organs, they are Humanity’s greatest warriors. Physically and mentally beyond any of the other children of the sprawling Imperium, each Adeptus Astartes can go toe to toe with an Ork and is psycho-conditioned to do so in a tactically advanced manner. Tactical Space Marines are trained to adapt to any situation and use it to their advantage, but prefer surprise deployment and withering concentrated Bolter fire. </p><p>Though few in number, Space Marines are daunting foes and are likely to be major antagonists in any game where they are a Threat.</p>",
+      "description": "<p>星际战士小队通常会配备一名军士。他们的承伤值增加2 点，并替换原本的爆弹枪与阿</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}、@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士}</p>",
       "items": {
         "63VtMRPKqgQq8754": {
           "name": "阿斯塔特修会"
@@ -1738,7 +2059,8 @@
             "ckG2RwYlrPhGXUrX": {
               "name": "死亡天使"
             }
-          }
+          },
+          "description": "<p>消耗1 点毁灭点，本回合所有攻击获得等同游戏位阶的额外伤害骰。</p>"
         },
         "a10t62fumc5tzg8b": {
           "name": "毅力",
@@ -1770,17 +2092,25 @@
           "description": "<p>将完整版爆弹武器的震撼与威吓浓缩于紧凑枪身之中。突击专家面对危险敌人，或是军官想要彰显威严，都偏爱这种强力便携武器。</p>"
         },
         "vu9yu6e42hmqjx36": {
-          "description": "<p>Every Space Marine belongs to a Chapter, an organisation of 1,000 Adeptus Astartes with their own strictures, cultures, traditions, and inherited gene-seed.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
+          "description": "<p>每位星际战士都隶属于一个战团，由1000 名阿斯塔特战士组成，拥有专属戒律、文化、传统与传承基因种子。</p><p>示例：参见第73 页</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
         },
         "zfdol892goewgj7r": {
           "description": "<p>阿斯塔特修会（ADEPTUS ASTARTES）</p><p>星际战士，经基因改造的超人战士，无所畏惧。</p>"
+        },
+        "msyl8gxoz3nxx8e6": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "qsihu0k2bpj2fdsl": {
+          "name": "无所畏惧",
+          "description": "<p>在决心检定中，重掷所有失败的骰子。</p>"
         }
       }
     },
     "envwUGE48wWUWE0k": {
       "name": "新血教徒",
       "tokenName": "新血教徒",
-      "description": "<p>别吐槽别人的皮肤状况，加鲁斯。他是这儿最能干的工人，哪怕脾气臭了点。—— 特拉赫兰露天矿场经理福格特・塞夫雷基因窃取者教派的第三代与第四代被称为新血教徒，代表着基因窃取者菌株与人类基因深度融合、足以伪装成帝国公民的阶段。作为教派的=基层作战部队，他们外形近乎人类，在战斗中依靠数量、准备与协同作战。</p><p>这一世代的显著特征是可毫无障碍地直立行走，且仅拥有两条手臂，而非三条。他们拥有人类的智力，同时受虫群心智链接，保留着所有教派成员的绝对忠诚。第三代新血教徒仍残留部分异形生理特征，如异常肤色或怪异颅骨结构，因此会尽可能遮盖自身；第四代则能完美融入帝国社会，只要从事体力劳动等不易被审查的岗位即可。</p><p>这些工作往往能让他们接触到有用的物资，或实施破坏：锁闭仓库中的工具失窃、采矿炸药清单缺失、武器箱重量异常、巢都区域因净化封锁时恰好有好奇执法者被困其中。这类活动常被误认为有组织犯罪或小偷小摸，实则是基因窃取者感染的信号。在教派存续期间，他们会囤积武器、弹药与炸药，为教派起义、夺取星球的那一天做准备。</p><p>角色在与新血教徒互动时，可能会注意到其异形生理特征，或发现他们对自身背景、家庭讳莫如深。他们擅长融入环境、掩盖行踪，追问过多的人往往会被诱入隧道，撕成碎片。混血侍僧数据卡新血教徒（NEOPHYTE HYBRID）</p><blockquote><p>Don’t decry his skin condition, Garrus. He’s the hardest worker here, even if he is sour company.</p><p style=\"text-align: right\"><em>—Voigt Sevrae, Trachlan strip-mine manager</em></p></blockquote><blockquote class=\"sidebar\"><h3><em>THREE-ARMED DISCOUNT</em></h3><p><em>Infiltrating Imperial society from below, the Neophyte Hybrids of a Genestealer Cult that can pass for Human easily acquire work as labourers, manufacturers, and military personnel due to their inherited strength. Whilst in these assumed roles they steal supplies for the cult, stockpiling in preparation for their uprising.  </em></p><p><em>Neophyte Hybrids and Acolyte Hybrids can replace any of their armaments with any Common weapon with the </em><a class=\"keyword\"><em>IMPERIUM</em></a><em> Keyword. They may also use the following mining equipment as weapons: </em></p><p><em><strong>Blasting Charge</strong>: 10 +2 ED / AP –4 / Thrown Sx4 / Blast (4)</em></p><p><em><strong>Heavy Rock Cutter</strong>: (S)+6 +6 ED / AP –4 / Range 1 / Brutal, Heavy (6), Rending (2), Unwieldy (4)</em></p><p><em><strong>Heavy Rock Drill</strong>: (S)+5 +5 ED / AP –3 / Range 1 / Brutal, Heavy (6), Rending (4), Unwieldy (4)</em></p><p><em><strong>Heavy Rock Saw</strong>: (S)+6 +4 ED / AP 4 / Range 1 / Brutal, Heavy (4), Unwieldy (3)</em></p></blockquote>",
+      "description": "<p>别吐槽别人的皮肤状况，加鲁斯。他是这儿最能干的工人，哪怕脾气臭了点。—— 特拉赫兰露天矿场经理福格特・塞夫雷基因窃取者教派的第三代与第四代被称为新血教徒，代表着基因窃取者菌株与人类基因深度融合、足以伪装成帝国公民的阶段。作为教派的=基层作战部队，他们外形近乎人类，在战斗中依靠数量、准备与协同作战。</p><p>这一世代的显著特征是可毫无障碍地直立行走，且仅拥有两条手臂，而非三条。他们拥有人类的智力，同时受虫群心智链接，保留着所有教派成员的绝对忠诚。第三代新血教徒仍残留部分异形生理特征，如异常肤色或怪异颅骨结构，因此会尽可能遮盖自身；第四代则能完美融入帝国社会，只要从事体力劳动等不易被审查的岗位即可。</p><p>这些工作往往能让他们接触到有用的物资，或实施破坏：锁闭仓库中的工具失窃、采矿炸药清单缺失、武器箱重量异常、巢都区域因净化封锁时恰好有好奇执法者被困其中。这类活动常被误认为有组织犯罪或小偷小摸，实则是基因窃取者感染的信号。在教派存续期间，他们会囤积武器、弹药与炸药，为教派起义、夺取星球的那一天做准备。</p><p>角色在与新血教徒互动时，可能会注意到其异形生理特征，或发现他们对自身背景、家庭讳莫如深。他们擅长融入环境、掩盖行踪，追问过多的人往往会被诱入隧道，撕成碎片。混血侍僧数据卡</p>",
       "items": {
         "0fb6kqtjtngoeaxv": {
           "description": "<p>基因窃取者教派（GENESTEALER CULT）</p><p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
@@ -1808,7 +2138,12 @@
           "description": "<p>易于制造、使用简单，自动枪是无数帝国世界的首选武器。它坚固耐用，弹药充足，是巢都帮派与底层匪类的最爱，享受着铅丸横飞的喧嚣与屠杀。</p>"
         },
         "kzykzhOrjVI2jKbp": {
-          "name": "反应（REACTION）：无条件忠诚"
+          "name": "无条件忠诚",
+          "description": "<p>当任意带有基因窃取者教派（<a class=\"keyword\">GENESTEALER CULT</a>）关键词、且在混血侍僧6 米范围内的威胁被攻击时，你可发动此能力。混血侍僧将自身挡在攻击路径上，成为新的攻击目标。</p><p>关键词：<a class=\"keyword\">PSYKER</a></p>"
+        },
+        "xv1z8fofri3n84ah": {
+          "name": "拟态人类",
+          "description": "<p>需通过难度3 的警觉（智力）检定，才能发现新血教徒并非人类。</p>"
         }
       }
     },
@@ -1849,6 +2184,14 @@
         },
         "vnp14uouydk6yi1g": {
           "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
+        },
+        "hh78gv5xzgpeyem9": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动。</p>"
+        },
+        "ibrtvo8mxy9e0mda": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）。</p>"
         }
       }
     },
@@ -1889,8 +2232,13 @@
         },
         "fmo5mgk7z4ng0kya": {
           "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
+        },
+        "tv3lctfaozncuvk8": {
+          "name": "钢魂",
+          "description": "<p>不受任何针对心智的能力影响，且永远无需进行决心检定即可持续作战。</p>"
         }
-      }
+      },
+      "description": "<p>解剖颅骨（DISSECTOR-SKULL）：少数伺服颅骨配备医疗或审讯工具，必要时可用于近战。</p><p>单分子刃：6 +2 额外伤害骰/ 穿甲值-1 / 射程1 / 撕裂(1)</p>"
     },
     "hAc8S2vZadeEXWlk": {
       "name": "混血侍僧",
@@ -1898,7 +2246,8 @@
       "description": "<p>“好吧，我们至少知道这东西的“熔炉” 管用。焚烧陨落者的尸体，查清楚这头亵渎的畜生究竟从哪个该死的窟窿里爬出来的！”</p><p>——异形审判庭审判官玛丽・冯・扎德特基因窃取者感染的第一代和第二代被称为混血侍僧，它们是形态上最接近感染其父母与祖父母的基因窃取者的凶残生物。它们与虫巢意志有着极强的羁绊，成群结队在城市下水道与废弃矿井中狩猎。</p><p>混血侍僧的生理结构太过明显的非人，无法融入社会，因此它们是城市边缘的噩梦掠食者—— 将猎物拖入下水道撕成碎片，或感染新一代信徒。它们拥有膨大的头部与紫/ 粉色皮肤，呼应着纯种基因窃取者；三条手臂的力量足以操作重型机械，如岩钻，令它们能轻易凿开装甲、船壳或格栅。</p><p>它们混迹在社会边缘，只能使用随手捡拾的武器，采矿设备是最易得的装备。帝国执法者可能将偏远地区的恐怖谋杀归咎于连环变异杀手或野兽，但这正是基因窃取者感染最早可识别的信号之一。</p><p>与所有基因窃取者教派成员一样，混血侍僧对族长绝对忠诚，毫无怨言地为其杀戮。鉴于它们畸形的外形与有限的智力，它们无法协助教派进行社会渗透，却提供了宝贵的保护：威慑好奇者，追踪并绑架欲感染之目标。</p><p>混血侍僧在多数阶位都是强劲的敌人。在一场需深入下水道搜捕的悬疑冒险中，它们很适合被塑造成断臂都市传说，或是不惜性命保护教派的敌人潮。混血侍僧（ACOLYTE HYBRID）</p>",
       "items": {
         "0Dbod13d6o23NGGJ": {
-          "name": "反应（REACTION）：无条件忠诚"
+          "name": "无条件忠诚",
+          "description": "<p>当任意带有基因窃取者教派（<a class=\"keyword\">GENESTEALER CULT</a>）关键词、且在混血侍僧6 米范围内的威胁被攻击时，你可发动此能力。混血侍僧将自身挡在攻击路径上，成为新的攻击目标。</p><p>关键词：<a class=\"keyword\">PSYKER</a></p>"
         },
         "7xrsk9xidqvr1j87": {
           "name": "毅力",
@@ -1909,25 +2258,30 @@
           "description": "<p>自动手枪开火时独特的噼啪响声，在帝国社会的暗巷中早已司空见惯。它的口径比自动步枪更小，扣动一次扳机便能将整个弹匣的子弹泼向毫无防备的敌人。</p>"
         },
         "TqTyURxP8dnJU7pF": {
-          "name": "毁灭行动（RUIN）：虫巢意志",
+          "name": "虫巢意志",
           "effects": {
             "N2GwOnR9eyNt9S9K": {
               "name": "毁灭行动（RUIN）：虫巢意志"
             }
-          }
+          },
+          "description": "<p>当在20 米范围内存在带有基因窃取者教派（<a class=\"keyword\">GENESTEALER CULT</a>）与灵能者（<a class=\"keyword\">PSYKER</a>）关键词的敌人时，该敌人所有决心检定获得+ 3 奖励骰。。</p>"
         },
         "j8rz4krle4fx1fz9": {
           "description": "<p>泰伦虫族（TYRANID）</p><p>来自银河之外的群居异形种族，一心吞噬所有生命。它们演化出多种适应型生物形态（包括可怖的基因窃取者），受虫巢意志统御，目标单一且致命，使用污秽的生化武器作战。</p>"
         },
         "tgr94zefels82m67": {
           "description": "<p>基因窃取者教派（GENESTEALER CULT）</p><p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
+        },
+        "edrjd0ddjaowoir9": {
+          "name": "二次突击",
+          "description": "<p>该敌人将多次攻击惩罚降低2 点难度，视同拥有双持天赋（第133 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器}</p>"
         }
       }
     },
     "hBIII7l9ksjB6sUb": {
       "name": "战术星际战士",
       "tokenName": "战术星际战士",
-      "description": "<blockquote><p>Their number is unimportant. If they are enemies of the Emperor, they shall be slain.  If they are powerful, we shall adapt. To each their due</p><p style=\"text-align: right\"><em>—Remiel, Tactical Space Marine of the Absolvers Chapter</em></p></blockquote><p>See @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会} or the @UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士} Archetype for more information on the Emperor’s Champions.</p><p>Each Space Marine is a genetically-engineered superhuman. Trained to their limits in adolescence and gen-hanced with superior organs, they are Humanity’s greatest warriors. Physically and mentally beyond any of the other children of the sprawling Imperium, each Adeptus Astartes can go toe to toe with an Ork and is psycho-conditioned to do so in a tactically advanced manner. Tactical Space Marines are trained to adapt to any situation and use it to their advantage, but prefer surprise deployment and withering concentrated Bolter fire. </p><p>Though few in number, Space Marines are daunting foes and are likely to be major antagonists in any game where they are a Threat.</p><blockquote class=\"sidebar\"><h3><em>SERGEANTS & ASSAULT MARINES</em></h3><p><em>A Space Marine squad normally includes a @UUID[Compendium.wng-core.actors.eUsfF80GZXl6blfs]{sergeant}.</em></p><p><em>@UUID[Compendium.wng-core.actors.S97pvykkStKsNS3g]{Assault Marines} are specialised for close combat. They may have a @UUID[Compendium.wng-core.items.fYcfZQb8Um0jf6mK]{跳跃背包}.</em></p></blockquote>",
+      "description": "<p>“人数无关紧要。只要是帝皇之敌，便格杀勿论。若敌人强悍，我们便适应战局。各尽其责，死得其所。”</p><p>——雷米尔(Remiel)，赦免者战团@UUID[JournalEntry.z98rMxTYn3hUOgpr.JournalEntryPage.fJnazGK9QYsobl6x]{战术星际战士}</p><p>更多有关帝皇冠军的详情，见第70 页@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}，或第113 页战术星际战士职业。每名星际战士，都是经基因工程锻造的超人。他们在青春期便接受极限训练，植入强化器官，成为人类最顶尖的战士。无论肉体还是心智，都远超广袤帝国中任何其他凡俗之辈。每一位阿斯塔特修士，都能与兽人正面死斗，且经过心理调控，能以高度战术化的方式作战。</p><p>战术星际战士接受过任何战局训练，并能将局势化为己用，但他们更偏爱空降突袭与毁灭性爆弹集中火力。</p><p>尽管数量稀少，星际战士仍是令人胆寒的强敌。在任何游戏中，只要他们作为敌人，便极有可能是核心强敌。</p><p>相关条目：@UUID[Compendium.wng-core.actors.eUsfF80GZXl6blfs]{sergeant}、@UUID[Compendium.wng-core.actors.S97pvykkStKsNS3g]{Assault Marines}、@UUID[Compendium.wng-core.items.fYcfZQb8Um0jf6mK]{跳跃背包}</p>",
       "items": {
         "4QVBQYWXXLyvFWkj": {
           "name": "阿斯塔特战斗刀",
@@ -1939,7 +2293,8 @@
             "TPPNoiPssy6hgMaU": {
               "name": "星际战士植入体"
             }
-          }
+          },
+          "description": "<p>从第75 页的「星际战士植入体」规则中，获得额外骰子与行动选项。冠军（Champion）：可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp#space-marine-implants]{19 implants}</p>"
         },
         "5ZHrQdMTR3Mg8AGz": {
           "name": "阿斯塔特修会"
@@ -1958,7 +2313,8 @@
             "ckG2RwYlrPhGXUrX": {
               "name": "死亡天使"
             }
-          }
+          },
+          "description": "<p>消耗1 点毁灭点，本回合所有攻击获得等同游戏位阶的额外伤害骰。</p>"
         },
         "lrHSTOEM6ACJanPy": {
           "name": "阿斯塔特修会",
@@ -1978,10 +2334,18 @@
           "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
         },
         "vu9yu6e42hmqjx36": {
-          "description": "<p>Every Space Marine belongs to a Chapter, an organisation of 1,000 Adeptus Astartes with their own strictures, cultures, traditions, and inherited gene-seed.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
+          "description": "<p>每位星际战士都隶属于一个战团，由1000 名阿斯塔特战士组成，拥有专属戒律、文化、传统与传承基因种子。</p><p>示例：参见第73 页</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
         },
         "zfdol892goewgj7r": {
           "description": "<p>阿斯塔特修会（ADEPTUS ASTARTES）</p><p>星际战士，经基因改造的超人战士，无所畏惧。</p>"
+        },
+        "msyl8gxoz3nxx8e6": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有3 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "qsihu0k2bpj2fdsl": {
+          "name": "无所畏惧",
+          "description": "<p>在决心检定中，重掷所有失败的骰子。</p>"
         }
       }
     },
@@ -2025,8 +2389,13 @@
         },
         "ztsxfo76v19nycvf": {
           "description": "<p>机仆（SERVITOR）</p><p>人工智能，即可憎的智能，是机械神教的禁忌之罪。教团制造的诸多机械仆从，皆以生物大脑为核心，辅以神圣机械构造。</p>"
+        },
+        "biel8ipjdl4fr4n7": {
+          "name": "钢魂",
+          "description": "<p>不受任何针对心智的能力影响，且永远无需进行决心检定即可持续作战。</p>"
         }
-      }
+      },
+      "description": "<p>机械教也会为战斗机仆配备远程作战装备。枪炮机仆的弹道技能为5，以@UUID[Compendium.wng-core.items.ut6nsTPR0xL4mfET]{重型爆弹枪}替</p><p>相关条目：@UUID[Compendium.wng-core.items.UyVMMbYfK2vC0CVV]{动力爪}、@UUID[Compendium.wng-core.items.MrX6ET197CT2qEYF]{等离子炮}</p>"
     },
     "iIUSS8GWplAD1dpr": {
       "name": "变种人",
@@ -2065,6 +2434,18 @@
         },
         "x68u24dh0aoi6ofu": {
           "description": "<p>匪帮（SCUM）</p><p>活跃于其他阵营之外、游走于法律边缘的帝国底层渣滓。</p>"
+        },
+        "6XAjCBpRFxr0WfjI": {
+          "name": "绝境求生",
+          "description": "<p>每当有装备掉落在变种人18 米范围内时，他们会以反射动作冲向该装备并将其捡起。下一回合，变种人防御值降低2 点。</p>"
+        },
+        "9p1kekudvgihuivf": {
+          "name": "黏手扒窃",
+          "description": "<p>2 米范围内的1 个目标必须通过一次力量对抗检定，否则将掉落一件随机装备。</p>"
+        },
+        "pj5z6yn2rw1tri17": {
+          "name": "变异特质",
+          "description": "<p>每当变种人造成1 点承伤时，主持人（GM）获得+ 1 点毁灭点（Ruin）。</p>"
         }
       }
     },
@@ -2078,23 +2459,32 @@
           "description": "消耗 1 点毁灭点，投掷 3d6。"
         },
         "4pgevg5o3qgavp4s": {
-          "name": "战吼（BATTLECRY）：教派招募"
+          "name": "教派招募"
         },
         "6miL5Xszg0xavwPU": {
           "name": "恐惧",
-          "description": "<p>效果：你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• [2] 恐惧检定难度+1</p><p>• *[2] 激活动作降为任一动作</p>"
+          "description": "<p>你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。</p>",
+          "potency": {
+            "0": "恐惧检定难度+1",
+            "1": "激活动作降为任一动作",
+            "2": "射程+10 米"
+          }
         },
         "8PoLoQTiIIpEdVjJ": {
           "name": "强迫",
-          "description": "<p>效果：你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。威能等级增幅：</p><p>• [1] 抵抗用的意志检定难度+1</p><p>• [2] 持续时间+1 回合</p>",
+          "description": "<p>你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。</p>",
           "effects": {
             "RvYXBhyZk98eeZwk": {
               "name": "强迫"
             }
+          },
+          "potency": {
+            "0": "抵抗用的意志检定难度+1",
+            "1": "持续时间+1 回合"
           }
         },
         "9s8y3h9jhw4pxq5s": {
-          "name": "毁灭行动（RUIN）：虫巢意志"
+          "name": "虫巢意志"
         },
         "9vfkaU0vc61t7hKO": {
           "name": "灵能法杖",
@@ -2102,7 +2492,7 @@
         },
         "BkdIFqIv5O8tb1v0": {
           "name": "灵能感知",
-          "description": "<p>难度值（DN）：3激活动作：自由动作</p><p>效果：你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
+          "description": "<p>你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
           "effects": {
             "1R4XjEdR9YslrDXm": {
               "name": "灵能感知"
@@ -2114,14 +2504,15 @@
           "description": "<p>自动手枪开火时独特的噼啪响声，在帝国社会的暗巷中早已司空见惯。它的口径比自动步枪更小，扣动一次扳机便能将整个弹匣的子弹泼向毫无防备的敌人。</p>"
         },
         "VPhcXwYLx5zyv8v1": {
-          "name": "惩戒"
+          "name": "惩戒",
+          "description": "<p>你将毁灭性能量以意志凝聚，召唤原始灵能箭矢，将敌人轰成灰烬。选择范围内一名敌人，进行对抗其防御值的灵能精通（意志）检定。成功则目标受到[[/r 1d3]] 致命伤。</p>"
         },
         "c46n762bcli10r51": {
           "description": "<p>泰伦虫族（TYRANID）</p><p>来自银河之外的群居异形种族，一心吞噬所有生命。它们演化出多种适应型生物形态（包括可怖的基因窃取者），受虫巢意志统御，目标单一且致命，使用污秽的生化武器作战。</p>"
         },
         "fIDRjwEPjHsCiZvS": {
           "name": "灵能尖啸",
-          "description": "<p><strong>DN:</strong> Target's Willpower</p><p>You unleash a blast of psychic energy to attack the mind of an enemy nearby.</p><p>The target immediately takes [[/r 1d3+3]] Shock and must make a successful DN 5 Willpower Test or be @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}.</p>",
+          "description": "<p>你释放一股灵能冲击，攻击附近敌人的心智。目标立刻受到[[/r 1d3+3]] 震慑值，且必须通过难度5 意志检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}。</p>",
           "effects": {
             "wODEKR8uz5f8tEtC": {
               "name": "蹒跚"
@@ -2133,12 +2524,27 @@
         },
         "u782X8VqwJUAfiMq": {
           "name": "心智迷雾",
-          "description": "<p>效果：你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• *[2] 激活动作降为动作</p>",
+          "description": "<p>你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。</p>",
           "effects": {
             "g81gZ9jQbZimqW0p": {
               "name": "心智迷雾"
             }
+          },
+          "potency": {
+            "0": "射程+10 米",
+            "1": "激活动作降为动作"
           }
+        },
+        "6ot47vlnealv2v0k": {
+          "name": "拟态人类",
+          "description": "<p>需通过难度3 的警觉（智力）检定，才能发现新血教徒并非人类。精神领袖（Spiritual Leader）：10 米内所有友方基因窃取者教派威胁，抵抗灵能的检定获得+ 4 奖励骰。</p>"
+        },
+        "psb2tn16rmmifnyl": {
+          "name": "冠军"
+        },
+        "vmtb1uejngn4pp4v": {
+          "name": "精神领袖",
+          "description": "<p>10 米内所有友方基因窃取者教派（<a class=\"keyword\">GENESTEALER CULT</a>）威胁，抵抗灵能的检定获得+ 4 奖励骰。</p>"
         }
       }
     },
@@ -2155,7 +2561,9 @@
             "5ISyTdJ8I4TsmUQk": {
               "name": "中毒"
             }
-          }
+          },
+          "name": "腐朽先兆",
+          "description": "<p>任何在瘟疫使徒10 米范围内死亡的单位，都会被其毒躯散发的疫病云团侵染。尸体将即刻（或由GM 判定的合适时机）爆裂，触发以下效果：</p><p>腐朽爆炸（Rotten Explosion）：伤害2 +8ED / 爆炸（6）、施加（毒素7）</p>"
         },
         "golzSsxySUDJH5yl": {
           "name": "混沌",
@@ -2182,13 +2590,17 @@
         },
         "vxt35rj0va44zwwj": {
           "description": "<p>恶魔（DAEMON）</p><p>诞生于亚空间的扭曲造物，由亚空间能量构成，被视作混沌邪神的爪牙。</p>"
+        },
+        "IHtbixOPzrLnbTNq": {
+          "name": "腐朽先兆",
+          "description": "<p>任何在瘟疫使徒10 米范围内死亡的单位，都会被其毒躯散发的疫病云团侵染。尸体将即刻（或由GM 判定的合适时机）爆裂，触发以下效果：</p><p>腐朽爆炸（Rotten Explosion）：伤害2 +8ED / 爆炸（6）、施加（毒素7）</p>"
         }
       }
     },
     "mrGL9ZBxwYyR2d0v": {
       "name": "放血鬼",
       "tokenName": "放血鬼",
-      "description": "<blockquote><p>Slay without pity; triumph without remorse. You are the legions of Khorne, His favourite warriors. You shall bring defeat and death to His enemies. You shall crush </p><p style=\"text-align: right\"><em>—Rorath’rath the Skullweaver</em></p></blockquote><p>Bloodletters are the most numerous of all Khorne’s daemonic creatures, Lesser Daemons that act as heralds of the Blood Tide and reapers of skulls. Battle is a Bloodletter’s singular reason for existence; they have no purpose other than to fight and slaughter and kill. Spawned in the Warp, they have spent every moment since their creation fighting others of their kind, and possess a martial skill that no mortal can hope to equal. Huge red-skinned beasts with towering horns and hircine legs, they cleave through the battlefield in blood and hellfire. Those around them are exhilarated by the fight, drawn into murderous exultation.</p><p> In some unholy places, the echoes of Khorne’s rapture can leave a scar: on @UUID[JournalEntry.9gZW49WLsLbdbLxr.JournalEntryPage.smu35801387BbVqb]{奈瑟瑞斯}, an ancient battlefield where Bloodletters walked, has been declared off limits to all, supposedly since a party of scavengers turned on their own, cannibalising their allies and building a shrine of skulls.</p><p>Armed with murderous obsidian Hellblades, Bloodletters attack in frenzy; hacking through armour and flesh, severing limbs, and claiming skulls for Khorne. A single Bloodletter can dramatically dominate most scenarios, but for higher-Tier games, a number of them might form a carnage craving unit.</p><blockquote class=\"sidebar\"><h3><em>BLOODREAPER</em></h3><p><em>A @UUID[Compendium.wng-core.bestiary.mrGL9ZBxwYyR2d0v]{鲜血收割者} may lead Bloodletters in battle</em></p></blockquote>",
+      "description": "<p>“毫无怜悯地杀戮；毫无悔意地凯旋。你们是恐虐之军，祂最钟爱的战士。你们要带给敌人败亡与死亡。要碾碎一切——”</p><p>——织颅者罗拉斯拉（Rorath’rath the Skullweaver）放血鬼是恐虐麾下数量最多的恶魔生物，作为血潮先锋与斩颅大军的低阶恶魔。战斗就是放血鬼存在的唯一意义；除了厮杀、屠戮与战斗，别无目的。</p><p>自亚空间中诞生起，它们便无时无刻不在与同类厮杀，练就了凡人生物无法企及的战技。这些身躯高大的红色巨兽生有巨角与羊蹄，在鲜血与地狱火中横扫战场。周遭的生命会被战斗激得亢奋，陷入嗜血的狂喜。</p><p>在某些邪恶之地，恐虐狂喜的余波会留下永恒伤痕：在曾被放血鬼踏足的古战场内瑟琉斯，一切活动都被禁止。据传曾有一队拾荒者在此自相残杀、互食同伴，并以颅骨筑起神龛。</p><p>放血鬼手持杀戮用的黑曜地狱之刃，狂暴地发起攻击；劈开装甲与血肉、斩断四肢，为恐虐收割颅骨。</p><p>单个放血鬼就足以压制绝大多数场面；而在高阶游戏中，复数放血鬼会组成一支渴求屠戮的大军。</p><p>相关条目：@UUID[JournalEntry.9gZW49WLsLbdbLxr.JournalEntryPage.smu35801387BbVqb]{奈瑟瑞斯}、@UUID[Compendium.wng-core.bestiary.mrGL9ZBxwYyR2d0v]{鲜血收割者}</p>",
       "items": {
         "7PZI5Xyem2g6HSJe": {
           "name": "混沌",
@@ -2218,6 +2630,18 @@
         },
         "jc4ne55wmx99tsuk": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
+        },
+        "77qzfl7j20nrrfzd": {
+          "name": "狂怒中心",
+          "description": "<p>所有在该敌人2 米范围内进行近战攻击的单位（包括自身），可重掷格斗检定中所有掷出的1 点，异变不可以此方式重掷。</p>"
+        },
+        "b4u9gq8yxg9cpmo3": {
+          "name": "恐怖形态",
+          "description": "<p>所有能看见该敌人的单位，必须进行一次难度等级3 的恐惧检定。</p>"
+        },
+        "livvudeysdmdojed": {
+          "name": "恶魔之毅",
+          "description": "<p>花费1 点毁灭点，投掷6d6 进行检定。恶魔可对致命伤进行毅力检定，被抵消的承伤将直接无视，而非转化为震慑值。</p>"
         }
       }
     },
@@ -2235,6 +2659,10 @@
         },
         "fwh4umdwxqq8ldci": {
           "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
+        },
+        "jfx6qw3butlhk4es": {
+          "name": "廉价义体",
+          "description": "<p>每当掷出异变时，其身上的一个义体发生故障。目标陷入阻碍（Hindered）状态，无法有效使用该身体部位，直到通过难度3 的科技（智力）检定修复为止。</p>"
         }
       }
     },
@@ -2244,10 +2672,12 @@
       "description": "<p>瞧瞧那小东西跑的。才刚弄死古格达德一票小子，俺们的屁祖卡还没焊完呢。罐子机这玩意儿，真让技师骄傲！</p><p>——格鲁克·巴达克，兽人技师，在“小闪电”诞生后如是说</p><p>杀戮铁罐由一名屁精接进机体操控，是高约三米、有着细长活塞腿的金属堡垒。它们常常在战区蹒跚横行，用喷火器、圆锯或动力剪随意屠戮敌人。</p><p>屁精们争相抢夺成为杀戮铁罐驾驶员的机会，一旦接驳入内，便在罐子机内部起居生活。杀戮铁罐的标志性武器是屁祖卡（Grotzooka），一种填满废料的霰弹式武器，近距离喷射出高速金属碎雨，能高效把人打成肉泥。</p><p>被选为杀戮铁罐机师的屁精，往往都潜藏着狂暴怒意。它们高喊着“WAAAGH！”，驱动嗡嗡作响的钻机冲向最近的坦克，足以让身经百战的士兵心生恐惧。</p><p>但这种力量也会带来不幸副作用——比如叛变异种“小闪电帮”：一群杀戮铁罐在“珀耳塞福涅之悔”星舰上，莫名其妙发动了小规模屁精革命，还成功占据了废船一部分。事实上，它战争头目只是忘了这一小群罐子的存在，只顾着带领兽人与舰内基因窃取者无休止厮杀。</p><p>杀戮铁罐（KILLA KAN）</p>",
       "items": {
         "35tL81RvZcrdL1EF": {
-          "name": "反应（REACTION）：罐机狂怒"
+          "name": "罐机狂怒",
+          "description": "<p>每当杀戮铁罐陷入力竭状态，或未通过决心检定，投掷1d6。若掷出标识，杀戮铁罐进入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.x5l2ljTlQGuUEddC]{狂怒}（Frenzied）状态，无视所有惩罚并继续战斗。</p><p>[[/r 1dw]]{d6}</p>"
         },
         "8ubayfi2q3tb8kah": {
-          "name": "湮灭（ANNIHILATION）：爆炸"
+          "name": "爆炸",
+          "description": "<p>当杀戮铁罐被摧毁时，投掷1d6。若掷出异变，发生爆炸。杀戮铁罐爆炸（Killa Kan Explosion）：伤害12 +5ED / 爆炸（10）</p><p>[[/r dw]]{d6}</p>"
         },
         "ABTBc5zBsQRXFlxP": {
           "name": "大突突",
@@ -2296,7 +2726,7 @@
         },
         "3rlg13bveieg7bgp": {
           "name": "灵能感知",
-          "description": "<p>难度值（DN）：3激活动作：自由动作</p><p>效果：你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
+          "description": "<p>你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
           "effects": {
             "8r7ddYLmVKskLhnd": {
               "name": "灵能感知"
@@ -2335,6 +2765,21 @@
         },
         "zjgjwlwzb0o0qpdx": {
           "description": "<p>魂石构装体（WRAITH CONSTRUCT）</p><p>每位方舟灵族都携有魂石，灵魂消散时会被其捕获，免遭饥渴女士吞噬。魂石可嵌入灵骨科技，以灵族灵魂的初生灵能驱动。魂石构装体是以魂石供能的人造躯体，让灵族死后得以延续存在。</p>"
+        },
+        "488yc3u2qmk58pc2": {
+          "name": "幽魂视界",
+          "description": "<p>该敌人免疫除亚空间外任何来源的视野惩罚。灵能洞悉（Psyniscience）：该敌人可作为一个自由动作，自动启动灵能洞悉（第267 页）</p>"
+        },
+        "9vptwu7wqgjuqnzr": {
+          "description": "<p>方舟世界是如小型行星般巨大的灵骨虚空舰，居住着大量方舟灵族。每个方舟世界都有独特文化，由收纳逝者灵魂的无限回路供能。</p><p>示例：乌卡里(Ul-Khari)、艾达洛克(Alaitoc)、贝尔坦(Biel-Tan)、伊扬登(Iyanden)</p>"
+        },
+        "uhvpjm2az9m48gc5": {
+          "name": "幽魂视界幻象",
+          "description": "<p>若幽冥守卫在任意检定中掷出异变，亚空间会立刻遮蔽、扰乱其视野，使其陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Z60kXcB9yrxH4yVg]{失明}状态。该失明惩罚将应用于触发异变的本次检定。</p><p>此失明仅可通过以下方式解除：在幽冥守卫的回合，以一个战斗动作通过难度8 的意志检定；或由10 米内的一名灵族灵能者通过难度4 的领导力（意志）检定。</p>"
+        },
+        "wms6fejg5y0q2ui6": {
+          "name": "幽魂构装体",
+          "description": "<p>该敌人免疫流血、力竭、中毒状态，且无法窒息。幽魂视界（Wraithsight）：该敌人免疫除亚空间外任何来源的视野惩罚。灵能洞悉（Psyniscience）：该敌人可作为一个自由动作，自动启动灵能洞悉（第267 页）</p>"
         }
       }
     },
@@ -2379,7 +2824,8 @@
         "wubym1mrbehoc9cy": {
           "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
         }
-      }
+      },
+      "description": "<p>部分邪教徒更擅长远程攻击，而非近战。将邪教徒的自动手枪与匕首替换为自动枪，并将他们的“刺击射击”能力替换为“为了黑暗诸神！”</p><p>自动枪：7 +1 额外伤害骰/ 射程12–24–36 / 射速3 / 速射(1)</p><p>怒火：为了黑暗诸神！每当邪教徒在怒火骰中掷出6，GM 获得2 点毁灭点，而非1 点。</p>"
     },
     "rDrFsjzv1JBP9p1N": {
       "name": "枪炮颅骨",
@@ -2418,8 +2864,13 @@
               "name": "毅力"
             }
           }
+        },
+        "tv3lctfaozncuvk8": {
+          "name": "钢魂",
+          "description": "<p>不受任何针对心智的能力影响，且永远无需进行决心检定即可持续作战。</p>"
         }
-      }
+      },
+      "description": "<p>枪炮颅骨（GUN-SKULL）：部分伺服颅骨被升级为枪炮颅骨，配备手枪类武器，最常见的是激光手枪。</p><p>激光手枪：7 +1 额外伤害骰/ 射程6-12-18 / 射速1 / 手枪、可靠</p>"
     },
     "s1yjKoFEOC8xM8pu": {
       "name": "基因窃取者族长",
@@ -2428,7 +2879,7 @@
       "items": {
         "18FGLpZ7mc7Ugp5E": {
           "name": "灵能尖啸",
-          "description": "<p><strong>DN:</strong> Target's Willpower</p><p>You unleash a blast of psychic energy to attack the mind of an enemy nearby.</p><p>The target immediately takes [[/r 1d3+3]] Shock and must make a successful DN 5 Willpower Test or be @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}.</p>",
+          "description": "<p>你释放一股灵能冲击，攻击附近敌人的心智。目标立刻受到[[/r 1d3+3]] 震慑值，且必须通过难度5 意志检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}。</p>",
           "effects": {
             "wODEKR8uz5f8tEtC": {
               "name": "蹒跚"
@@ -2440,33 +2891,46 @@
         },
         "8oI6lEeaNI3vRUoF": {
           "name": "心智迷雾",
-          "description": "<p>效果：你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• *[2] 激活动作降为动作</p>",
+          "description": "<p>你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。</p>",
           "effects": {
             "g81gZ9jQbZimqW0p": {
               "name": "心智迷雾"
             }
+          },
+          "potency": {
+            "0": "射程+10 米",
+            "1": "激活动作降为动作"
           }
         },
         "AJghVuORIpMdMDRi": {
           "name": "破除法术",
-          "description": "<p>激活动作：动作*</p><p>效果：你可以瓦解其他灵能者操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p><p>关键词：<a class=\"keyword\">PSYKER</a></p>"
+          "description": "<p>你可以瓦解其他灵能者（<a class=\"keyword\">PSYKER</a>）操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p>"
         },
         "BZDi6Tzis7OFHUuc": {
           "name": "恐惧",
-          "description": "<p>效果：你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• [2] 恐惧检定难度+1</p><p>• *[2] 激活动作降为任一动作</p>"
+          "description": "<p>你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。</p>",
+          "potency": {
+            "0": "恐惧检定难度+1",
+            "1": "激活动作降为任一动作",
+            "2": "射程+10 米"
+          }
         },
         "Nr9ZmKPskzJcBLTB": {
           "name": "强迫",
-          "description": "<p>效果：你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。威能等级增幅：</p><p>• [1] 抵抗用的意志检定难度+1</p><p>• [2] 持续时间+1 回合</p>",
+          "description": "<p>你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。</p>",
           "effects": {
             "RvYXBhyZk98eeZwk": {
               "name": "强迫"
             }
+          },
+          "potency": {
+            "0": "抵抗用的意志检定难度+1",
+            "1": "持续时间+1 回合"
           }
         },
         "Po65zSz9g3NNPEic": {
           "name": "灵能感知",
-          "description": "<p>难度值（DN）：3激活动作：自由动作</p><p>效果：你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
+          "description": "<p>你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
           "effects": {
             "xWePYhqSXyERlumL": {
               "name": "灵能感知"
@@ -2474,22 +2938,37 @@
           }
         },
         "dnrfdxtlmcp9ez89": {
-          "name": "战吼（BATTLECRY）：迅疾致命"
+          "name": "迅疾致命",
+          "description": "<p>该敌人无需消耗毁灭点数即可抢占先机，并发动冲锋。作为冲锋的一部分，其攻击检定额外获得+ 1 奖励骰。</p>"
         },
         "f6bl5Ozh8TNUQa8h": {
-          "name": "惩戒"
+          "name": "惩戒",
+          "description": "<p>你将毁灭性能量以意志凝聚，召唤原始灵能箭矢，将敌人轰成灰烬。选择范围内一名敌人，进行对抗其防御值的灵能精通（意志）检定。成功则目标受到[[/r 1d3]] 致命伤。</p>"
         },
         "t00k848b1kjviegk": {
-          "name": "毅力"
+          "name": "毅力",
+          "description": "<p>闪电反射（Lightning Reflexes）消耗1 点毁灭点数，投掷8d6。该威胁可对致命伤使用毅力检定。</p>"
         },
         "ufdxrm1ylosv2gkf": {
-          "name": "毁灭行动（RUIN）：虫巢意志"
+          "name": "虫巢意志"
         },
         "uwbg0vbvb0op88el": {
           "description": "<p>基因窃取者教派（GENESTEALER CULT）</p><p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
         },
         "xnw15qzzdlaefupx": {
           "description": "<p>灵能者（PSYKER）</p><p>你是一名灵能者，能够引导亚空间的原始能量。拥有该关键词的角色：</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}</p>"
+        },
+        "op4gyusmwroevio5": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有4 点NPC 毁灭点（Ruin）。</p>"
+        },
+        "w95mx89f6okf1jky": {
+          "name": "活圣像",
+          "description": "<p>10 米内所有带有基因窃取者教派（<a class=\"keyword\">GENESTEALER CULT</a>）关键词的敌人，所有检定获得+2 奖励骰。二次突击（Second Strike）：该敌人将多次攻击惩罚降低2 点难度，视同拥有双持天赋（第133 页）。</p>"
+        },
+        "x72qydlkzd8lt1cm": {
+          "name": "二次突击",
+          "description": "<p>该敌人将多次攻击惩罚降低2 点难度，视同拥有双持天赋（第133 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器}</p>"
         }
       }
     },
@@ -2553,13 +3032,24 @@
         "wm9q6ijkot56x3mk": {
           "name": "毅力",
           "description": "消耗 1 点毁灭点，投掷 6d6。"
+        },
+        "79qtjk6vcure9l0x": {
+          "description": "<p>混沌星际战士的叛变军团各自以不同方式崇拜混沌诸神，却皆是卑劣的叛徒。有的军团人数成千上万，有的则是由共同目标维系的小型战帮，散布于银河与恐怖的亚空间之中。</p><p>示例：黑色军团、死亡守卫、怀言者</p>"
+        },
+        "3ih53zfmfj3vvjw7": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）。</p>"
+        },
+        "ebipfh0cd8p0sklv": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有1 点NPC 毁灭点（Ruin）。</p>"
         }
       }
     },
     "vW0KbBBZJUfLNo6e": {
       "name": "邪教徒",
       "tokenName": "邪教徒",
-      "description": "<blockquote>\n<p>I will follow a Corpse-God no more. I am free.</p>\n<p style=\"text-align: right;\"><em>&mdash;Anonymous</em></p>\n</blockquote>\n<p>Cultists come from all walks of Imperial life; anyone can become disenfranchised with the Imperium&rsquo;s totalitarian rule. Those who forswear their loyalty to the Imperium almost invariably soon place their faith in the Dark Gods. Often those beings &mdash; or their agents &mdash; drew the unwitting sinner away from the Emperor in the first place.</p>\n<p>To the unwary, a cultist may appear no different than any other citizen of the Imperium. Most cover their blasphemous brands and tattoos with clothing, revealing them only in the presence of their peers, lest they draw undue attention. Only when an appropriate opportunity arises do they throw off their Imperial costumes and reveal their true forms.</p>\n<p>Cultists are rarely alone and fight with savage fury, whether following a leader or simply lashing out on the whims of Warp-born Chaos. They are willing to sacrifice themselves for their cause, revealing the screaming fanatic under their mundane exterior.</p>\n<blockquote class=\"sidebar\">\n<h3><em>RANGED ATTACKS</em></h3>\n<p><em>Some Cultists are better armed for long-ranged attacks instead of melee. Replace the Cultist&rsquo;s <strong>自动手枪</strong>and <strong>匕首</strong>with an <strong>自动枪</strong>, and their <strong>Stab and Shoot</strong> ability with <strong>For the Dark Gods!&nbsp;</strong></em></p>\n<p><em>@UUID[Compendium.wng-core.actors.qd247UbgbYaQ65yA]{邪教徒（自动枪）}</em></p>\n</blockquote>",
+      "description": "<p>“我再也不会追随那具尸皇。我自由了。”</p><p>—— 匿名者邪教徒来自帝国各行各业；任何人都可能对帝国的极权统治感到失望与疏离。那些背弃对帝国忠诚的人，几乎无一例外会很快将信仰转向黑暗诸神。</p><p>而往往正是这些存在—— 或代理人—— 最初将这些懵懂罪人从帝皇身边引离。</p><p>相关条目：@UUID[Compendium.wng-core.actors.qd247UbgbYaQ65yA]{邪教徒（自动枪）}</p>",
       "items": {
         "0z2wakx1gji8uokn": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
@@ -2578,6 +3068,14 @@
         },
         "wubym1mrbehoc9cy": {
           "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
+        },
+        "qRpb2H1AoVJzTSFY": {
+          "name": "射刺连击",
+          "description": "<p>邪教徒在同一回合同时使用自动手枪射击、匕首刺击时，不受多次攻击惩罚。</p><p>·自动手枪（Autopistol）：7 +1 额外伤害骰（ED）/ 射程6-12-18 / 射速2 / 手枪（Pistol）</p><p>·匕首（Knife）：4 +2 ED / 射程1</p>"
+        },
+        "w05iekb7gxnzrqgw": {
+          "name": "虔信",
+          "description": "<p>每当邪教徒被暴击击杀时，GM 获得1 点毁灭点（Ruin）。</p>"
         }
       }
     },
@@ -2601,7 +3099,9 @@
             "fiK8hhvWAeyFVGTD": {
               "name": "倒地"
             }
-          }
+          },
+          "name": "跪倒在诸神面前！",
+          "description": "<p>作为一个行动，邪教首领对15 米内所有不具备[混沌（<a class=\"keyword\">CHAOS</a>）]关键词的目标发动一次互动攻击。受影响的目标除正常效果外，还会陷入倒地（Prone）状态。</p>"
         },
         "j2zK3ZDaFDB6eSyX": {
           "name": "混沌",
@@ -2633,13 +3133,28 @@
         },
         "von1qszjvjgryf8p": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
+        },
+        "1mbsz2unsbirixnd": {
+          "name": "毁灭先驱"
+        },
+        "5O9J0k9GcuMetB6k": {
+          "name": "黑暗诸神的祭司",
+          "description": "<p>在所有互动攻击中获得+2 奖励骰。</p>"
+        },
+        "m11jh965oqb3nn4h": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动，拥有1 点NPC 毁灭点黑暗诸神的祭司（Priest of the Dark Gods）：在所有互动攻击中获得+2 奖励骰。</p>"
+        },
+        "p1wss0pd6om2pzw8": {
+          "name": "杀无赦！",
+          "description": "<p>消耗1 点毁灭点，以自由动作命令3 米内的一支邪教徒集群立即执行一次战斗动作。GM 可额外消耗1 点毁灭点，让邪教首领将「跪倒在诸神面前！」作为毁灭行动使用。</p><p>相关条目：@UUID[.fmsk5PuWmVa97MFe]{Kneel Before the Dark Gods!}</p>"
         }
       }
     },
     "xdakbi3XKiw0QOXN": {
       "name": "混沌卵",
       "tokenName": "混沌卵",
-      "description": "<p>杀了我……——无名氏</p><p>混沌卵是晋升恶魔之途失败的产物，每只都在痛苦与力量中扭曲挣扎，不断异变的血肉中充斥着失控的亚空间能量。没有两只混沌卵的外形完全相同：有的是生有利爪与翅膀的多肢巨兽，有的则是臃肿如球、蜿蜒如蛇的肉团。</p><p>对部分混沌冠军而言，沦为混沌卵是背叛庇护神、触怒敌对神祇的直接惩罚；也有人在腐化之路上不知不觉滑入深渊，最终彻底畸变。</p><p>混沌卵以迅捷狂暴的攻势与瞬息万变的形态作战，前一刻还挥舞着撕裂利爪，下一刻便伸出缠绕触手。极少数曾是巫师的混沌卵，或是受庇护神残忍戏谑所眷顾的个体，会展现出灵能力量。它们的躯体涌动着潜藏威能，燃着灵火，或是裹着噼啪作响的寒霜。这些力量爆发如同混沌卵的存在本身，完全不受控制，不分敌我。</p><p>混沌卵极少具备足够的理智统领部队，更多时候是单独遭遇的敌手，或是其他敌人的打手。即便对身经百战的角色而言，遭遇混沌卵也是一场刻骨铭心的战斗；若有混沌邪教徒配合，更会形成极具战术趣味的战局。</p><p>瘟疫行尸（POXWALKER）</p><blockquote>\n<p>Kill me&hellip;</p>\n<p style=\"text-align: right;\"><em>&mdash;Anonymous</em></p>\n</blockquote><blockquote class=\"sidebar\">\n<h3><em>WINGED &amp; PSYCHIC&nbsp;SPAWN</em></h3>\n<h4><em>@UUID[Compendium.wng-core.actors.LeeVXWjXiUmzSqIw]{有翼混沌卵}</em></h4>\n<p><em>Some Chaos Spawn manifest wings; these can endure for the Spawn&rsquo;s entire cursed existence, break after their first use, or mutate into something else entirely.&nbsp;</em></p>\n<p><em>Wings: This Threat may clumsily Fly at Speed 10; Athletics (S) Tests may be required for manoeuvring.&nbsp;</em></p>\n<h4><em>@UUID[Compendium.wng-core.actors.gIo22rvoAZAZ4djl]{灵能混沌卵}</em></h4>\n<p><em>Warp energy spills uncontrollably from some Chaos Spawn. On a Psychic Spawn&rsquo;s turn, you may roll on any of the tables on @UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄} to attempt to trigger a psychic power. The Psychic Spawn has a Psychic Mastery Skill of 6, and always casts at the Transcendent Power Level.&nbsp;</em></p>\n</blockquote>",
+      "description": "<p>杀了我……——无名氏</p><p>混沌卵是晋升恶魔之途失败的产物，每只都在痛苦与力量中扭曲挣扎，不断异变的血肉中充斥着失控的亚空间能量。没有两只混沌卵的外形完全相同：有的是生有利爪与翅膀的多肢巨兽，有的则是臃肿如球、蜿蜒如蛇的肉团。</p><p>对部分混沌冠军而言，沦为混沌卵是背叛庇护神、触怒敌对神祇的直接惩罚；也有人在腐化之路上不知不觉滑入深渊，最终彻底畸变。</p><p>混沌卵以迅捷狂暴的攻势与瞬息万变的形态作战，前一刻还挥舞着撕裂利爪，下一刻便伸出缠绕触手。极少数曾是巫师的混沌卵，或是受庇护神残忍戏谑所眷顾的个体，会展现出灵能力量。它们的躯体涌动着潜藏威能，燃着灵火，或是裹着噼啪作响的寒霜。这些力量爆发如同混沌卵的存在本身，完全不受控制，不分敌我。</p><p>混沌卵极少具备足够的理智统领部队，更多时候是单独遭遇的敌手，或是其他敌人的打手。即便对身经百战的角色而言，遭遇混沌卵也是一场刻骨铭心的战斗；若有混沌邪教徒配合，更会形成极具战术趣味的战局。</p><p>瘟疫行尸（POXWALKER）</p><p>相关条目：@UUID[Compendium.wng-core.actors.LeeVXWjXiUmzSqIw]{有翼混沌卵}、@UUID[Compendium.wng-core.actors.gIo22rvoAZAZ4djl]{灵能混沌卵}、@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}</p>",
       "items": {
         "IHTExlZcZlCE1t3f": {
           "name": "混沌",
@@ -2673,13 +3188,28 @@
         },
         "vnp14uouydk6yi1g": {
           "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
+        },
+        "PLFwRxdy41QSJk9A": {
+          "name": "可怖畸变"
+        },
+        "hh78gv5xzgpeyem9": {
+          "name": "冠军",
+          "description": "<p>可使用毁灭行动缔造毁灭者（Architect of Ruin）：每回合开始时，GM 获得1 点毁灭点（Ruin）</p>"
+        },
+        "l85tp47mxhc4h1wz": {
+          "name": "骇人",
+          "description": "<p>所有能看见该敌人的单位，必须进行难度5 的恐怖检定。</p>"
+        },
+        "vTnU5cGxIENP5uFe": {
+          "name": "缔造毁灭者",
+          "description": "<p>每回合开始时，GM 获得1 点毁灭点（Ruin）</p>"
         }
       }
     },
     "yUcB8q3TE61JycrP": {
       "name": "色孽欲魔",
       "tokenName": "色孽欲魔",
-      "description": "<p>凡人，你的欲望早已出卖了你。你心底的谎言，于我舌尖甘如琼浆。——莉萨哈儿(Lyssa’har)，色孽欢愉传令官</p><p>欲魔是色孽欢愉大军的核心主力。凡是目睹这些低阶恶魔的凡人，都会坚信她们便是美的极致化身。</p><p>她们既妖异勾魂，又令人作呕，每一个动作都能瓦解敌人的战斗意志。欲魔雌雄莫辨，生有禽鸟般的双腿，肌肤苍白近乎半透明，双手却并非人手，而是可怖的利爪与螯钳。</p><p>她们常以魅惑言语引诱士兵脱离岗位，将敌人孤立。极少有人见过欲魔还能活着讲述经历，但仍有流言称，雕塑家马尔基奥尔(Malchior)那些诡异而绝美的雕像，正是源于他与一只欲魔的邂逅。</p><p>散播这些流言的人，最终无一例外都会成为审判庭的调查目标，从此销声匿迹。欲魔是迅捷而致命的仇敌。她们的残暴精准无比，在敌阵中穿梭游走，剪断四肢、撕裂血肉。沉醉于战斗的狂喜之中，她们细细品味每一道伤口，以最痛苦的方式杀戮，同时在濒死者耳畔低语谎言。</p><p>欲魔能瓦解精锐战士的优势，让角色无法依赖惯用战术。即便在战斗之外，她们也会试图引诱角色落单、将其孤立。</p><p>低阶特工小队面对一只欲魔已是严峻挑战；而一群欲魔，对任何高阶小队而言，都是场致命而妖异的噩梦。色孽欲魔（DAEMONETTE）</p><blockquote>\n<p>Your desires betray you, mortal. The lies of your heart are sweet as nectar on my tongue.</p>\n<p style=\"text-align: right;\"><em>&mdash;Lyssa&rsquo;har, Pleasureherald of Slaanesh</em></p>\n</blockquote><blockquote class=\"sidebar\">\n<h3><em>ALLURESS</em></h3>\n<p><em>An @UUID[Compendium.wng-core.actors.TaGwxXDrCrQYbZy6]{魅魔侍女} may lead Daemonettes in battle</em></p>\n</blockquote>",
+      "description": "<p>凡人，你的欲望早已出卖了你。你心底的谎言，于我舌尖甘如琼浆。——莉萨哈儿(Lyssa’har)，色孽欢愉传令官</p><p>欲魔是色孽欢愉大军的核心主力。凡是目睹这些低阶恶魔的凡人，都会坚信她们便是美的极致化身。</p><p>她们既妖异勾魂，又令人作呕，每一个动作都能瓦解敌人的战斗意志。欲魔雌雄莫辨，生有禽鸟般的双腿，肌肤苍白近乎半透明，双手却并非人手，而是可怖的利爪与螯钳。</p><p>她们常以魅惑言语引诱士兵脱离岗位，将敌人孤立。极少有人见过欲魔还能活着讲述经历，但仍有流言称，雕塑家马尔基奥尔(Malchior)那些诡异而绝美的雕像，正是源于他与一只欲魔的邂逅。</p><p>散播这些流言的人，最终无一例外都会成为审判庭的调查目标，从此销声匿迹。欲魔是迅捷而致命的仇敌。她们的残暴精准无比，在敌阵中穿梭游走，剪断四肢、撕裂血肉。沉醉于战斗的狂喜之中，她们细细品味每一道伤口，以最痛苦的方式杀戮，同时在濒死者耳畔低语谎言。</p><p>欲魔能瓦解精锐战士的优势，让角色无法依赖惯用战术。即便在战斗之外，她们也会试图引诱角色落单、将其孤立。</p><p>低阶特工小队面对一只欲魔已是严峻挑战；而一群欲魔，对任何高阶小队而言，都是场致命而妖异的噩梦。</p><p>相关条目：@UUID[Compendium.wng-core.actors.TaGwxXDrCrQYbZy6]{魅魔侍女}</p>",
       "items": {
         "1zR25JC9omu47FuN": {
           "name": "混沌",
@@ -2709,6 +3239,14 @@
         },
         "qd0nuy3n3943krvf": {
           "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
+        },
+        "2cfy0feauu7di63k": {
+          "name": "色孽魅惑",
+          "description": "<p>所有针对欲魔的攻击检定，均以意志力作为核心属性——远程攻击使用射击（意志），近战攻击使用（意志）。</p>"
+        },
+        "4fdhciwdn3tp7yi3": {
+          "name": "恶魔之毅",
+          "description": "<p>花费1 点毁灭点，投掷4d6 进行检定。恶魔可对致命伤进行毅力检定，被抵消的承伤将直接无视，而非转化为震慑值。</p>"
         }
       }
     }

@@ -33,6 +33,10 @@
       "documentType": "ActiveEffect",
       "cardinality": "many",
       "fallbackPolicy": "source-first"
+    },
+    "potency": {
+      "path": "system.potency",
+      "converter": "wngCoreChinesePotency"
     }
   },
   "entries": {
@@ -52,7 +56,7 @@
     },
     "0S2DAp9Gyrgk4gSV": {
       "name": "星语庭",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.HdlCsNFK3pcg1c69]{星语庭}</p><p></p>",
+      "description": "<p>负责为帝国征召并训练灵能者的机构。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.HdlCsNFK3pcg1c69]{星语庭}</p>",
       "effects": {
         "8aVBTHFYbTvU0UXJ": {
           "name": "信念"
@@ -66,18 +70,22 @@
       }
     },
     "0TGbi83u2388ZNWq": {
-      "description": "<p>An Ork Clan is a cultural mindset or timeless philosophy that unites large gatherings of Orks. Each has their own focus on a specific part of Ork kultur, such as Brutality, Kunnin’, or lootin’.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>"
+      "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}氏族是凝聚庞大兽人群体的文化理念或永恒信条，各自专注于兽人文化的特定领域，如蛮力、狡诈或劫掠。</p><p>示例：参见第82 页</p>"
     },
     "0c8mas18aq0dafez": {
       "name": "审判官"
     },
     "0hbWC523sxdOmDgk": {
       "name": "熔火光束",
-      "description": "<p>效果：你伸手射出一道炽白高能光束，可熔穿最坚硬的金属，路径上空气自燃。光束沿直线射出10 米，被击中目标受到18+2 额外伤害骰，并需通过难度4 反应检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}。</p><p>威能等级增幅：</p><p>• [2] 额外伤害骰+1</p><p>• *[1] 射程+10 米</p>",
+      "description": "<p>你伸手射出一道炽白高能光束，可熔穿最坚硬的金属，路径上空气自燃。光束沿直线射出10 米，被击中目标受到18+2 额外伤害骰，并需通过难度4 反应检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}。</p>",
       "effects": {
         "pLwraCssz5K0FxYk": {
           "name": "着火"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "射程+10 米"
       }
     },
     "0klc8zNuYZtCCENz": {
@@ -102,10 +110,15 @@
       }
     },
     "0tN7cum0v2jnKdhD": {
-      "name": "躯体附身"
+      "name": "躯体附身",
+      "description": "<p>你突破敌人心智，彻底压制其意志，将其躯体变成你的傀儡。你与目标进行对抗意志检定。成功则目标被完全支配——失去所有自由意志。只要维持能力，你仅凭意念便可强迫目标执行任何指令。这种控制没有限制，受害者会无条件执行任何命令。</p><p>激活此能力立刻获得1 点腐化；能力结束时，目标必须进行难度6 腐化检定。躯体附身极为消耗心神，你必须持续压制目标人格。每维持1 回合，你受到[[/r 1d3+1]] 精神震慑伤害。维持期间无法恢复震慑。</p>",
+      "potency": {
+        "0": "激活动作降为动作",
+        "1": "可维持1 分钟后才承受震慑"
+      }
     },
     "0wykwM6saPP0OviR": {
-      "description": "<p>Standing as bastions of loyalty, the Imperial Fists are the defensive bulwark of Holy Terra. Able and willing to outlast any foe, the Chapter are proud traditionalists and adherents to the Codex Astartes, with a notable exception; the Imperial Fists are notoriously stubborn, refusing to retreat even in the direst of circumstances. </p><h4>Siege Masters</h4><p>Inheriting their Primarch Rogal Dorn’s patient determination, every Imperial Fist is an expert in siegecraft, defensive warfare, and strategies to counter fortified foes. </p><p>You may reroll Double Rank dice once per  attack against a building, fortification, or enemy in cover. </p><p>You may also add +Rank bonus dice whenever you make a Test related to architectural engineering. </p><h4>Gene-seed Flaw (Gene-seed)</h4><p>Though proven resistant to mutation and deviance, the Imperial Fists gene-seed inhibits two of the Space Marine implants. </p><p>You are missing implant 12: Sus-an Membrane, and implant 17: Bletcher’s Gland. See @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会} for more information on Space Marine implants.  </p><p> </p>",
+      "description": "<p>忠诚堡垒，帝国之拳是神圣泰拉的防御屏障。他们乐于与任何敌人消耗到底，是骄傲的传统主义者，严格恪守《阿斯塔特圣典》——唯有一点例外：帝国之拳以顽固著称，即便在最绝境的情况下也拒绝撤退。</p><p>围城大师继承了原体罗格多恩的耐心与决心，每位帝国之拳都是围城战、防御战以及对抗设防敌人的专家。</p><p>·每次针对建筑、防御工事或掩体中敌人的攻击检定，你可以掷一次两枚等级骰。</p><p>·每当进行与建筑工程相关的检定时，额外获得等级奖励骰（Rank bonus）。基因种子缺陷（基因种子）尽管已被证明能抵抗变异与偏离，帝国之拳的基因种子仍抑制了两项星际战士植入体。你缺失第12 号植入体：维持脑膜（Sus-an Membrane），以及第17 号植入体：布莱彻氏腺（Bletcher’s Gland）。更多星际战士植入体信息详见第75 页。</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>",
       "effects": {
         "XQsGRaYQQp5qFI4v": {
           "name": "帝国之拳"
@@ -114,7 +127,7 @@
     },
     "15adBmv177CaW1UF": {
       "name": "灵族",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}</p>",
+      "description": "<p>古老的异形种族，其盛极一时的帝国曾横跨银河。天生具备灵能，</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EKGPJbwhhfzGGxuE]{灵族}</p>",
       "effects": {
         "D33uoWRxLqAe5M2K": {
           "name": "财富值"
@@ -140,7 +153,11 @@
     },
     "1p7Hi5KsWkeDLK36": {
       "name": "先见",
-      "description": "<p>效果：你凝视亚空间深处，看穿表象的虚妄可能，瞥见近期真正会发生的片段。激活后，本战役内所有检定，你可以重掷1 颗骰子（怒火骰除外）。此外，你可以向亚空间中的永恒存在询问一个关于未来的问题。GM 选择回应的存在，并私密告知答案——可能是短语、单词、情绪或意象。亚空间存在对凡俗心智而言深不可测，答案可能助人、误导或漠不关心。</p><p>警告：窥探未来极为危险。进行本次灵能精通（意志）检定时，无论怒火骰是否出1，都视为触发1 次怒火异变，必须投掷亚空间灾厄表。</p><p>同一战役不可多次使用先见。威能等级增幅：</p><p>• [1] 激活时间-5 分钟（最低5）</p><p>• *[2] 可额外向GM 提问一个未来问题</p>"
+      "description": "<p>你凝视亚空间深处，看穿表象的虚妄可能，瞥见近期真正会发生的片段。激活后，本战役内所有检定，你可以重掷1 颗骰子（怒火骰除外）。此外，你可以向亚空间中的永恒存在询问一个关于未来的问题。GM 选择回应的存在，并私密告知答案——可能是短语、单词、情绪或意象。亚空间存在对凡俗心智而言深不可测，答案可能助人、误导或漠不关心。</p><p>警告：窥探未来极为危险。进行本次灵能精通（意志）检定时，无论怒火骰是否出1，都视为触发1 次怒火异变，必须投掷亚空间灾厄表。</p><p>同一战役不可多次使用先见。</p>",
+      "potency": {
+        "0": "激活时间-5 分钟（最低5）",
+        "1": "可额外向GM 提问一个未来问题"
+      }
     },
     "1tQITdKEHUU2XjD6": {
       "name": "动力斧",
@@ -152,7 +169,8 @@
         "KucYJ18eHTPp3DTY": {
           "name": "信仰之甲"
         }
-      }
+      },
+      "description": "<p>在对带有混沌（<a class=\"keyword\">CHAOS</a>）或异端（<a class=\"keyword\">HERETIC</a>）关键词的目标进行近战攻击检定时，你可获得双倍等级奖励骰。</p><p>你的决心（Resolve）也会额外增加等级值。</p>"
     },
     "26UYjRZ4VBoL1EyC": {
       "name": "血流成河！",
@@ -202,14 +220,15 @@
         "JCnGzEcGxJKbloa5": {
           "name": "行政庭档案"
         }
-      }
+      },
+      "description": "<p>你格外擅长在人类帝国庞大的官僚体系中寻踪觅迹。每当你进行从帝国来源搜集信息的检定（通常是影响力或调查（智力）检定）时，可获得+等级（Rank）的奖励骰。</p>"
     },
     "2eNeTr0rwZ095NOE": {
       "name": "等离子手枪",
       "description": "<p>尺寸小巧，可用于近战，却拥有完整版等离子枪的全部毁灭威力。这种珍稀武器通常出现在军官与近战专家手中，他们愿意冒着肢体残缺的风险，换取决定性的火力。</p>"
     },
     "2jQy9TaBC7sCVXqR": {
-      "name": "弹道安抚自动圣髑匣（赦罪型）"
+      "name": "弹道安抚自动圣物匣"
     },
     "2kbNhfot4D9tQU1O": {
       "name": "义体手臂",
@@ -222,15 +241,22 @@
     },
     "33nu3kaw8zNOPx8h": {
       "name": "鼓舞/ 惊惧",
-      "description": "<p>效果：你侵入周围生灵的心智，要么巩固、要么瓦解其决心。激活后选择一项：（1）鼓舞：你向盟友注入勇气与决心。维持期间，你与5 米内盟友决心检定+1 奖励骰（2）惊惧：你瓦解敌人的勇气与意志。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人决心检定难度+1。</p><p>威能等级增幅：</p><p>• [2] 鼓舞：决心奖励骰+1</p><p>• [2] 惊惧：决心检定难度再+1</p>"
+      "description": "<p>你侵入周围生灵的心智，要么巩固、要么瓦解其决心。激活后选择一项：（1）鼓舞：你向盟友注入勇气与决心。维持期间，你与5 米内盟友决心检定+1 奖励骰（2）惊惧：你瓦解敌人的勇气与意志。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人决心检定难度+1。</p>",
+      "potency": {
+        "0": "鼓舞：决心奖励骰+1",
+        "1": "惊惧：决心检定难度再+1"
+      }
     },
     "3FHZYIJhjgW9IIWB": {
       "name": "祈运术",
-      "description": "<p>效果：你操纵亚空间能量（甚至可能无意识），让概率偏向自己。你可在持续期间内，让一次检定+1 奖励骰。</p><p>威能等级增幅：</p><p>• [1] 检定的奖励骰再+1</p>",
+      "description": "<p>你操纵亚空间能量（甚至可能无意识），让概率偏向自己。你可在持续期间内，让一次检定+1 奖励骰。</p>",
       "effects": {
         "U5Dt8ZJ5KemNPMSD": {
           "name": "祈运术"
         }
+      },
+      "potency": {
+        "0": "检定的奖励骰再+1"
       }
     },
     "3PUVgBdykyHsqJNc": {
@@ -250,7 +276,8 @@
         "KPk2gESumHQ3yYCc": {
           "name": "贸易特许状"
         }
-      }
+      },
+      "description": "<p>你是操控局势为己所用的大师。在所有说服（魅力）检定（Persuasion (Fel) Tests）与获取物资及服务的影响力检定（Influence tests）中，你可获得等同于等级奖励骰。</p>"
     },
     "3uI0Gw1jMR7J0GG6": {
       "name": "残暴打击",
@@ -277,6 +304,10 @@
         "Ph9cdAejuTEjZT3S": {
           "name": "痛觉施加"
         }
+      },
+      "description": "<p>你引动亚空间旋流注入目标心智，使其陷入剧痛。选择视线内一名目标，该目标立刻受到[[/r 1d3]] 震慑值，并需通过难度3 意志检定，否则陷入蹒跚状态。</p><p>只要你维持本能力，目标在每回合开始时都需进行一次相同检定，失败则再受1 点震慑值并保持蹒跚。若目标抵抗成功，本战役内免疫该能力的蹒跚效果，但仍会受震慑伤害。</p><p>对非真实生命体（恶魔、植物等）无效。</p>",
+      "potency": {
+        "0": "每维持一回合，震慑值+1"
       }
     },
     "4LJKqbl1WR6Qcxd8": {
@@ -300,7 +331,8 @@
       }
     },
     "513qP2VR5xzozMSY": {
-      "name": "兴奋剂"
+      "name": "兴奋剂",
+      "description": "<p>一次性注射式军用战斗药剂鸡尾酒。</p><p>效果：可配合医疗（智力）检定使用，恢复[[/r 1d3 + 3]] 精神震慑。</p>"
     },
     "5HchXpu60DlodyV8": {
       "name": "慑人嗓音",
@@ -376,11 +408,16 @@
     },
     "6pwiAitsWw9YGXqF": {
       "name": "厄运",
-      "description": "<p>效果：你短暂冥想，窥探特定敌人的近期未来，并扭曲命运线，使其走向最惨烈的结局。维持期间，目标立刻陷入脆弱（1）与妨碍（1）。厄运极为消耗心神：每维持1 分钟，你受到1 点震慑值。威能等级增幅：</p><p>• *[1] 激活动作降为动作</p><p>• [2] 目标防御值-1</p><p>• [2] 目标所有能力检定难度值+1</p>",
+      "description": "<p>你短暂冥想，窥探特定敌人的近期未来，并扭曲命运线，使其走向最惨烈的结局。维持期间，目标立刻陷入脆弱（1）与妨碍（1）。厄运极为消耗心神：每维持1 分钟，你受到1 点震慑值。</p>",
       "effects": {
         "3KCjvxYf5Utdwg0n": {
           "name": "厄运"
         }
+      },
+      "potency": {
+        "0": "激活动作降为动作",
+        "1": "目标防御值-1",
+        "2": "目标所有能力检定难度值+1"
       }
     },
     "6sWVgg7sPiXjqfvd": {
@@ -398,8 +435,12 @@
       }
     },
     "6uxTxs8yqfJygqsG": {
-      "name": "守护/ 厄咒",
-      "description": "<p>效果：你牵引战场命运之线，孤立并绑定特定个体的命运，重塑其定数。激活后选择一项：</p><p>（1）守护：你编织自己与盟友的命运，使其免受伤害。维持期间，你与5 米内盟友基础抗性+1。</p><p>（2）厄咒：你编织敌人的命运，使其更易受伤。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人基础抗性-1。</p><p>威能等级增幅：</p><p>• [3] 守护：抗性加成再+1</p><p>• [3] 厄咒：抗性减值再-1</p>"
+      "name": "守护 / 厄咒",
+      "description": "<p>你牵引战场命运之线，孤立并绑定特定个体的命运，重塑其定数。激活后选择一项：</p><p>（1）守护：你编织自己与盟友的命运，使其免受伤害。维持期间，你与5 米内盟友基础抗性+1。</p><p>（2）厄咒：你编织敌人的命运，使其更易受伤。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人基础抗性-1。</p>",
+      "potency": {
+        "0": "守护：抗性加成再+1",
+        "1": "厄咒：抗性减值再-1"
+      }
     },
     "6wTOTU5lOHxZb48D": {
       "name": "虚空军刀",
@@ -414,7 +455,8 @@
         "TBtX3ngqukq5EmiX": {
           "name": "脚滑计划"
         }
-      }
+      },
+      "description": "<p>你与15 米内所有带有兽人（<a class=\"keyword\">ORK</a>）关键词的盟友，在潜行（敏捷）检定（Stealth (A)Tests）中可获得等同于等级奖励骰。</p>"
     },
     "7Bp1rDIfKEB2MB9N": {
       "name": "MKⅦ天鹰动力甲",
@@ -487,15 +529,24 @@
     },
     "8ySGona7JS92BnEO": {
       "name": "腐化之触",
-      "description": "<p>效果：你释放亚空间的多变能量，强行腐化目标的血肉。目标获得1 点腐化，并从轻度变异表（288 页）随机获得一项变异。该变异恐怖但暂时，能力结束后血肉恢复原状。</p><p>腐化之触极为消耗心神。每维持1 分钟，你受到1 点震慑值。维持期间无法恢复震慑。威能等级增幅：</p><p>• [1] 目标额外受到2 点震慑</p><p>• [2] 目标额外获得1 点腐化</p><p>相关条目：@UUID[RollTable.5jY4Qiah2VaLmBVT]{Minor Mutation table}</p>",
+      "description": "<p>你释放亚空间的多变能量，强行腐化目标的血肉。目标获得1 点腐化，并从轻度变异表（288 页）随机获得一项变异。该变异恐怖但暂时，能力结束后血肉恢复原状。</p><p>腐化之触极为消耗心神。每维持1 分钟，你受到1 点震慑值。维持期间无法恢复震慑。</p><p>相关条目：@UUID[RollTable.5jY4Qiah2VaLmBVT]{Minor Mutation table}</p>",
       "effects": {
         "XtCOGclMRcqYn8u9": {
           "name": "腐化之触"
         }
+      },
+      "potency": {
+        "0": "目标额外受到2 点震慑",
+        "1": "目标额外获得1 点腐化"
       }
     },
     "91VIsp0f3YmkSr0a": {
-      "name": "心智探察"
+      "name": "心智探察",
+      "description": "<p>你以心智包裹视线内目标，强行压制其意志，探掘最深层的秘密。激活时必须赢下与目标的对抗意志检定。成功后，你可持续探察目标心智直至能力结束或任意一方失去意识。</p><p>能力生效的每回合，你可向目标提问一个问题。GM 会通过目标的记忆与心智图景尽可能诚实地回答，但答案可能受目标视角扭曲。目标每被“回答”一个问题，受到[[/r 1d3]] 震慑值。</p><p>维持本能力，你每回合开始必须再次赢下对抗意志检定，之后可继续提问。若检定失败，你被逐出目标心智，并受到[[/r 1d3+3]] 震慑值。</p><p>维持期间无法恢复震慑值。</p>",
+      "potency": {
+        "0": "目标可多回答1 个问题",
+        "1": "目标不受震慑值，且无法察觉被侵入"
+      }
     },
     "9406td13uMAaKNmc": {
       "name": "数据板",
@@ -503,11 +554,14 @@
     },
     "9AnDpmrRMN5HuerR": {
       "name": "异象隐匿",
-      "description": "<p>效果：你以亚空间暗影包裹心智，掩盖自身灵能波动，抵御灵能侦测。成功后，你可抵抗灵能感知等能力的定位与灵能者身份识别。任何用于侦测你的灵能精通（意志）检定难度+2。</p><p>威能等级增幅：</p><p>• [1] 侦测难度再+1</p>",
+      "description": "<p>你以亚空间暗影包裹心智，掩盖自身灵能波动，抵御灵能侦测。成功后，你可抵抗灵能感知等能力的定位与灵能者身份识别。任何用于侦测你的灵能精通（意志）检定难度+2。</p>",
       "effects": {
         "I6901gvt98yGSdnp": {
           "name": "异象隐匿"
         }
+      },
+      "potency": {
+        "0": "侦测难度再+1"
       }
     },
     "9DfD3HEoGmpIWLoC": {
@@ -524,19 +578,24 @@
       }
     },
     "9eDFjz6wYUHwv2wI": {
-      "name": "旋风导弹发射器"
+      "name": "旋风导弹发射器",
+      "description": "<p>这款导弹发射器配备速装填双联弹药架，专为装备战术无畏甲的阿斯塔特——即终结者（Terminators）设计，用以向帝国之敌倾泻连绵不绝的爆炸浩劫。</p><p>你需要为武器装填2 枚同类型导弹弹药，并将其作为一次攻击同时发射。按常规对射程内一点进行射击（敏捷）检定。计算伤害时，视为单次攻击，拥有单枚导弹两倍的伤害值与额外伤害骰（ED）。</p><p>榴弹&amp;导弹武器（GRENADE&amp;MISSILEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度关键词</p>"
     },
     "9hqSaFDzcJ3kanOw": {
       "name": "火焰呼吸",
-      "description": "<p>效果：你喷出一道亚空间火焰，形成身前5 米直线喷射，视为拥有火焰喷射器特性。威能等级增幅：</p><p>• [1] 额外伤害骰+1</p><p>• [1] 火焰可弯折意志值米数</p>",
+      "description": "<p>你喷出一道亚空间火焰，形成身前5 米直线喷射，视为拥有火焰喷射器特性。</p>",
       "effects": {
         "22NxCbLzJGzp1LJ0": {
           "name": "着火"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "火焰可弯折意志值米数"
       }
     },
     "9qhGskkS7yWq36lv": {
-      "description": "<p>Stalwart and secretive, the Dark Angels are honour-bound to their clandestine rituals and traditions. Known for stubborn determination in the face of any odds, the Dark Angels have proven themselves righteously steadfast. Despite their reputation, they eschew glory, always turning inward to protect the grim secrets of their past betrayal.  </p><h4>Grim Resolve</h4><p>The Dark Angels do not flinch; all are trained to form impassable firing lines.</p><p>You may reroll Double Rank dice once per ranged attack Test when you @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#aim]{瞄准}.</p><h4>The Unforgiven (Tradition)</h4><p>The secret that plagues this taciturn Chapter plagues their every social interaction. </p><p>You suffer a +2 DN penalty to any social Tests made against anyone outside of your Chapter. </p><p> </p>",
+      "description": "<p>坚毅而隐秘，暗黑天使恪守着秘密仪式与传统。他们以面对任何绝境都顽固不屈的决心闻名，证明了自身的正义与坚定。尽管声名在外，他们却回避荣耀，始终向内守护着过往背叛的残酷秘密。</p><p>冷酷决心暗黑天使从不退缩；所有人都受训组成无法逾越的火力线。</p><p>·当你进行@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#aim]{瞄准}（Aim）动作时，每次远程攻击检定（ranged attack Test）可以掷一次两枚等级骰（详见第189 页）。</p><p>不可饶恕者（传统）困扰着这个沉默战团的秘密，也困扰着他们的每一次社交互动。对任何战团外之人进行魅力检定时，你承受+2 难度（DN）惩罚</p>",
       "effects": {
         "XQsGRaYQQp5qFI4v": {
           "name": "暗黑天使"
@@ -569,7 +628,8 @@
         "Yxd1y9PeVXgmhTJU": {
           "name": "利用地形"
         }
-      }
+      },
+      "description": "<p>当存在可用于隐蔽的地形时，在所有潜行（敏捷）检定（Stealth (A) Test）中可获得等级奖励。</p>"
     },
     "AXqKMwrgsKMdohOw": {
       "name": "敏锐感官",
@@ -608,7 +668,7 @@
     },
     "BkBpSmTLEsh1tqCG": {
       "name": "兽人",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>",
+      "description": "<p>崇尚暴力、只为战争而生的残暴异形种族。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.YxlaCKz0rit9RHtW]{兽人}</p>",
       "effects": {
         "MM7SlXd87T7G3mSz": {
           "name": "信念"
@@ -634,16 +694,21 @@
     },
     "BzxssgJvXTIe46nw": {
       "name": "火墙术",
-      "description": "<p>激活动作：动作</p><p>效果：你张开双臂，引导沸腾的亚空间能量，召唤一堵火焰之墙。初始时你可自由塑造火墙形态，但尺寸有限制——最高3 米宽、20 米长、10 米高。你可在视线内、范围内任意位置召唤火墙，包括有生物占据的空间。</p><p>火墙生成后尺寸无法更改，只要你维持，它便无需燃料持续燃烧。试图穿越火墙、或被生成在火墙内的生物，立刻受到12+1 额外伤害骰伤害并陷入着火状态。火墙2 米内的生物在生成时立刻受到10+1 额外伤害骰伤害，之后每回合结束时若仍在2 米内，再次受到该伤害。</p><p>威能等级增幅：</p><p>• [1] 高度或长度+1 米</p><p>• [2] 额外伤害骰+1</p><p>• *[2] 维持期间可使用1 次移动动作重塑火墙</p>",
+      "description": "<p>你张开双臂，引导沸腾的亚空间能量，召唤一堵火焰之墙。初始时你可自由塑造火墙形态，但尺寸有限制——最高3 米宽、20 米长、10 米高。你可在视线内、范围内任意位置召唤火墙，包括有生物占据的空间。</p><p>火墙生成后尺寸无法更改，只要你维持，它便无需燃料持续燃烧。试图穿越火墙、或被生成在火墙内的生物，立刻受到12+1 额外伤害骰伤害并陷入着火状态。火墙2 米内的生物在生成时立刻受到10+1 额外伤害骰伤害，之后每回合结束时若仍在2 米内，再次受到该伤害。</p>",
       "effects": {
         "omN9IG6AiVB5RXWD": {
           "name": "着火"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "维持期间可使用1 次移动动作重塑火墙",
+        "2": "高度或长度+1 米"
       }
     },
     "CN5E9Z5GqfiR1MDn": {
       "name": "阿斯塔特修会",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p><p></p>",
+      "description": "<p>星际战士，经基因改造的超人战士，无所畏惧。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>",
       "effects": {
         "Wek4WDbSWNFMyOmh": {
           "name": "毅力"
@@ -675,7 +740,7 @@
     },
     "CbStTmNvD5RnjOUI": {
       "name": "灵能者",
-      "description": "<p>You have the <a class=\"keyword\">PSYKER</a> Keyword, and are a Psyker. You know the @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}, 1 Minor Psychic Power and the @UUID[Compendium.wng-core.items.n0bj5UJjgglDzFcB]{惩戒} psychic power. You may purchase additional psychic powers, following the rules in @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.MmczI4cnfXIqhpdr]{灵能获取}.</p>",
+      "description": "<p>拥有灵能者（<a class=\"keyword\">PSYKER</a>）关键词，是一名灵能者。你掌握@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}（第267 页）、1 项次级灵能（Minor Psychic Power）以及@UUID[Compendium.wng-core.items.n0bj5UJjgglDzFcB]{惩戒}（Smite）灵能。</p><p>你可依照第11 章规则，购买额外灵能。</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.MmczI4cnfXIqhpdr]{灵能获取}</p>",
       "effects": {
         "MZBRAz9NmU2r5MSl": {
           "name": "灵能者"
@@ -698,7 +763,7 @@
     },
     "CrSxUbO2uixTii2C": {
       "name": "变种人",
-      "description": "<p>Your life in the unsanitary underbelly of the Imperium has mutated you. Select two Mutations from the list of @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.G7lkzdNihEeidDOc#scavvy-mutations]{拾荒者变异}. Whenever your Rank increases, you may select another Mutation from the list. </p>"
+      "description": "<p>你在帝国污秽底层的生活让你发生了变异。从第287 页的@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.G7lkzdNihEeidDOc#scavvy-mutations]{拾荒者变异}列表中选择2 项变异。每当你的等级提升时，可从列表中再选择1 项变异。</p>"
     },
     "DJngdOZoq4f7ZuTW": {
       "name": "等离子枪",
@@ -714,7 +779,8 @@
       }
     },
     "Dh1HhVnPaURjpgTR": {
-      "name": "弹药背包"
+      "name": "弹药背包",
+      "description": "<p>效果：额外携带10 点弹药。</p>"
     },
     "DjfJjSunMis9nbUM": {
       "name": "刀锋之舞",
@@ -722,7 +788,8 @@
         "oPaDtmzsczzGpg3W": {
           "name": "刀锋之舞"
         }
-      }
+      },
+      "description": "<p>你以不顾一切的鲁莽姿态投身险境，以此掩盖源自先祖的恐惧。每当你进行或抵抗体能（力量）或说服（魅力）（Athletics (S) or Persuasion (Fel)）的互动攻击时，可获得+等级（Rank）的奖励；同时，在恐惧检定（Fear Test）中会承受+1 难度等级（DN）的惩罚。</p>"
     },
     "Dv3VF7FYp1PXdtaD": {
       "name": "开膛锯",
@@ -733,7 +800,8 @@
       "description": "<p>双手挥舞的巨型金属块，外形与材料千奇百怪，但在暴怒的兽人手中，最终效果永远极具冲击力。</p>"
     },
     "DvwGflWPV8IKK1rm": {
-      "name": "额外肢体（畸形手臂）"
+      "name": "畸形手臂",
+      "description": "<p>这条手臂除了能证明你是变异者外，毫无用处。</p>"
     },
     "DzkrAcuYcoeh0sRC": {
       "name": "食人冲动",
@@ -762,7 +830,8 @@
         "c4YFxxNFHjqX2o7x": {
           "name": "激昂怒斥"
         }
-      }
+      },
+      "description": "<p>每场战斗中，你可以用一次自由动作（Free Action）宣讲帝国教义（Imperial Creed）。你与所有带有人类帝国（<a class=\"keyword\">IMPERIUM</a>）关键词的盟友，将恢复[[/r 1d3]]+等级（Rank）点的震慑值（Shock）。</p>"
     },
     "EB0iYiO58atLXrcx": {
       "name": "可怖威严",
@@ -773,7 +842,8 @@
         "abE2XUtoBhH2A4tP": {
           "name": "可怖威严"
         }
-      }
+      },
+      "description": "<p>你与15 米内所有能看见的盟友，在决心检定（Resolve Tests）中可获得双倍等级奖励骰。</p><p>你在所有威吓（意志）检定（Intimidation (Wil) Tests）（包括互动攻击）中，可获得双倍等级奖励骰。</p>"
     },
     "EHirtLQLz77ycSxq": {
       "name": "板状监护仪",
@@ -794,7 +864,7 @@
     },
     "EkYPs1ktKn4EaGFq": {
       "name": "灵能感知",
-      "description": "<p>难度值（DN）：3激活动作：自由动作</p><p>效果：你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
+      "description": "<p>你能感知到亚空间对物质世界的压迫与渗透。物质宇宙与亚空间的屏障在你周遭出现的现存或即将发生的扭曲，会以阴影闪烁、体表骤寒等千百种细微迹象显露出来。</p><p>你可以尝试侦测范围内且在视线内的亚空间异象，包括维持中的灵能、正在激活的灵能，以及由GM 判定的同类效果。</p><p>此能力无法显示异象的来源，仅能确认其存在，也无法直接侦测灵能者。但它足以提供破除巫法所需的判断信息。</p><p>若你激活此能力失败，亚空间的奥秘将冲击你的心智，你会自动陷入恐惧状态。由于本能力不被视为灵能，灵能感知不会触发@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}。</p>",
       "effects": {
         "gEWQIp8lyLCLXaYs": {
           "name": "灵能感知"
@@ -803,7 +873,7 @@
     },
     "EoefeTiX92KBf99s": {
       "name": "幻视",
-      "description": "<p>The Warp twists your mind and time itself. Without warning, your awareness is flooded with visions of past experiences, things yet to come, or nightmarish otherworldly horrors.&nbsp;</p>\n<p><strong>Effect:</strong> Whenever you roll a Complication on the Wrath Dice you may choose to activate the following effect. Alternatively, the GM can spend a Ruin to force this effect to activate. Roll on the @UUID[RollTable.0BFiT0d78Yf0337m]{幻象} table below. The vision lasts for the remainder of the scene, during which time you suffer a +3 DN penalty to all other actions as you hallucinate</p>"
+      "description": "<p>亚空间扭曲了你的心智与时间本身。毫无征兆地，你的意识会被过往经历、未来之事，或是异界的恐怖梦魇淹没。</p><p>效果：</p><p>· 每当你在怒火骰上掷出异变，可选择激活以下效果；或GM 可消耗1 点毁灭值强制激活</p><p>·在下方幻视表上掷骰，@UUID[RollTable.0BFiT0d78Yf0337m]{幻象}持续至战役结束，期间你因产生幻觉，所有其他行动难度值+3</p>"
     },
     "Et1v8hcZkaotmOlp": {
       "name": "混沌印记",
@@ -862,10 +932,12 @@
       "description": "<p>你背叛了盟友，以换取另一阵营的睐。你或许被权力或物质财富的承诺诱惑——这在第41 个千年的黑暗中太过常见。又或是你的思想发生了激进转变，不再与原阵营契合，反而更适合另一个组织。</p><p>思考你背叛的动机、被背叛的团体，以及即将加入的新阵营。背叛的手段本身，可能就是一场考验灵魂的黑暗谍报冒险。</p><p>原阵营必然会对你的离去感到愤怒，未来的互动即便不直接敌对，也会充满紧张。与GM 商议你如何脱离旧组织、加入新阵营。你的新盟友也不太可能信任一个叛逃者，这种不信任甚至可能蔓延到你的整个团队。</p><p>选择此晋升包可能彻底改变战役的走向与风格。在做出如此影响深远的决定前，最好与团队沟通——即便叙事上合理，也可能不符合其他成员想玩的游戏风格。当然，你们也可能选择一起投身一场叛逆的叛乱！</p><p>经验值消耗：5 × 新位阶技能要求：狡猾（Cunning）3</p><p>1. 3 点财富。</p><p>2. 1 件价值为3 + 新位阶、稀有度为稀有（Rare）或更低的战争装备。不忠招致了旧阵营敌意，也赢得了新阵营的青睐。</p>"
     },
     "FRBLUPnwY6r9IlkV": {
-      "name": "战术全能"
+      "name": "战术全能",
+      "description": "<p>训练让你能应对任何战况。当你打出暴击（Critical Hit），可在暴击表上掷骰两次，并选择其中一个结果。</p>"
     },
     "FUNb0EIWYJW9W3ni": {
-      "name": "绿潮"
+      "name": "绿潮",
+      "description": "<p>你指挥着一支小子团伙（第354 页），数量等于等级×3。若有任何小子阵亡，可在章节间由GM 酌情补充替换。</p><p>相关条目：@UUID[Compendium.wng-core.actors.CMUUwXJqG5cXCyud]{Boyz}</p>"
     },
     "Fci6DIK0kgrASqGV": {
       "name": "手炮",
@@ -889,7 +961,7 @@
     },
     "GGg5dfiLNdd0ZISP": {
       "name": "战斗符文",
-      "description": "<p>You have the <a class=\"keyword\">PSYKER</a> Keyword, and are a Psyker. You know the @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}, the @UUID[Compendium.wng-core.items.n0bj5UJjgglDzFcB]{惩戒} psychic power, a single @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#runes-of-battle-discipline]{战斗符文} power of your choice, and may learn other powers as described in @UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.MmczI4cnfXIqhpdr]{灵能获取}.</p>",
+      "description": "<p>你拥有灵能者（<a class=\"keyword\">PSYKER</a>）关键词，是一名灵能者。你掌握@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}（第267 页）、@UUID[Compendium.wng-core.items.n0bj5UJjgglDzFcB]{惩戒}（Smite）灵能、任意1 项@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#runes-of-battle-discipline]{战斗符文}能力，并可学习第11 章所述的其他能力。</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.MmczI4cnfXIqhpdr]{灵能获取}</p>",
       "effects": {
         "Ug79kpBFI6rwZGMe": {
           "name": "战斗符文"
@@ -973,15 +1045,20 @@
     },
     "HWNRPweAGR7rT3gb": {
       "name": "预警",
-      "description": "<p>效果：你短暂冥想，窥探近期未来，看清战斗走向与敌人行动，从而更好防御。激活后，本场或下场战斗中，你可以不消耗荣耀@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.vBMtEq3jj0mbzL7H#seize-the-initiative]{抢占先手}（见177 页），且防御值+1。威能等级增幅：</p><p>• *[1] 激活动作降为动作</p><p>• [2] 防御值再+1</p>",
+      "description": "<p>你短暂冥想，窥探近期未来，看清战斗走向与敌人行动，从而更好防御。激活后，本场或下场战斗中，你可以不消耗荣耀@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.vBMtEq3jj0mbzL7H#seize-the-initiative]{抢占先手}（见177 页），且防御值+1。</p>",
       "effects": {
         "9z8MGE3S9MvstF7c": {
           "name": "预警"
         }
+      },
+      "potency": {
+        "0": "激活动作降为动作",
+        "1": "防御值再+1"
       }
     },
     "HXerFPseMfThARHf": {
-      "name": "链锯拳"
+      "name": "链锯拳",
+      "description": "<p>专为虚空舰跳帮作战设计，这款升级版动力拳在下方加装了一柄链锯刃，无论是撕裂加固工事、载具，还是破开虚空舰舱壁，都极为高效。</p>"
     },
     "HYuKXdU1r5yNyRU1": {
       "name": "拒绝死亡",
@@ -1006,14 +1083,19 @@
     },
     "I3705lKAu41owyp3": {
       "name": "机械侵控",
-      "description": "<p>效果：你以意念侵入指定机械或结构，使其暂时失效。被卡死的装置1 分钟内无法运作。此期间可通过难度3 科技检定排除故障恢复运作。</p><p>威能等级增幅：</p><p>• [1] 范围+25 米</p><p>• [1] 修复用科技检定难度+1</p>"
+      "description": "<p>你以意念侵入指定机械或结构，使其暂时失效。被卡死的装置1 分钟内无法运作。此期间可通过难度3 科技检定排除故障恢复运作。</p>",
+      "potency": {
+        "0": "范围+25 米",
+        "1": "修复用科技检定难度+1"
+      }
     },
     "I7yC0O7DawbOznUf": {
       "name": "爆弹枪",
       "description": "<p>尽管在凡人手中显得笨重，爆弹枪是为阿斯塔特量身打造的武器。这种万用步枪如同星际战士肢体的延伸。</p>"
     },
     "IHEsVLSsjoYLRWPG": {
-      "name": "巫刃"
+      "name": "巫刃",
+      "description": "<p>由战巫与先知携带，巫刃引导持有者的灵能，轻易切开物质与亚空间生物。</p><p>灵族近战武器（AELDARI MELEE WEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值射程特性价值</p><p>稀有度</p><p>关键词</p><p>歌唱之矛</p><p>(力量</p>"
     },
     "IJ7qoX41R4i5PkYz": {
       "name": "恐惧仪式",
@@ -1038,7 +1120,8 @@
       "description": "<p>设计简单，导弹发射器几乎就是一根塑钢发射管，搭配傻瓜式扳机机构，用以将自推进弹头射向不幸的目标。</p>"
     },
     "J0Xgl53Iv9VYMCvl": {
-      "name": "突击爆弹枪"
+      "name": "突击爆弹枪",
+      "description": "<p>磁盾防护、自动装填，为极限毁灭力而生。突击爆弹枪是原铸阿斯塔特先锋部队手中无情的暴力死亡武器。</p><p>爆弹武器（BOLTWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速</p>"
     },
     "J0zBh0O7D6R1J4zr": {
       "name": "无畏声名",
@@ -1064,10 +1147,15 @@
     },
     "JD2W2WGHL7tGzB8j": {
       "name": "猛击",
-      "description": "<p>效果：双眼灵光闪烁，你仅凭意志拔起附近的巨石、树木或类似大型物体，砸向敌人。被此能力命中的目标受到10+1 额外伤害骰伤害。威能等级增幅：</p><p>• [1] 额外伤害骰+1</p><p>• [2] 射程+10 米</p>"
+      "description": "<p>双眼灵光闪烁，你仅凭意志拔起附近的巨石、树木或类似大型物体，砸向敌人。被此能力命中的目标受到10+1 额外伤害骰伤害。</p>",
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "射程+10 米"
+      }
     },
     "JJWZNHSCZgKjFnIz": {
-      "name": "阿斯塔特狙击步枪"
+      "name": "阿斯塔特狙击步枪",
+      "description": "<p>以不可见激光为引导，射出冻结神经毒素的细小飞镖，阿斯塔特狙击步枪几乎无声，能隐秘高效地击毙关键目标。</p><p>实弹武器（PROJECTILEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值稀有度关键词</p>"
     },
     "JRRcCxlmhj5MGWuZ": {
       "name": "兆勒加速器（卢修斯型）",
@@ -1079,7 +1167,7 @@
       }
     },
     "JVz6FoVEc7p1DJUj": {
-      "description": "<p>灵能者（PSYKER）</p><p>你是一名灵能者，能够引导亚空间的原始能量。拥有该关键词的角色：</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}</p>"
+      "description": "<p>你是一名灵能者，能够引导亚空间的原始能量。拥有该关键词的角色：</p><p>·掌握通用灵能能力（第267 页）。</p><p>·可消耗经验值学习灵能力量。</p><p>·可消耗经验值提升灵能精通（Psychic Mastery）技能。无人知晓凡人如何成为灵能者。有人天生背负这份扭曲的天赋，有人则因接触亚空间遭受诅咒。成为灵能者将彻底改变你的角色，让其成为人类帝国中强大、令人畏惧，甚至可能被视为非法的存在。选择该关键词前，请与主持人及队友商议。</p><p>相关条目：@UUID[JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}</p>"
     },
     "JW8kLm2tGUlAcOdE": {
       "name": "拉帮结派",
@@ -1102,7 +1190,7 @@
     },
     "JaU6JkiV2eE5W17Y": {
       "name": "亚空间具象",
-      "description": "<p>You are transformed into a daemon-like entity. You begin to recognise an inherent ability to overcome reality, impacted by the amount of Corruption that now flows through you.</p>\n<p><strong>Effect</strong>: You gain @UUID[Compendium.wng-core.items.QQYf0D1cHthPGsif]{翼翅}, @UUID[Compendium.wng-core.items.pCeXj9jZklenVy2w]{萌芽}, and @UUID[Compendium.wng-core.items.u66hvTiC0fWsW5tO]{角、棘、牙、爪}. You must roll 2 additional mutations, rerolling on the @UUID[RollTable.9Na4hmDRZlV0kX48]{Severe Mutations Table} if you roll <em>The Warp Made Manifest</em> a second time. You may substitute Willpower for any other Attribute when making any Test.&nbsp;</p>"
+      "description": "<p>你被转化为类恶魔实体。你开始掌握扭曲现实的内在能力，这取决于你体内流淌的腐化总量。</p><p>效果：你获得@UUID[Compendium.wng-core.items.QQYf0D1cHthPGsif]{翼翅}、@UUID[Compendium.wng-core.items.pCeXj9jZklenVy2w]{萌芽}、@UUID[Compendium.wng-core.items.u66hvTiC0fWsW5tO]{角、棘、牙、爪}。必须再掷2 项额外变异；若再次掷出此项则重掷。你可以用意志替代任何属性进行任何检定。</p><p>相关条目：@UUID[RollTable.9Na4hmDRZlV0kX48]{Severe Mutations Table}</p>"
     },
     "JbTzZSQ0FZ4PIjdp": {
       "name": "自动手枪",
@@ -1150,11 +1238,15 @@
     },
     "Jp1P8bPO9Xmkqg5K": {
       "name": "再生",
-      "description": "<p>效果：你的躯体便是亚空间的延伸，你与它合一，且主宰它。激活后，你以惊人速度愈合伤口，最终甚至能再生断肢。维持期间，每回合恢复1 点承伤值；承伤已满则每回合恢复1 点震慑值。若震慑与承伤均已满，你可再生身体部位（速度更慢）：手指/眼睛约1 小时，完整肢体需1 天（长时间维持会让你力竭）。</p><p>威能等级增幅：</p><p>• [1] 每回合震慑值恢复+1</p><p>• [2] 每回合承伤值恢复+1</p>",
+      "description": "<p>你的躯体便是亚空间的延伸，你与它合一，且主宰它。激活后，你以惊人速度愈合伤口，最终甚至能再生断肢。维持期间，每回合恢复1 点承伤值；承伤已满则每回合恢复1 点震慑值。若震慑与承伤均已满，你可再生身体部位（速度更慢）：手指/眼睛约1 小时，完整肢体需1 天（长时间维持会让你力竭）。</p>",
       "effects": {
         "4HBUEqEzHyWhb8Lp": {
           "name": "再生"
         }
+      },
+      "potency": {
+        "0": "每回合震慑值恢复+1",
+        "1": "每回合承伤值恢复+1"
       }
     },
     "JqeKArmZ4gqZl8u3": {
@@ -1167,7 +1259,7 @@
       }
     },
     "Kb8dQ6ZWsAuq0nEN": {
-      "description": "<p style=\"font-style: italic;\"><span style=\"font-style: normal;\">Massive and multitudinous, Goffs example typical Ork warfare; all tough, large, loutish brutes looking for any excuse to charge headlong into battle in as big a mob as possible. </span></p><ul style=\"font-style: italic;\"><li><span style=\"font-style: normal;\"><strong>Bonus</strong>: +Rank bonus dice to melee attack Tests when you @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#charge]{冲锋}.</span></li></ul>"
+      "description": "<p>庞大且人数众多，高夫是典型兽人战法的典范——全是强悍、魁梧、粗鲁的蛮子，寻找任何借口以尽可能大的规模一窝蜂冲入战场</p><p>奖励：当你@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#charge]{冲锋}（Charge）（p.189）时，近战攻击检定（melee attack Test）获得等级奖励骰</p><p>恶月氏族（Bad Moons）：该氏族生长\"牙\"（Teef）速度远超其他氏族，因此最为富有，得以享用最精良的食物和最炫目的武器——这些特质令它们无比自豪。</p><p>奖励：每个活动（session）结束时财富值+1。</p>"
     },
     "Kid68id9VMPSX5vT": {
       "name": "狂怒",
@@ -1175,11 +1267,15 @@
     },
     "KlfSjb1rKKdlYFhc": {
       "name": "拟态伪装",
-      "description": "<p>范围：自身多目标：否</p><p>效果：你轻微扭曲现实，让自身影像与环境融为一体。本能力生效期间，你的潜行（敏捷）检定+5 奖励骰，远程攻击防御值+1。</p><p>威能等级增幅：</p><p>• [1] 潜行（敏捷）加成再+1</p><p>• [3] 防御值额外+1</p>",
+      "description": "<p>你轻微扭曲现实，让自身影像与环境融为一体。本能力生效期间，你的潜行（敏捷）检定+5 奖励骰，远程攻击防御值+1。</p>",
       "effects": {
         "7eIIMaLm0spW77aV": {
           "name": "拟态伪装"
         }
+      },
+      "potency": {
+        "0": "潜行（敏捷）加成再+1",
+        "1": "防御值额外+1"
       }
     },
     "KnGHOAbhztcKKjpP": {
@@ -1188,7 +1284,8 @@
         "e48M1oXjDGlNOYwd": {
           "name": "哀悼之道"
         }
-      }
+      },
+      "description": "<p>你失去了某位亲近之人，走上悲恸之道。你为其陨落哀悼，却未陷入会吸引色孽的极端情绪。</p><p>最大精神震慑值（Max Shock）获得等级奖励骰。</p>"
     },
     "KpwHo0A92bR7iVMB": {
       "name": "阿斯塔特修会"
@@ -1205,14 +1302,16 @@
       "name": "帮派分子"
     },
     "L7E0G56RBAn4Fmlv": {
-      "name": "棒棒雷"
+      "name": "棒棒雷",
+      "description": "<p>带方便握把的粗糙炸药。陷入“WAAAGH！”狂怒的兽人甚至会把这种沉重手雷当作棍棒挥舞，成功率参差不齐。</p><p>兽人远程武器（ORKRIRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度</p><p>关键词</p><p>打个响</p>"
     },
     "LEncGYX1BZnCeakX": {
       "name": "灵能斧",
       "description": "<p>这些合金斧刃融入蜿蜒的灵能矩阵纹路，引导集中的灵能，放大持有者的打击威力。</p>"
     },
     "LSzPHPSDtpbqj9ky": {
-      "name": "精锐士兵"
+      "name": "精锐士兵",
+      "description": "<p>你是运用帝国兵器制造伤痛的专家。当你使用带有星界军（<a class=\"keyword\">ASTRA MILITARUM</a>）关键词的武器时，若消耗荣耀（Glory）来提升伤害，可在最终伤害数值上额外增加等级奖励。</p>"
     },
     "Lj5G9jQgioy7bpBu": {
       "name": "重型伐木枪",
@@ -1252,7 +1351,7 @@
     },
     "MYkAkn0Dye79EdmW": {
       "name": "伺服臂",
-      "description": "<p>A massive claw designed for heavy lifting and manipulation. You gain +4 Strength when using the arm. In combat, the arm allows you to @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#brace]{架枪} as a Free Action.</p>",
+      "description": "<p>巨型爪刃，用于重型举升与操作。使用该臂时力量+4。战斗中，该臂允许你以自由动作稳固（见189 页）。可将该臂用作近战武器，属性如下：伤害力量+4，额外伤害骰2，穿甲-3，特性：笨重（2）</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#brace]{架枪}</p>",
       "effects": {
         "oYwM8DmOpXkLeGlW": {
           "name": "伺服臂"
@@ -1286,11 +1385,16 @@
         "AYUxfmkzIgWHq9B7": {
           "name": "暗焰术"
         }
+      },
+      "description": "<p>你释放翻腾的愤怒炼狱。该能力影响范围内一点为中心、半径6 米内所有生物，不洁火焰灼烧其灵魂。受影响目标受到[[/r 1d3]]+你的腐化等级的精神震慑伤害，且必须通过难度5 坚韧检定，否则额外受到[[/r 1d3]] 致命伤。</p>",
+      "potency": {
+        "0": "致命伤+1",
+        "1": "爆炸半径翻倍"
       }
     },
     "NEkaKMEm79MWGo8b": {
       "name": "机械修会",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.dlSMZ3vNxXZ4GAGM]{机械修会}</p>",
+      "description": "<p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.dlSMZ3vNxXZ4GAGM]{机械修会}</p>",
       "effects": {
         "T2WttvogMEF2Hv2v": {
           "name": "信念"
@@ -1307,7 +1411,7 @@
       }
     },
     "NJkVGpye6Oz4SZ62": {
-      "description": "<p>Courageous and savage, the Space Wolves embrace the bold and brash warrior traditions of their homeworld Fenris. Inheriting the fierce charisma and aggressive mindset of their Primarch Leman Russ, the Space Wolves place great value in their ritualistic traditions, hunting glory in battle to build a heroic legacy. Though utterly loyal to the Imperium they have little taste for its conservative strictures, preferring the feral practices of their icy homeworld. </p><h4>Hunters Unleashed</h4><p>The Chapters kinship with wolves extends to enhanced senses and an almost feral fighting style replete with savage grace. </p><p>You have the @UUID[Compendium.wng-core.items.AXqKMwrgsKMdohOw]{敏锐感官} Talent and the @UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器} Talent. </p><h4>Savage Within (Gene-seed)</h4><p>Headstrong in their pursuit of valour, Space Wolves do not back down from death in glorious melee combat. </p><p>You cannot @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#fall-back]{后撤}. </p><p> </p>"
+      "description": "<p>勇敢而狂暴，太空野狼继承了母星芬里斯大胆鲁莽的战士传统。继承了原体黎曼鲁斯（Leman Russ）的强悍魅力与侵略性思维，极为重视仪式传统，在战斗中猎取荣耀，铸就英雄传奇。尽管对帝国绝对忠诚，他们却对帝国保守的教条毫无兴趣，更偏爱冰封母星的野性习俗。</p><p>无拘猎手战团与狼的亲缘关系延伸至强化感官与近乎野性的战斗风格，充满野蛮优雅。</p><p>·你拥有@UUID[Compendium.wng-core.items.AXqKMwrgsKMdohOw]{敏锐感官}天赋（Acute Sense Talent）（详见第129 页）与双持天赋（Dual Wield Talent）（详见第133 页）。</p><p>内在野性（基因种子）在追求荣耀的道路上刚愎自用，太空野狼绝不会在光荣的近战中退缩。</p><p>·你无法进行@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#fall-back]{后撤}（Fall Back）动作（详见第188 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.aX9bq2t854Kb7L0i]{双持武器}</p>"
     },
     "NKOLOAeQ8Y6w8D6i": {
       "name": "隐忍克制",
@@ -1331,7 +1435,8 @@
         "8Ij46lblBMH43Wgh": {
           "name": "梦境之道"
         }
-      }
+      },
+      "description": "<p>你虔诚地陷入数日冥想恍惚，深度内观，掌控梦境以避免饥渴女士（She Who Thirsts）。腐化检定获得等级奖励骰。</p>"
     },
     "NtG9u2GY6C71IQdG": {
       "name": "链锯砍砍",
@@ -1346,11 +1451,15 @@
     },
     "OEx8YFyTngGWuis0": {
       "name": "念动护罩",
-      "description": "<p>效果：你牵引周遭漂浮的惰性能量，构筑无形力场屏障保护自己。维持期间你抗性值+2，且可以对致命伤进行毅力检定。念动护罩消耗心神巨大，每维持1 分钟受到1 点震慑值。威能等级增幅：</p><p>• *[2] 范围增加+等级米，范围内所有生物获得同等保护</p><p>• [2] 抗性值加成再+1</p>",
+      "description": "<p>你牵引周遭漂浮的惰性能量，构筑无形力场屏障保护自己。维持期间你抗性值+2，且可以对致命伤进行毅力检定。念动护罩消耗心神巨大，每维持1 分钟受到1 点震慑值。</p>",
       "effects": {
         "OCPynY7IWpFoygMc": {
           "name": "念动护罩"
         }
+      },
+      "potency": {
+        "0": "范围增加+等级米，范围内所有生物获得同等保护",
+        "1": "抗性值加成再+1"
       }
     },
     "Ob9MSU52rFLhP7ft": {
@@ -1364,11 +1473,15 @@
     },
     "OfAIRqgEn2VCnwrd": {
       "name": "心智焚燃",
-      "description": "<p>效果：你悄然提升目标体内温度，使其剧痛难忍、躯体失控。目标必须在视线内。成功则目标陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{妨碍}。维持期间，你每回合开始必须赢下与目标的对抗意志检定。受此能力影响时，目标在GM 裁定下可减免或无视极端寒冷效果。威能等级增幅：</p><p>• [1] 妨碍等级+1</p><p>• *[3] 目标陷入力竭</p>",
+      "description": "<p>你悄然提升目标体内温度，使其剧痛难忍、躯体失控。目标必须在视线内。成功则目标陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{妨碍}。维持期间，你每回合开始必须赢下与目标的对抗意志检定。受此能力影响时，目标在GM 裁定下可减免或无视极端寒冷效果。</p>",
       "effects": {
         "mPu39fW7KYHc3SwN": {
           "name": "心智焚燃"
         }
+      },
+      "potency": {
+        "0": "妨碍等级+1",
+        "1": "目标陷入力竭"
       }
     },
     "Ovkl7jPFSdApcy2b": {
@@ -1378,7 +1491,8 @@
         "N0bFofwoLrLo9U60": {
           "name": "鼓舞祝福"
         }
-      }
+      },
+      "description": "<p>你的祝福能唤起神皇的威严，鼓舞盟友，强化他们的决心。获得+1 信仰点。可通过战斗动作发表一段鼓舞人心的宣言或祈祷。此时消耗1 点信仰点，为你与15+双倍等级米范围内所有带有人类帝国（<a class=\"keyword\">IMPERIUM</a>）关键词的盟友，恢复[[/r 1d3]]+双倍等级的震慑值。</p>"
     },
     "Ox8Jl75fGBcgkJCm": {
       "name": "珍贵猎物",
@@ -1386,10 +1500,12 @@
         "7BmQjC8U9Yf5Llz1": {
           "name": "珍贵猎物"
         }
-      }
+      },
+      "description": "<p>你在狡猾（魅力）检定（Cunning (Fel) Tests）以及所有追踪个体的检定中，可获得等级奖励骰。</p>"
     },
     "OxabHaxEOYWyhBuJ": {
-      "name": "重甲"
+      "name": "重甲",
+      "description": "<p>这套护甲由厚重废料钢板螺栓固定而成，甚至直接钉入兽人的坚韧皮肉。因重量得名，厚实的甲片极为耐用，笨重感反而让兽人安心，几乎不影响战斗。</p>"
     },
     "P4TrVcXYMqentJHO": {
       "name": "审判庭敕令",
@@ -1397,7 +1513,8 @@
         "r3aT0rIQSDaKwCOE": {
           "name": "审判庭敕令"
         }
-      }
+      },
+      "description": "<p>你可以在与带有人类帝国（<a class=\"keyword\">IMPERIUM</a>）关键词的个体互动时，援引你所属审判官的名号，为任意魅力技能检定获得+等级（Rank）的奖励骰。该能力每场战役仅可使用一次。</p>"
     },
     "P56yCOZMrn6LSEus": {
       "name": "长管激光枪",
@@ -1433,14 +1550,15 @@
         "pjxzCVlU1JeU7ZKf": {
           "name": "仲裁者专注"
         }
-      }
+      },
+      "description": "<p>在使用带有原铸（<a class=\"keyword\">PRIMARIS</a>）关键词的远程武器进行射击时，你在射击（敏捷）检定（Ballistic Skill (A) Tests）中可获得双倍等级奖励骰。</p>"
     },
     "PY4IMmjlmcUUG5FK": {
       "name": "热射激光枪",
       "description": "<p>拆除数道安全装置，并强化枪管强制射出更为密集的光束，热射激光枪——或称“地狱枪”就此诞生。</p><p>它射出刺眼的灼热射线，可轻易击穿加固塑钢与血肉。但更强的威力也缩短了有效射程，且需要搭配笨重的电池包。热射激光枪通常由重装突击部队携带，专门负责强攻设防阵地。</p>"
     },
     "PYFMmUCI2QzAbLGW": {
-      "description": "<p>Masters of the lightning strike, the White Scars mobilise at breakneck speed, bringing swift death to their enemies without pausing even to stop, already riding wildly to their next assault. Though each Astartes is instilled with an intrinsic value for valour and justice, as well as a tendency towards fast and furious assaults, they are no brutes; their hit-and-run battleplans are meticulously calculated, honouring their wise Primarch Jaghatai Khan. </p><h4>Lightning Assault</h4><p>Favouring fast-attack bikes to achieve their famed agile strikes, White Scars are proficient at attacking at speeds that would be otherwise unwieldy. </p><p>You may reroll Double Rank dice once each time you make a Pilot (A) Test. </p><p>You triple your Speed when you @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#charge]{冲锋}. </p><h4>Ritual Scarring (Tradition)</h4><p>Inductees to the chapter mark the flesh of their faces deeply with their blades.</p><p>You suffer a + 1 DN penalty to any Fellowship-based Test made against any target that could be frightened of  your appearance. </p>",
+      "description": "<p>闪电突袭大师，白色疤痕以极快速度机动，给敌人带去迅捷死亡，甚至不停歇便疯狂驰向下一场突击。尽管每一位阿斯塔特都被灌输对勇气与正义的内在追求，以及倾向于迅猛狂暴的突击，但他们绝非莽夫；他们打了就跑的作战计划经过精密计算，以此纪念睿智的原体察合台可汗（Jaghatai Khan）。</p><p>闪电突袭偏爱高速攻击摩托来实现其闻名的敏捷突袭，白色疤痕擅长在常人难以驾驭的速度下攻击。</p><p>·每次进行驾驶（敏捷）检定（Pilot (A) Test）0 时，你可以重掷一次两枚等级骰。</p><p>·当@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.7bbKOHV6ZpMmidxi#charge]{冲锋}（Charge）时，速度提升至三倍（详见第188 页）。</p><p>仪式疤痕（传统）战团新成员会用利刃在脸上刻下深深的疤痕。</p><p>·对任何可能被你外表吓到的目标进行基于魅力的检定时，你承受+1 难度（DN）。</p>",
       "effects": {
         "ZjTCNp1meOIhthE8": {
           "name": "白色疤痕"
@@ -1467,11 +1585,15 @@
     },
     "Q3lVLtFas1rTiX0M": {
       "name": "衰弱",
-      "description": "<p>效果：你微微撕开现实织物，抽离敌人生命力，空气变得黏稠滞重。维持期间，目标每回合开始时力量-1，并受到1 点震慑值。灵能结束后，力量恢复。威能等级增幅：</p><p>• [1] 力量再-1</p><p>• [3] 每回合震慑值+1</p>",
+      "description": "<p>你微微撕开现实织物，抽离敌人生命力，空气变得黏稠滞重。维持期间，目标每回合开始时力量-1，并受到1 点震慑值。灵能结束后，力量恢复。</p>",
       "effects": {
         "CK2LWtFNi5GwTy5x": {
           "name": "衰弱"
         }
+      },
+      "potency": {
+        "0": "力量再-1",
+        "1": "每回合震慑值+1"
       }
     },
     "Q4ixsKaT1zQuKGUK": {
@@ -1488,6 +1610,12 @@
         "7LhMCGqtlCn0L2QC": {
           "name": "生命汲取"
         }
+      },
+      "description": "<p>你抽离敌人的生命虚影，周遭寒气骤生。目标受到[[/r 1d6]] 震慑值+ [[/r 1d3]] 承伤值。你恢复的震慑值与承伤值，为目标所受总量的一半。</p>",
+      "potency": {
+        "0": "震慑值+1",
+        "1": "承伤值+1",
+        "2": "伤害变为致命伤"
       }
     },
     "QQYf0D1cHthPGsif": {
@@ -1501,11 +1629,15 @@
     },
     "QZt3nSVD2e5STR3q": {
       "name": "冲击波",
-      "description": "<p>效果：你猛力挥拳，释放一股向四周扩散的精神冲击波。范围内所有生物受到12+1 额外伤害骰伤害，且必须通过难度5 敏捷检定，否则被击倒倒地。</p><p>威能等级增幅：</p><p>• [1] 射程+5 米</p><p>• [2] 额外伤害骰+1</p>",
+      "description": "<p>你猛力挥拳，释放一股向四周扩散的精神冲击波。范围内所有生物受到12+1 额外伤害骰伤害，且必须通过难度5 敏捷检定，否则被击倒倒地。</p>",
       "effects": {
         "02jRHijcYg8l9bxg": {
           "name": "倒地"
         }
+      },
+      "potency": {
+        "0": "射程+5 米",
+        "1": "额外伤害骰+1"
       }
     },
     "QeaTH0lTS41PH9ow": {
@@ -1536,7 +1668,8 @@
       "description": "<p>你已经死了——至少所有人都这么认为。无论你遭遇了何等可怕的命运，生命并未彻底终结，失去的肢体也已被义体取代。</p><p>此包要求构思一场足以让角色看似死亡的意外或遭遇。若你选择与可怕敌人的战斗，还可以设定一个未来可能再度登场的宿敌。与GM 商议遭遇细节，尤其是你希望在震撼回归前，让其他玩家听闻你“死讯”的流言时，更需仔细规划。</p><p>确定“死亡”的经过后，还要决定是谁将你救活。与GM 共同构思合适的设定——你的救星们，大概率会为这份慷慨索取某种回报。</p><p>角色的复活是改变世界的第二次机会？还是这些义体成为了可耻的伤疤，永远提醒着你的失败？你是否向摧毁肉身的仇敌立下复仇誓言？又或是被死亡的可怖回忆反复折磨，深陷恐惧？</p><p>经验值消耗：10 × 新位阶</p><p>1. 在濒死损伤表（p.194）上掷骰2 次。</p><p>2. 在重创表（p.195）上掷骰2 次。</p><p>3. 用合适义体替换所有失去身体部位；你可以选择GM 认为合理的任意稀有度选项。只有救你并负责重建的人知道你还活着。但你死亡的消息或许已经传开，而你的新盟友可能会要求某种形式的报偿。</p>"
     },
     "R4JAZlqgKZNeqrUW": {
-      "name": "徒手攻击"
+      "name": "徒手攻击",
+      "description": "<p>无需手持近战武器，即可进行徒手格斗，遵循常规攻击规则。徒手攻击的伤害值等于力量属性值，且额外获得+1ED。</p>"
     },
     "R6HuTOaeFf400RGx": {
       "name": "技术神甫"
@@ -1580,7 +1713,7 @@
     },
     "S00Y20xOmuL1gAdt": {
       "name": "偏斜一击",
-      "description": "<p>You depend upon your swift movement and honed reflexes to avoid harm. You may use your Agility instead of your Toughness when you roll Determination against Damage from attacks, and may roll Determination against Mortal Wounds. You cannot use this ability if you are immobilised in some way, such as through the @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.o0KWgke6XXhvt6I2]{束缚} Condition.</p>",
+      "description": "<p>你依靠迅捷身法与精炼反应规避伤害。在对抗攻击伤害毅力检定（Determination）中，你可以用敏捷（Agility）替代坚韧（Toughness）进行判定，并且可以对致命伤（Mortal Wounds）进行毅力检定。</p><p>若你处于@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.o0KWgke6XXhvt6I2]{束缚}（Restrained）等无法移动的状态，则无法使用此能力。</p>",
       "effects": {
         "XCkmchSKABkgDnRa": {
           "name": "偏斜一击"
@@ -1600,7 +1733,11 @@
     },
     "SQtI7kz3uqv5BL1w": {
       "name": "重力扭曲",
-      "description": "<p>效果：你利用亚空间压力，对目标施加类似重力的强大力量。激活时与视线内单一目标进行对抗意志检定。成功后可选择对目标施加以下效果之一：（1）增重重力：目标倒地并陷入束缚（2）改变重力：选择一个方向，目标的重力方向改为该方向维持期间可切换效果（如先变向后增重），或再次改变重力方向。当你停止维持、或目标远离超过50 米，效果解除。作用于目标的重力等同于泰拉标准，可能使其@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#falling]{坠落}受伤（见201 页）。若目标是物体，难度值由物体尺寸与重量决定。威能等级增幅：</p><p>• [2] 对目标造成1 点致命伤</p><p>• [3] 射程+50 米</p>"
+      "description": "<p>你利用亚空间压力，对目标施加类似重力的强大力量。激活时与视线内单一目标进行对抗意志检定。成功后可选择对目标施加以下效果之一：（1）增重重力：目标倒地并陷入束缚（2）改变重力：选择一个方向，目标的重力方向改为该方向维持期间可切换效果（如先变向后增重），或再次改变重力方向。当你停止维持、或目标远离超过50 米，效果解除。作用于目标的重力等同于泰拉标准，可能使其@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#falling]{坠落}受伤（见201 页）。若目标是物体，难度值由物体尺寸与重量决定。</p>",
+      "potency": {
+        "0": "对目标造成1 点致命伤",
+        "1": "射程+50 米"
+      }
     },
     "STrmO2xhRZgClDSR": {
       "name": "激光手枪",
@@ -1619,7 +1756,8 @@
       "description": "<p>你在心智坚持方面有着惊人的天赋。进行毅力（Determination）掷骰（详见第196 页）时，每掷出1 个卓越标记（Exalted Icon），恢复1 点震慑值（Shock）。</p>"
     },
     "TOeeyDBDTHf8VcgD": {
-      "name": "风暴兵甲壳甲"
+      "name": "风暴兵甲壳甲",
+      "description": "<p>为风暴兵精锐战士所青睐，风暴兵甲壳甲的魁梧轮廓极具威吓力，同时拥有强悍的伤害抵御能力。</p><p>常规护甲</p><p>名称护甲等级</p><p>特性价值</p><p>稀有度关键词</p><p>原始护甲笨重</p><p>普通重型（HEAVY）、原始（PRIMITIVE）</p><p>贴身护甲稀有</p>"
     },
     "TSo3L2XNPOWkUQpS": {
       "name": "腐化血肉",
@@ -1668,11 +1806,15 @@
     },
     "UF2kQ7LkXHXKhpZP": {
       "name": "血肉塑造",
-      "description": "<p>效果：你的肉身完全随意念可变，仅凭思想就能任意改造形体。激活时选择一项效果，持续到维持结束：①你可以变成任何与自身体重相近的生物外貌；模仿见过的人时可改变声带匹配其声音。你生理结构完全一致，但仍可能需要进行欺诈（魅力）检定来骗过他人。</p><p>②你对身体进行一项改造（部分明显怪异，会被视作变异）：</p><p>• 生出翅膀，以正常速度飞行</p><p>• 长出鳃，水下免疫窒息（Suffocatin）</p><p>• 手足生蹼，水域视为普通地形</p><p>• 角膜改造，获得捕猎者护目镜（Preysense Goggles）效果</p><p>• 表皮硬化，抗性（Resilience）值+4威能等级增幅：</p><p>• [2] 模仿他人时，欺诈检定+1 奖励骰</p><p>• [3] 改造身体时可多选一项改造效果</p><p>相关条目：@UUID[Compendium.wng-core.items.j1mPgu7Yvx8rsK8a]{猎捕者护目镜}</p>",
+      "description": "<p>你的肉身完全随意念可变，仅凭思想就能任意改造形体。激活时选择一项效果，持续到维持结束：①你可以变成任何与自身体重相近的生物外貌；模仿见过的人时可改变声带匹配其声音。你生理结构完全一致，但仍可能需要进行欺诈（魅力）检定来骗过他人。</p><p>②你对身体进行一项改造（部分明显怪异，会被视作变异）：</p><p>·生出翅膀，以正常速度飞行</p><p>·长出鳃，水下免疫窒息（Suffocatin）</p><p>·手足生蹼，水域视为普通地形</p><p>·角膜改造，获得捕猎者护目镜（Preysense Goggles）效果</p><p>· 表皮硬化，抗性（Resilience）值+4</p><p>相关条目：@UUID[Compendium.wng-core.items.j1mPgu7Yvx8rsK8a]{猎捕者护目镜}</p>",
       "effects": {
         "C88FCwLG9RvsaC1u": {
           "name": "血肉塑造"
         }
+      },
+      "potency": {
+        "0": "模仿他人时，欺诈检定+1 奖励骰",
+        "1": "改造身体时可多选一项改造效果"
       }
     },
     "UnWnJIE3XhYMVKx3": {
@@ -1689,7 +1831,8 @@
       "description": "<p>由特制灵骨打造的胸甲，以灵能塑形贴合穿戴者。借助灵能共鸣灵族的以太振动，这套护甲能在攻击命中前便将其偏转。</p>"
     },
     "UyVMMbYfK2vC0CVV": {
-      "name": "动力爪"
+      "name": "动力爪",
+      "description": "<p>这些笨重的钳形武器依靠液压驱动凶悍爪刃，每片刃都被炽烈力场包裹，紧紧咬住不幸的目标，以无情的力量碾压、切割。</p><p>兽人近战武器（ORKMELEEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度关键词</p><p>砍砍(力量</p>"
     },
     "VLWzaaUTYv6c3X2A": {
       "name": "沉思者推导",
@@ -1703,11 +1846,15 @@
     },
     "VVr4xUcGlifpKVxY": {
       "name": "灵能尖啸",
-      "description": "<p><strong>DN:</strong> Target's Willpower</p><p>You unleash a blast of psychic energy to attack the mind of an enemy nearby.</p><p>The target immediately takes [[/r 1d3+3]] Shock and must make a successful DN 5 Willpower Test or be @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}.</p>",
+      "description": "<p>你释放一股灵能冲击，攻击附近敌人的心智。目标立刻受到[[/r 1d3+3]] 震慑值，且必须通过难度5 意志检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}。</p>",
       "effects": {
         "wODEKR8uz5f8tEtC": {
           "name": "蹒跚"
         }
+      },
+      "potency": {
+        "0": "震慑值+1",
+        "1": "意志检定难度+1"
       }
     },
     "VWY38VuvFYqKYhk4": {
@@ -1741,7 +1888,7 @@
       "description": "<p>你对某一特定领域的知识足够渊博，能滔滔不绝地输出相关信息。晦涩的俚语、精准的术语与奇特的习语，足以让外行感到困惑，也能让志同道合的陌生人迅速成为好友。</p><p>解锁该天赋时，需从前置要求的技能列表中选择一项适用的技能。任何社交场景中，你可使用该“行话技能”进行技能检定。难度值由GM 根据目标对你的友好程度设定。</p><p>若失败，周围的人将无视你语无伦次的喋喋不休。若成功且目标对该技能感兴趣或接受过相关训练，他们很可能会对你更加友好（详见第168 页）。若目标不熟悉你所说的知识与俚语，将在你喋喋不休时陷入呆滞——对方会被分心，最长20 分钟（泰拉标准时间）内无法脱离与对话。</p><p>相关条目：@UUID[JournalEntry.r1MyebQ2kPm6XqJw.JournalEntryPage.uPpfkm7bS7iFdrxU]{角色扮演与互动}</p>"
     },
     "WIsPSusEUeMpz8IT": {
-      "description": "<p>Equal parts nobility and ferocity, the Blood Angels are model saviours of Humanity. Every Blood Angel perpetually mourns the loss of their Primarch Sanguinius at the hands of the Arch-Traitor Horus, their souls marred by his passing. On the field of battle, this grief manifests as a vicious rage and thirst for vengeance, making them devastating melee combatants. </p><h4>Savage Echoes</h4><p>Masters of assault combat, Blood Angels are driven by a furious desire to avenge their fallen Primarch. </p><p>You may reroll Double Rank dice once per melee attack Test. </p><h4>The Red Thirst (Gene-seed)</h4><p>The dark flaw of the Chapter is a secret well kept — they harbour a destructive yearning, a battle fury, and  an almost insatiable blood-hunger.</p><p>Whenever you are in melee combat and see blood, you must make a DN 3 Willpower Test. If you fail, you are @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.x5l2ljTlQGuUEddC]{狂怒}.</p><p> </p>"
+      "description": "<p>高贵与狂暴并存，圣血天使是人类的典范守护者。每位圣血天使都为原体圣吉列斯死于大叛徒荷鲁斯而永世哀悼，原体陨落给他们的灵魂留下了烙印。在战场上，悲痛会化作狂暴的怒火与复仇渴望，让他们成为毁灭性的近战战士。</p><p>野蛮回响Savage Echoe突击战大师，圣血天使被为陨落原体复仇的@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.x5l2ljTlQGuUEddC]{狂怒}所驱使。</p><p>·每次近战攻击检定（melee attack Test），你可以重掷一次两枚等级骰（Double Rank dice）。</p><p>红渴（基因种子缺陷）The Red Thirst (Gene-seed)战团的黑暗缺陷被严守为秘密——潜藏着毁灭渴望、战斗狂怒，以及几乎无法满足的嗜血欲。</p><p>·每当你身处近战并目睹鲜血时，必须进行难度3（DN 3）意志检定（Willpower Test）。若失败，你将陷入狂怒（Frenzied）状态。</p>"
     },
     "WSuxgSDUvsDhmtDa": {
       "name": "战术星际战士"
@@ -1798,11 +1945,15 @@
     },
     "XaPBgatbPT7tqArI": {
       "name": "精神力场",
-      "description": "<p>效果：你以纯粹意志召唤无形精神力量，猛推视线内一个目标。目标必须立刻通过难度4 敏捷检定，否则被击倒，并可能根据处境触发额外后果。威能等级增幅：</p><p>• [1] 范围+15 米</p><p>• [2] 敏捷检定难度+1</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>",
+      "description": "<p>你以纯粹意志召唤无形精神力量，猛推视线内一个目标。目标必须立刻通过难度4 敏捷检定，否则被击倒，并可能根据处境触发额外后果。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}</p>",
       "effects": {
         "yrMIek7lRJuQIayJ": {
           "name": "倒地"
         }
+      },
+      "potency": {
+        "0": "范围+15 米",
+        "1": "敏捷检定难度+1"
       }
     },
     "Xcw3FYYb4QM9TuPY": {
@@ -1811,14 +1962,15 @@
         "D3JikYEZ9EOqWlh1": {
           "name": "医师之道"
         }
-      }
+      },
+      "description": "<p>你致力于其他灵族（<a class=\"keyword\">AELDARI</a>）的医疗福祉，医治伤者、照料病患，耗费数十年时间关怀他人。对带有灵族（AELDARI）关键词目标的医疗（智力）检定（Medicae (Int) Tests）获得双倍等级奖励骰。</p>"
     },
     "XdB9L0JoIEXjWyND": {
       "name": "链锯刺刀",
       "description": "<p>加装在枪械上的高速旋转撕裂型刺刀。</p><p>效果：可将该武器当作@UUID[Compendium.wng-core.items.YnUIqCDhOJMuGIEi]{链锯刺刀}（Chain Bayonet）使用（见211 页）。</p>"
     },
     "Xt430bbE9AozVoRu": {
-      "description": "<p>Every Space Marine belongs to a Chapter, an organisation of 1,000 Adeptus Astartes with their own strictures, cultures, traditions, and inherited gene-seed.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
+      "description": "<p>每位星际战士都隶属于一个战团，由1000 名阿斯塔特战士组成，拥有专属戒律、文化、传统与传承基因种子。</p><p>示例：参见第73 页</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp]{阿斯塔特修会}</p>"
     },
     "XvTuAlzI5IwSaPYf": {
       "name": "枯魂",
@@ -1880,11 +2032,12 @@
       "name": "星际战士侦察兵"
     },
     "YUWjQEj4rcOPkUZU": {
-      "name": "重型动力甲"
+      "name": "重型动力甲",
+      "description": "<p>以机动性为代价换取更厚重装甲与工业级伺服机构，重型动力甲将穿戴者化为行走的坦克，可径直穿行于轻武器火力风暴中而毫不动容。</p>"
     },
     "YXTc35poOQsWeSgD": {
       "name": "修女会戒律",
-      "description": "<p>This small book details the traditions and beliefs of the Adepta Sororitas. Many customise the books to reflect the individual nature of their Sororitas Order.</p><p><strong>Effect</strong>: If you have the <a class=\"keyword\">ADEPTA SORORITAS</a> Keyword, you can read the Rule of Sororitas as part of a @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.alEjIrrIGLshRAV8#regroup]{重整} to recover [[/r 1d3]] Shock.</p>"
+      "description": "<p>记载修女会（<a class=\"keyword\">ADEPTA SORORITAS</a>）传统与信仰的小册子，许多人会按所属修会个性化定制。</p><p>效果：若拥有修女会关键词，@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.alEjIrrIGLshRAV8#regroup]{重整}行动中阅读此书可恢复[[/r 1d3]] 精神震慑。</p>"
     },
     "YaiXDgjj9UxA1EtI": {
       "name": "狂战士",
@@ -1959,6 +2112,11 @@
         "5KJE892M32kB4nhT": {
           "name": "亚空间疾速"
         }
+      },
+      "description": "<p>你引亚空间能量直接注入四肢，身形开始扭曲模糊。维持期间，你的速度翻倍，每回合可额外执行1 个无惩罚动作（可用于攻击），防御值+1，且每回合优先行动。</p><p>亚空间疾速对肉体负担极大：每维持1 回合，你受到[[/r 1d3+1]] 震慑值。</p>",
+      "potency": {
+        "0": "维持时震慑值-1",
+        "1": "防御值再+1"
       }
     },
     "aX9bq2t854Kb7L0i": {
@@ -1976,7 +2134,8 @@
         "TPPNoiPssy6hgMaU": {
           "name": "星际战士植入体"
         }
-      }
+      },
+      "description": "<p>免疫流血状态（Bleeding Condition）；若GM 认定合理，进行对19 种植入体相关检定时，可获得1 枚奖励骰（详见第75 页）。</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp#space-marine-implants]{19 implants}</p>"
     },
     "alCEdr91k6ttGBw9": {
       "name": "贴身护甲",
@@ -1988,11 +2147,15 @@
     },
     "asbBwaHtowGKA3CA": {
       "name": "烈焰形态",
-      "description": "<p>效果：你浑身爆燃，化为咆哮烈焰。火焰不会伤害你与你的装备。维持期间，所有2 米内生物立刻受到10+1 额外伤害骰，且每回合结束时若仍在范围内，再次受到该伤害。</p><p>你防御值+1，免疫所有火焰与热熔关键词的伤害与效果。威能等级增幅：</p><p>• [2] 额外伤害骰+1</p><p>• [3] 防御值+1</p><p>关键词：<a class=\"keyword\">FIRE</a></p><p>关键词：<a class=\"keyword\">MELTA</a></p>",
+      "description": "<p>你浑身爆燃，化为咆哮烈焰。火焰（<a class=\"keyword\">FIRE</a>）不会伤害你与你的装备。维持期间，所有2 米内生物立刻受到10+1 额外伤害骰，且每回合结束时若仍在范围内，再次受到该伤害。</p><p>你防御值+1，免疫所有火焰与热熔（<a class=\"keyword\">MELTA</a>）关键词的伤害与效果。</p>",
       "effects": {
         "fXBo28diyudQAYpZ": {
           "name": "烈焰形态"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "防御值+1"
       }
     },
     "b6KR7NDXlvg3CZZM": {
@@ -2016,7 +2179,7 @@
     },
     "bUUwE45u5JCfvEfb": {
       "name": "额外肢体",
-      "description": "<p>The influence of Corruption has Warped your body; Roll on the @UUID[RollTable.ikP3UyIvFurJ46pe]{额外肢体} table to determine the nature of the appendage.&nbsp;</p>\n<p>Unless you can somehow conceal the extra limb, you suffer a minimum +2 DN penalty to Persuasion (Fel) Tests when dealing with characters who do not have the <a class=\"keyword\">CHAOS</a> Keyword. Any of these limbs require unusual modifications to your armour and clothing.</p>",
+      "description": "<p>腐化的力量扭曲了你的躯体；掷下表决定肢体类型。除非你能设法隐藏@UUID[RollTable.ikP3UyIvFurJ46pe]{额外肢体}，否则与无[混沌（<a class=\"keyword\">CHAOS</a>）]关键词的角色交涉时，说服（魅力）检定至少+2 难度值。所有这些肢体都需要对你的护甲与衣物进行异常改造。</p>",
       "effects": {
         "ZddJguUIs2KbMYUg": {
           "name": "额外肢体"
@@ -2025,15 +2188,20 @@
     },
     "bVBFLMD5upP4myaM": {
       "name": "炼狱凝视",
-      "description": "<p>效果：你钻入受害者心智，强迫其体验只有亚空间能展现的恐怖事物。目标临时失去1 点智力，并必须通过难度7 意志检定，否则陷入强烈的个人幻觉。这些幻觉是只有其能看见的超自然幻象。目标立刻投掷@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}表。</p><p>幻觉效果持续到你停止维持，或灾厄效果完全结算，取较长者。在某些情况下，目标会疑惑为何周围人不受影响，GM 可允许其重投意志检定。</p><p>临时失去的智力每天恢复1 点。炼狱凝视极为消耗心神。每维持1 分钟，你受到1 点震慑值。维持期间无法恢复震慑。威能等级增幅：</p><p>• [1] 临时智力伤害+1</p><p>• *[3] 目标投亚空间灾厄表时，必须将灵能者的腐化值加在d66 的十位数字上</p><p>相关条目：@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}</p>",
+      "description": "<p>你钻入受害者心智，强迫其体验只有亚空间能展现的恐怖事物。目标临时失去1 点智力，并必须通过难度7 意志检定，否则陷入强烈的个人幻觉。这些幻觉是只有其能看见的超自然幻象。目标立刻投掷@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}表。</p><p>幻觉效果持续到你停止维持，或灾厄效果完全结算，取较长者。在某些情况下，目标会疑惑为何周围人不受影响，GM 可允许其重投意志检定。</p><p>临时失去的智力每天恢复1 点。炼狱凝视极为消耗心神。每维持1 分钟，你受到1 点震慑值。维持期间无法恢复震慑。</p><p>相关条目：@UUID[RollTable.7LR1oOovQa0iqcJu]{亚空间灾厄}</p>",
       "effects": {
         "O2wungGKGHiI6jUi": {
           "name": "炼狱凝视"
         }
+      },
+      "potency": {
+        "0": "临时智力伤害+1",
+        "1": "目标投亚空间灾厄表时，必须将灵能者的腐化值加在d66 的十位数字上"
       }
     },
     "bocNP19tiIHSpOqI": {
-      "name": "额外肢体（畸形腿）"
+      "name": "畸形腿",
+      "description": "<p>这条腿除了会让常规衣物与护甲不合身外，毫无用处。</p><p>效果：速度- 1。</p>"
     },
     "c6FVoY1JkbSd6iLh": {
       "name": "振奋手册",
@@ -2078,7 +2246,11 @@
     },
     "cb8NYMnLIkt8dp4j": {
       "name": "灵能火炬",
-      "description": "<p>效果：你召唤一团浮动的发光光球。亮度通常与普通照明火炬相当，可通过意念调至烛光般昏暗或信号弹般明亮。光球一般漂浮在你身旁，也可通过意念下达简单指令：跟随、环绕头部、停留在某处。光球移动速度不超过你的速度，超出范围则立刻消散，需重新召唤。</p><p>威能等级增幅：</p><p>• [1] 范围+5 米</p><p>• [2] 额外生成一个光球</p>"
+      "description": "<p>你召唤一团浮动的发光光球。亮度通常与普通照明火炬相当，可通过意念调至烛光般昏暗或信号弹般明亮。光球一般漂浮在你身旁，也可通过意念下达简单指令：跟随、环绕头部、停留在某处。光球移动速度不超过你的速度，超出范围则立刻消散，需重新召唤。</p>",
+      "potency": {
+        "0": "范围+5 米",
+        "1": "额外生成一个光球"
+      }
     },
     "cgAJlyCsjH6xdX66": {
       "name": "精工激光手枪",
@@ -2113,7 +2285,7 @@
     },
     "dWSMwqasmuimti6p": {
       "name": "匪帮",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.NNddEDAMQl9gTDC3]{匪帮}</p>",
+      "description": "<p>活跃于其他阵营之外、游走于法律边缘的帝国底层渣滓。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.NNddEDAMQl9gTDC3]{匪帮}</p>",
       "effects": {
         "1UnlMaT5DwQfsUxp": {
           "name": "财富值"
@@ -2130,7 +2302,7 @@
       }
     },
     "dWYiDm5IRE4wTCqW": {
-      "description": "<p>The Inquisition comprises multiple Holy Ordos, each specialised to clandestinely combat the greatest threats to the Imperium.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.gSDd5UdCuKTvfRdj]{审判庭}</p>"
+      "description": "<p>@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.gSDd5UdCuKTvfRdj]{审判庭}由多个神圣分庭组成，各自专精于秘密对抗帝国的重大威胁。示例：参见第64 页</p>"
     },
     "dadnrrA66w2VXSth": {
       "name": "突击炮",
@@ -2163,11 +2335,15 @@
     },
     "eFvEt5p9zuzsfa8e": {
       "name": "自燃术",
-      "description": "<p>效果：你凝聚怒火，双眼燃起亚空间火焰，使敌人全身自燃。受影响目标受到12+1 额外伤害骰，并需通过难度4 敏捷检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}。威能等级增幅：</p><p>• [2] 额外伤害骰+1</p><p>• [1] 射程+10 米</p>",
+      "description": "<p>你凝聚怒火，双眼燃起亚空间火焰，使敌人全身自燃。受影响目标受到12+1 额外伤害骰，并需通过难度4 敏捷检定，否则陷入@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}。</p>",
       "effects": {
         "8ioVwODPcSqTfsoy": {
           "name": "着火"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1",
+        "1": "射程+10 米"
       }
     },
     "eMMnV7aoNGpUW9j1": {
@@ -2203,7 +2379,11 @@
     },
     "ehGa28RU82KxCDrZ": {
       "name": "赋能/ 衰颓",
-      "description": "<p>效果：你与周围生灵的精神共鸣，扩张其战斗潜力或抽干其战意。激活后选择一项：（1）赋能：你强化自己与盟友的精神。维持期间，你与5 米内盟友所有成功近战攻击额外伤害骰+1。</p><p>（2）衰颓：你抽干敌人精神，使其充满怀疑与绝望。范围内6 米爆炸区域内所有敌人，成功近战攻击额外伤害骰-1（最低0）。</p><p>威能等级增幅：</p><p>• [3] 赋能：额外伤害骰+1</p><p>• [3] 衰颓：敌人额外伤害骰再-1</p><p>关键词：<a class=\"keyword\">AELDARI</a></p>"
+      "description": "<p>你与周围生灵的精神共鸣，扩张其战斗潜力或抽干其战意。激活后选择一项：（1）赋能：你强化自己与盟友的精神。维持期间，你与5 米内盟友所有成功近战攻击额外伤害骰+1。</p><p>（2）衰颓：你抽干敌人精神，使其充满怀疑与绝望。范围内6 米爆炸区域内所有敌人，成功近战攻击额外伤害骰-1（最低0）。</p><p>关键词：<a class=\"keyword\">AELDARI</a></p>",
+      "potency": {
+        "0": "赋能：额外伤害骰+1",
+        "1": "衰颓：敌人额外伤害骰再-1"
+      }
     },
     "ehe1bagNQLHy21yK": {
       "name": "高度义体化",
@@ -2211,7 +2391,8 @@
         "yBbON7Y50dGdRQFR": {
           "name": "高度义体化"
         }
-      }
+      },
+      "description": "<p>身体经重新设计，足以承受战争严酷考验。你不会流血（免疫流血状态），并在一礼检定（Determination rolls）中获得等同于等级奖励骰。</p>"
     },
     "emVrUoi21aS8WOwA": {
       "name": "燃素精通",
@@ -2235,7 +2416,11 @@
     },
     "fCSk2T0AbpNE6M6V": {
       "name": "心智抹除",
-      "description": "<p>效果：你从目标心智中抹除一段记忆，将其抛入亚空间永久消散。成功激活后，你可抹除目标最近的一段记忆。可抹除的时长（小时）等于你的等级，且不能抹除超过24 小时前的记忆。</p><p>目标会察觉到记忆空缺，但记忆已从灵魂中彻底移除，无法恢复。威能等级增幅：</p><p>• [2] 射程+30 米</p><p>• [3] 可抹除的记忆时长翻倍</p>"
+      "description": "<p>你从目标心智中抹除一段记忆，将其抛入亚空间永久消散。成功激活后，你可抹除目标最近的一段记忆。可抹除的时长（小时）等于你的等级，且不能抹除超过24 小时前的记忆。</p><p>目标会察觉到记忆空缺，但记忆已从灵魂中彻底移除，无法恢复。</p>",
+      "potency": {
+        "0": "射程+30 米",
+        "1": "可抹除的记忆时长翻倍"
+      }
     },
     "fIy3evnEKxFiNV4j": {
       "name": "地狱笑话",
@@ -2264,7 +2449,7 @@
     },
     "fYcfZQb8Um0jf6mK": {
       "name": "跳跃背包",
-      "description": "<p>The gyro-stabilised rockets of a Jump Pack blast the user high into the air with enough forward momentum to swoop down upon an unwary target.</p><p><strong>Effect</strong>: Using your Movement, you can fly at double your Speed by making a DN3 Pilot (A) Test, ignoring any terrain. If you fail the Pilot (A) Test, your movement deviates according to the @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.AsHliw2YSKdGoy1l#scattering]{偏移} rules. A Complication triggers a crash, which deals a minimum of [[/r 1d3]] Shock, plus @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#falling]{falling damage}.</p>"
+      "description": "<p>陀螺稳定火箭引擎，可将使用者喷射升空并高速俯冲突袭目标。</p><p>效果：移动时可进行难度3 驾驶（敏捷）检定，以两倍速度飞行，无视地形。检定失败则按散射规则@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.AsHliw2YSKdGoy1l#scattering]{偏移}；异变会导致坠毁，至少造成[[/r 1d3]] 精神震慑+坠落伤害。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#falling]{falling damage}</p>"
     },
     "fqtAwMgcunCSSUzg": {
       "name": "拜死教动力刃",
@@ -2303,7 +2488,8 @@
         "66WDpSzvhrwhPAoL": {
           "name": "修复仪式"
         }
-      }
+      },
+      "description": "<p>在修复受损机械的科技（智力）检定（Tech (Int) Tests）中，你可获得双倍等级奖励。你进行的所有科技（智力）检定，耗时均为标准时间的一半</p>"
     },
     "gOvq4jZvzPVKFUt8": {
       "name": "激光爆破枪",
@@ -2329,7 +2515,7 @@
     },
     "h43tn15h1nTKySF1": {
       "name": "老妪之眼",
-      "description": "<p>These complex augmetic eyes grant Aeldari precise perception beyond the material realm, allowing them to peer through the skein of fate.</p>\n<p><strong>Effect</strong>: A single Eye of the Crone can have two different @UUID[Compendium.wng-core.items.sEZkmLW7A5DyWqEY]{义眼} effects.</p>",
+      "description": "<p>复杂的义体眼睛，赋予灵族超越物质世界的精准感知，使其得以窥见命运之线。效果：单颗老妪之眼可拥有两种不同的义体眼睛效果（见243 页）。</p><p>相关条目：@UUID[Compendium.wng-core.items.sEZkmLW7A5DyWqEY]{义眼}</p>",
       "effects": {
         "PFBP2E0oLqtRjdlB": {
           "name": "老妪之眼"
@@ -2338,11 +2524,15 @@
     },
     "hR56lZzY4JEW2JPC": {
       "name": "召焰术",
-      "description": "<p>效果：你召唤一簇简易火焰。大小可从火柴般微弱到火炬般明亮。火焰完全具备真实火焰的性质，可点燃可燃物。</p><p>火焰存在期间，你对其效果免疫，但不免疫其他来源的火焰（衣物与手持物品亦不免疫）。进行近战攻击时，该火焰可作为武器，造成8+1 额外伤害骰伤害。GM 可判定其附加@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}状态。</p><p>威能等级增幅：</p><p>• [1] 额外生成一簇火焰</p><p>• [2] 额外伤害骰+1</p>",
+      "description": "<p>你召唤一簇简易火焰。大小可从火柴般微弱到火炬般明亮。火焰完全具备真实火焰的性质，可点燃可燃物。</p><p>火焰存在期间，你对其效果免疫，但不免疫其他来源的火焰（衣物与手持物品亦不免疫）。进行近战攻击时，该火焰可作为武器，造成8+1 额外伤害骰伤害。GM 可判定其附加@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.HNLBsjfG5CAueoYo]{着火}状态。</p>",
       "effects": {
         "WwfTrFL9j0Q5Ziyf": {
           "name": "召焰术"
         }
+      },
+      "potency": {
+        "0": "额外生成一簇火焰",
+        "1": "额外伤害骰+1"
       }
     },
     "hTdCHo9SWzaZPxXh": {
@@ -2368,10 +2558,12 @@
         "aHNIMeC27SeIGW9m": {
           "name": "拾荒者"
         }
-      }
+      },
+      "description": "<p>长期拮据的生活让你擅长在最不可能的地方搜寻备件与补给。你在狡猾（魅力）检定中获得+等级（Rank）的奖励骰。每场游戏中，你可以进行一次影响力或狡猾检定来获取一件物品，代表提前准备好物资。</p>"
     },
     "iQsy3VIc4RWnRVqw": {
-      "name": "额外肢体（强壮腿）"
+      "name": "强韧大腿",
+      "description": "<p>这条腿能让你在不平稳的表面上保持平衡。效果：可将重型武器的据枪射击作为自由动作（见189 页）。</p>"
     },
     "ibfDXjXXguMoe9hM": {
       "name": "服务之道",
@@ -2379,11 +2571,12 @@
         "8Ij46lblBMH43Wgh": {
           "name": "服务之道"
         }
-      }
+      },
+      "description": "<p>为更好地帮助整个族群，你投身祈愿之途，体察同胞需求，通过共情完善自我。对带有灵族（<a class=\"keyword\">AELDARI</a>）关键词目标的洞察（魅力）检定（Insight (Fel) Tests）获得双倍等级奖励骰。</p>"
     },
     "ii74Pd1lAMuiG57x": {
       "name": "国教庭",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.16JrkXwvoObWBBPi]{国教庭}</p>",
+      "description": "<p>帝国国教，宣扬并维系对神皇的崇拜，团结帝皇子民。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.16JrkXwvoObWBBPi]{国教庭}</p>",
       "effects": {
         "AgxLW8J7pkH270l9": {
           "name": "信念"
@@ -2410,14 +2603,15 @@
       }
     },
     "iwlyenH5YMauPXus": {
-      "description": "<p>The convents of the Adepta Sororitas train righteous servants of the God-Emperor to serve many roles, each known as an Order.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.ieb61xRPnBG0ISbU]{修女会}</p>"
+      "description": "<p>战斗@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.ieb61xRPnBG0ISbU]{修女会}的修道院训练侍奉神皇的虔诚信徒，承担各类职责，每个分支被称作一个修会。</p><p>示例：参见第51 页</p>"
     },
     "j1mPgu7Yvx8rsK8a": {
       "name": "猎捕者瞄准镜",
       "description": "<p>猎捕者瞄准镜采用精密热成像光学元件，让使用者在微光甚至完全黑暗中也能锁定目标。</p><p>效果：此武器升级允许使用者通过环境热源探测目标，即便在完全黑暗中也可生效。</p>"
     },
     "jHBojWepUvN3wZTB": {
-      "name": "额外肢体（卷握尾）"
+      "name": "握尾",
+      "description": "<p>一条肉质、强健的尾巴，力量与灵活性等同于人类肢体。</p><p>效果：可作为@UUID[Compendium.wng-core.items.wU6zHX58UoGKcSRp]{强韧手臂}或强韧腿使用。</p><p>相关条目：@UUID[Compendium.wng-core.items.iQsy3VIc4RWnRVqw]{强韧大腿}</p>"
     },
     "jJVaniinuX8Hjh08": {
       "name": "权威象征",
@@ -2438,7 +2632,8 @@
         "eQEipX6rXEsPM9Wo": {
           "name": "吟骨之道"
         }
-      }
+      },
+      "description": "<p>你照料灵骨，学习以灵能将这种物质塑造成先进灵族（<a class=\"keyword\">AELDARI</a>）科技的技艺。对带有灵族（AELDARI）关键词目标的科技（智力）检定（Tech (Int) Tests）获得双倍等级奖励骰。</p>"
     },
     "jYseVZlZCj252Bas": {
       "name": "秘密身份",
@@ -2447,16 +2642,24 @@
     },
     "jbIQTvBy7CwO2h5z": {
       "name": "强迫",
-      "description": "<p>效果：你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。威能等级增幅：</p><p>• [1] 抵抗用的意志检定难度+1</p><p>• [2] 持续时间+1 回合</p>",
+      "description": "<p>你向附近生物的心智植入一条简单指令。指令必须简短（单一行动）、直白、明确，可违背该生物的意愿与本能。</p><p>示例指令：「放下武器」「开门」「推开他」。指令不能让生物做出其根本无法完成的行为，例如你不能让赛博獒犬操作沉思者。</p><p>目标需通过难度4 意志检定，否则被迫服从。</p>",
       "effects": {
         "RvYXBhyZk98eeZwk": {
           "name": "强迫"
         }
+      },
+      "potency": {
+        "0": "抵抗用的意志检定难度+1",
+        "1": "持续时间+1 回合"
       }
     },
     "jiyyj2yAfQqSGW1v": {
       "name": "浮空术",
-      "description": "<p>效果：超凡力量吹动你的头发与衣物，你缓缓升空。维持期间你可以正常速度自由飞行。浮空术消耗心神巨大，每维持1 小时受到1 点震慑值。威能等级增幅：</p><p>• [1] 飞行速度+5 米</p><p>• [2] 判定飞行负重时力量+1</p>"
+      "description": "<p>超凡力量吹动你的头发与衣物，你缓缓升空。维持期间你可以正常速度自由飞行。浮空术消耗心神巨大，每维持1 小时受到1 点震慑值。</p>",
+      "potency": {
+        "0": "飞行速度+5 米",
+        "1": "判定飞行负重时力量+1"
+      }
     },
     "jjy1yKkgFCMusIYv": {
       "name": "消音器",
@@ -2597,17 +2800,23 @@
         "dGszwPBztayK1LnZ": {
           "name": "无上权威"
         }
-      }
+      },
+      "description": "<p>你拥有维护帝国安全的至高权威。在对带有帝国（<a class=\"keyword\">IMPERIUM</a>）关键词的角色进行魅力技能检定时，你可获得双倍等级奖励骰。</p>"
     },
     "mnIlYQgkBxakPumK": {
-      "name": "修女会动力甲"
+      "name": "修女会动力甲",
+      "description": "<p>专为战斗修女打造的专属甲胄，经由宗教狂热祝圣与净化，可同时庇护穿戴者抵御异端与恶魔。</p>"
     },
     "mw8BHTZftejjfcLn": {
       "name": "工业钝击武器",
       "description": "<p>由采矿、冶炼、建造等重工业工具改造而成，原本用于拧转、钳夹、劈裂塑钢板材，用作武器时，对血肉之躯杀伤力极强。</p>"
     },
     "n0bj5UJjgglDzFcB": {
-      "name": "惩戒"
+      "name": "惩戒",
+      "description": "<p>你将毁灭性能量以意志凝聚，召唤原始灵能箭矢，将敌人轰成灰烬。选择范围内一名敌人，进行对抗其防御值的灵能精通（意志）检定。成功则目标受到[[/r 1d3]] 致命伤。</p>",
+      "potency": {
+        "0": "致命伤+1"
+      }
     },
     "nAMJf2unu1HOzohk": {
       "name": "信仰之盾",
@@ -2654,7 +2863,8 @@
       }
     },
     "nvDahP9Q6rty5gAh": {
-      "name": "弹药带"
+      "name": "弹药带",
+      "description": "<p>效果：额外携带2 点弹药。</p>"
     },
     "o7nRzeQ6AuBCbLgq": {
       "name": "重开脑壳",
@@ -2662,7 +2872,8 @@
         "d9vnwFiQAtTxe1HM": {
           "name": "重开脑壳"
         }
-      }
+      },
+      "description": "<p>重开脑壳的效果无法预测，兽人头骨与大脑会被精金钢板与各类废料电路或异形科技替换。</p><p>效果：每局开始时掷[[/r 1d3]]，智力属性提升该结果。你可以花费1 点怒火重掷该[[/r 1d3]]。GM 可在可能导致改造件故障的情况下强制重掷。</p><p>[[/r 1d3]]</p>"
     },
     "oCFca0vTYRuxndzP": {
       "name": "机械触须",
@@ -2682,7 +2893,7 @@
     },
     "oHW9J4PCVhmKbM3z": {
       "name": "行商浪人",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EbO1hblHN7fLYFEr]{行商浪人王朝}</p>",
+      "description": "<p>持有贸易特许状的人，获权在帝国疆域之外探索、征服与贸易，拓展帝皇的疆域。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.EbO1hblHN7fLYFEr]{行商浪人王朝}</p>",
       "effects": {
         "0FQ7kD16RF0szMKs": {
           "name": "财富值"
@@ -2700,16 +2911,20 @@
     },
     "oIHSFm0K5bAMjIvi": {
       "name": "痛觉钝化",
-      "description": "<p>效果：你以意志钝化他人（或自己）的痛觉。本能力生效期间，目标所受所有震慑值</p><p>威能等级增幅：</p><p>• [1] 震慑值再-1</p><p>• [3] 目标所受所有承伤值-1</p>",
+      "description": "<p>你以意志钝化他人（或自己）的痛觉。本能力生效期间，目标所受所有震慑值-1。</p>",
       "effects": {
         "mjpmOSxaetFoX4O3": {
           "name": "痛觉钝化"
         }
+      },
+      "potency": {
+        "0": "震慑值再-1",
+        "1": "目标所受所有承伤值-1"
       }
     },
     "oNSe7G9pJIHehwhI": {
       "name": "混沌",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.bCt0kpLE8Jvs7zE4]{混沌}</p>",
+      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.bCt0kpLE8Jvs7zE4]{混沌}诸神的势力与信徒。</p>",
       "effects": {
         "Dam5Ib7M1Sm8hqKy": {
           "name": "财富值"
@@ -2730,11 +2945,11 @@
     },
     "oRacqcA852UWTSP6": {
       "name": "来自阴影",
-      "description": "<p>You are adept at exploiting any form of concealment. Whenever a @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.DgdJVyLgsx5KYHzd#vision-penalties]{Vision Penalty} or @UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#cover]{掩体} impose a penalty on someone trying to attack or detect you, the penalty is increased by +Rank DN.</p>"
+      "description": "<p>你擅长利用一切形式的隐蔽手段。每当视野惩罚（Vision Penalty）（第191 页）或@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#cover]{掩体}（Cover）（第181 页）对试图攻击或侦测你的对象施加减值时，该减值会额外增加等同于等级（Rank）的难度骰（DN）。</p><p>相关条目：@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.DgdJVyLgsx5KYHzd#vision-penalties]{Vision Penalty}</p>"
     },
     "oVPeTKFG3XJG7bKv": {
       "name": "修女会",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.ieb61xRPnBG0ISbU]{修女会}</p><p></p>",
+      "description": "<p>由虔信善战的修女组成的教派，隶属于帝国国教，发动信仰之战以践行神皇意志。</p><p>相关条目：@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.ieb61xRPnBG0ISbU]{修女会}</p>",
       "effects": {
         "mNXoeZh2lPZSPNEU": {
           "name": "信念"
@@ -2762,11 +2977,15 @@
     },
     "osDMPEt7SXTRS7bS": {
       "name": "闪光爆震",
-      "description": "<p>效果：你将亚空间能量如鞭般抽响，制造炫目闪光与尖锐爆鸣。范围内所有生物需通过难度3 坚韧检定，否则受到1 点震慑值并失明1 回合。威能等级增幅：</p><p>• [1] 震慑值+1</p><p>• [2] 范围+5 米</p>",
+      "description": "<p>你将亚空间能量如鞭般抽响，制造炫目闪光与尖锐爆鸣。范围内所有生物需通过难度3 坚韧检定，否则受到1 点震慑值并失明1 回合。</p>",
       "effects": {
         "MtUdrFMfDxVjajju": {
           "name": "失明"
         }
+      },
+      "potency": {
+        "0": "震慑值+1",
+        "1": "范围+5 米"
       }
     },
     "ou5uaQPlJCuhNlQS": {
@@ -2775,11 +2994,12 @@
         "gvvkwo4JmoXaBY6Z": {
           "name": "工匠之道"
         }
-      }
+      },
+      "description": "<p>你投身雕塑、绘画或写作等美学追求，用一生时间学习灵族（<a class=\"keyword\">AELDARI</a>）文化的美感。与灵族（AELDARI）关键词相关的学识（智力）检定（Scholar (Int) Tests）获得双倍等级奖励骰。</p>"
     },
     "ox4kbeKwe9jd5MbL": {
       "name": "审判庭",
-      "description": "<p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.gSDd5UdCuKTvfRdj]{审判庭}</p>",
+      "description": "<p>被赋予无上权力的秘密组织，对抗帝国最致命的威胁——异端、异形与恶魔。</p><p>@UUID[Compendium.wng-core.journals.JournalEntry.Girbd971EjPMBF75.JournalEntryPage.gSDd5UdCuKTvfRdj]{审判庭}</p>",
       "effects": {
         "IFbOYodLbu3GaBo4": {
           "name": "毅力"
@@ -2796,7 +3016,7 @@
       }
     },
     "oxq1VCaOv6UfmNPo": {
-      "description": "<p>Each of the diverse planets of the Imperium owe a tithe of warriors to the Emperor to fight His holy wars. The tremendous variety of planets — from jungle-covered Death Worlds to honourable industrial worlds — mean that every planetary Regiment is vastly different in training, technique, and equipment.</p><p><strong>Examples</strong>: @UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.Vixv979UnRtg9QhA]{星界军}</p>"
+      "description": "<p>帝国的万千星球都需向帝皇上缴战士作为什一税，投身圣战。从丛林死亡世界到荣耀工业世界，环境迥异的星球造就了训练、战术与装备截然不同的行星兵团。</p><p>示例：参见第61 页</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.Vixv979UnRtg9QhA]{星界军}</p>"
     },
     "oxwKyci66Z5XW78J": {
       "name": "幻影形态",
@@ -2804,6 +3024,12 @@
         "imq3U6FhgZfRQKfj": {
           "name": "幻影形态"
         }
+      },
+      "description": "<p>你周身光线变暗，躯体化为缥缈幻影。</p><p>维持期间，你可自由穿过任何固体，但速度减半。你成为相位化幻影，能看见现实也能被看见，但无法以任何方式物理互动。</p><p>幻影形态对精神负担极大：每维持1 回合，你受到1 点震慑值。</p><p>若你在危险环境中解除形态，立刻承受对应后果；若在固体中解除形态，出现在物体旁随机空位，并受到[[/r 1d6]] 致命伤。</p>",
+      "potency": {
+        "0": "速度恢复正常",
+        "1": "你的声音可以被听见",
+        "2": "可使用全回合动作与物体互动"
       }
     },
     "p42CwuqBal2u2iLw": {
@@ -2826,14 +3052,23 @@
     },
     "pITmVVUIbdcsigzp": {
       "name": "幻影擒握",
-      "description": "<p>效果：你在范围内显现一双无形的幻影之手。通过适当动作，你可用这双手完成各类操作：按按钮、开关门、拔手榴弹插销等，但必须能看见目标。执行这些操作时，幻影擒握的力量与敏捷等同于你的意志。</p><p>幻影擒握不能用于攻击，但GM 可允许你使用等同于意志的骰池进行互动攻击。威能等级增幅：</p><p>• *[1] 激活动作降为任一动作</p><p>• [1] 范围+10 米</p>"
+      "description": "<p>你在范围内显现一双无形的幻影之手。通过适当动作，你可用这双手完成各类操作：按按钮、开关门、拔手榴弹插销等，但必须能看见目标。执行这些操作时，幻影擒握的力量与敏捷等同于你的意志。</p><p>幻影擒握不能用于攻击，但GM 可允许你使用等同于意志的骰池进行互动攻击。</p>",
+      "potency": {
+        "0": "激活动作降为任一动作",
+        "1": "范围+10 米"
+      }
     },
     "piwPtkisOSeJ47HV": {
       "name": "重型爆弹手枪",
       "description": "<p>这种巨型手枪专为原铸阿斯塔特宽大的手掌锻造，在尺寸与毁灭力上远超其他手枪。</p>"
     },
     "pl0oAW4UVcNcIjyM": {
-      "name": "灵魂枯萎"
+      "name": "灵魂枯萎",
+      "description": "<p>你在敌人附近打开一道微小的亚空间裂隙，抽干其灵魂的生命能量。目标受到[[/r 1d3]] 致命伤，并必须进行难度3 腐化检定。</p>",
+      "potency": {
+        "0": "致命伤+1",
+        "1": "射程+10 米"
+      }
     },
     "qLdjDfKqbzVzU0t7": {
       "name": "虚空服",
@@ -2841,11 +3076,15 @@
     },
     "qPAsmaoh7YuxMAbt": {
       "name": "强化/ 汲能",
-      "description": "<p>效果：你借助凯恩的青睐，强化盟友战力或削弱敌人。激活后选择一项：（1）强化：你引导凯恩的部分技艺强化盟友战斗能力。维持期间，你与5 米内盟友格斗（格斗）检定+1 奖励骰。</p><p>（2）汲能：你借凯恩的愤怒与轻蔑压制敌人战斗技巧。以范围内一名敌人为中心，6米爆炸范围；维持期间，区域内敌人格斗检定难度+1。</p><p>威能等级增幅：</p><p>• [2] 强化：格斗奖励骰再+1</p><p>• [2] 汲能：格斗检定难度再+1</p>"
+      "description": "<p>你借助凯恩的青睐，强化盟友战力或削弱敌人。激活后选择一项：（1）强化：你引导凯恩的部分技艺强化盟友战斗能力。维持期间，你与5 米内盟友格斗（格斗）检定+1 奖励骰。</p><p>（2）汲能：你借凯恩的愤怒与轻蔑压制敌人战斗技巧。以范围内一名敌人为中心，6米爆炸范围；维持期间，区域内敌人格斗检定难度+1。</p>",
+      "potency": {
+        "0": "强化：格斗奖励骰再+1",
+        "1": "汲能：格斗检定难度再+1"
+      }
     },
     "qZ1MhJjRIuxJxEF7": {
       "name": "破除法术",
-      "description": "<p>激活动作：动作*</p><p>效果：你可以瓦解其他灵能者操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p><p>关键词：<a class=\"keyword\">PSYKER</a></p>"
+      "description": "<p>你可以瓦解其他灵能者（<a class=\"keyword\">PSYKER</a>）操控亚空间的尝试。所有拥有[灵能者]关键词的角色，均可尝试阻止范围内某道灵能激活，或中止一道已生效的维持/计时灵能。你必须意识到对方正在使用灵能，才能发动破除巫法。</p><p>破除巫法的难度值= 2 + 目标灵能的难度值。若目标灵能通过卓越标识灵活调整获得威能等级增幅，每调整1 个卓越标识，难度值额外+1。</p><p>破除巫法成功后，目标灵能激活失败或立刻中止。*与普通动作不同，本能力可在你的行动轮之前发动以阻绝灵能，但会消耗你本回合的战斗动作。若本回合已使用动作，则无法发动破除巫法。</p>"
     },
     "qhqf57yrQxTkzhxE": {
       "name": "决斗握把",
@@ -2857,7 +3096,8 @@
       }
     },
     "qmUc5FbAHdWMmzPJ": {
-      "name": "雷霆锤"
+      "name": "雷霆锤",
+      "description": "<p>阿斯塔特修会的终极近战武器。雷锤的一击足以粉碎护甲，将下方的血肉熔为烂泥。</p><p>动力武器（POWERWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度关键词</p><p>拜死教动力</p><p>刃</p><p>(力量</p>"
     },
     "qnFSOCg0b29eWJBz": {
       "name": "破甲",
@@ -2907,7 +3147,11 @@
     },
     "rLmWz3gH7TBmf5IH": {
       "name": "异界之声",
-      "description": "<p>效果：你将亚空间的嘈杂声响塑造成工具，让幽灵般的话语或音效从视线与范围内的地点或物体中传出。</p><p>这些声音带有回音般的异界质感，音量不超过正常交谈语气。通常用于恫吓或干扰，也可向远处传递信息，但这种通讯单向且诡异。</p><p>威能等级增幅：</p><p>• [1] 范围+25 米</p><p>• *[2] 音量提升至呼喊级别</p>"
+      "description": "<p>你将亚空间的嘈杂声响塑造成工具，让幽灵般的话语或音效从视线与范围内的地点或物体中传出。</p><p>这些声音带有回音般的异界质感，音量不超过正常交谈语气。通常用于恫吓或干扰，也可向远处传递信息，但这种通讯单向且诡异。</p>",
+      "potency": {
+        "0": "范围+25 米",
+        "1": "音量提升至呼喊级别"
+      }
     },
     "rLoEsFNuUohfkuou": {
       "name": "热熔"
@@ -2922,11 +3166,19 @@
       }
     },
     "rWQj4yseWbT0ffSf": {
-      "name": "加速/ 束缚",
-      "description": "<p>效果：你扭曲时间本身，短暂改变战场上少数个体的时间流。激活后选择一项：（1）加速：你改变自己与盟友的时间流，使其行动迅捷如鬼魅。维持期间，你与5 米内盟友每回合可额外进行一次移动。</p><p>（2）束缚：你改变敌人的时间流，使其行动如同深陷深水。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人移动视为@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#difficult-terrain]{困难地形}。威能等级增幅：</p><p>• [2] 加速：效果半径扩大至10 米</p><p>• [2] 束缚：范围提升至10 米爆炸</p>"
+      "name": "加速 / 束缚",
+      "description": "<p>效果：你扭曲时间本身，短暂改变战场上少数个体的时间流。激活后选择一项：（1）加速：你改变自己与盟友的时间流，使其行动迅捷如鬼魅。维持期间，你与5 米内盟友每回合可额外进行一次移动。</p><p>（2）束缚：你改变敌人的时间流，使其行动如同深陷深水。以范围内一名敌人为中心，6 米爆炸范围；维持期间，区域内敌人移动视为@UUID[JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#difficult-terrain]{困难地形}。</p>",
+      "potency": {
+        "0": "加速：效果半径扩大至10 米",
+        "1": "束缚：范围提升至10 米爆炸"
+      }
     },
     "rYplUAtrDHaGrsZW": {
-      "name": "心灵感应"
+      "name": "心灵感应",
+      "description": "<p>你以心智伸出触手，与他人链接，仅凭意念交流。你无需视线瞄准，除专门抵御灵能入侵的障碍外，无任何障碍物能阻断通讯。你无需知晓范围内是否有目标，可直接用心灵感应联系最近目标。激活后通讯持续至你终止。若目标强行断开链接，需通过难度3 意志检定，成功后你受到[[/r 1d3]] 震慑值。</p><p>你也可用心灵感应窃听而非交流，并随时选择“说话”。目标可通过警觉（智力）检定（难度等于你的灵能精通骰池）察觉链接异常。</p><p>心灵感应仅读取表层活跃思绪，无法窥探秘密，除非目标正在主动回想。若与多目标通讯，你成为通讯中枢，所有目标可通过你互相“听见”。作为中枢消耗心神巨大，每维持20 分钟受到1 点震慑值。</p><p>维持期间无法恢复震慑值。</p>",
+      "potency": {
+        "0": "射程×10"
+      }
     },
     "rgcz2ZC60MEM8mao": {
       "name": "链锯剑",
@@ -2970,11 +3222,16 @@
         "RK8fP9Jc0Q94s6Qm": {
           "name": "水手之道"
         }
-      }
+      },
+      "description": "<p>你投身星际舰船，学会以精准操控与机动性航行虚空，与所驾驶的任何载具融为一体。-驾驶带有灵族（<a class=\"keyword\">AELDARI</a>）关键词载具的驾驶（敏捷）检定（Pilot (A) Tests）获得双倍等级奖励骰。</p>"
     },
     "sNtFVD9vHeZmrRO4": {
       "name": "悬浮",
-      "description": "<p>效果：你以意志挣脱重力束缚。可以自由漂浮，缓慢升降（速度的1/2），但无法真正飞行，其他方向仍需依靠其他方式移动。本能力可用于抵消坠落伤害。</p><p>威能等级增幅：</p><p>• *[1] 可按正常速度升降</p><p>• [2] 可影响5 米内一名自愿生物，由你控制其垂直移动</p>"
+      "description": "<p>你以意志挣脱重力束缚。可以自由漂浮，缓慢升降（速度的1/2），但无法真正飞行，其他方向仍需依靠其他方式移动。本能力可用于抵消坠落伤害。</p>",
+      "potency": {
+        "0": "可按正常速度升降",
+        "1": "可影响5 米内一名自愿生物，由你控制其垂直移动"
+      }
     },
     "sOuOMmWohMfOEFJv": {
       "name": "义体改造",
@@ -3008,15 +3265,24 @@
     },
     "t7MKkal7xPl9LSO4": {
       "name": "灵物占卜",
-      "description": "<p>效果：强烈情绪会在永恒的亚空间线团上留下痕迹。敞开心智，你便能接收地点或物体上残留的过往灵能回声。</p><p>使用此能力，你能瞥见区域内曾发生强烈情绪爆发的过往幻象。最初你只能感知情绪残影：如杀意的铁腥、悔恨的腐臭。维持越久，信息越多。感知范围以自身为中心、10 米半径球体：1 小时：模糊感知情绪爆发前后的事件，人影朦胧、声音模糊6 小时：清晰感知范围内事件12 小时：深刻理解事件，可向GM 询问一个相关问题</p><p>你也可以对接触的物体使用，效果相同，但范围减半且以物体为中心。威能等级增幅：</p><p>• [1] 可将幻象分享给范围内盟友</p><p>• [2] 灵能范围翻倍</p><p>• [2] 幻象显现时间减半</p>"
+      "description": "<p>强烈情绪会在永恒的亚空间线团上留下痕迹。敞开心智，你便能接收地点或物体上残留的过往灵能回声。</p><p>使用此能力，你能瞥见区域内曾发生强烈情绪爆发的过往幻象。最初你只能感知情绪残影：如杀意的铁腥、悔恨的腐臭。维持越久，信息越多。感知范围以自身为中心、10 米半径球体：1 小时：模糊感知情绪爆发前后的事件，人影朦胧、声音模糊6 小时：清晰感知范围内事件12 小时：深刻理解事件，可向GM 询问一个相关问题</p><p>你也可以对接触的物体使用，效果相同，但范围减半且以物体为中心。</p>",
+      "potency": {
+        "0": "可将幻象分享给范围内盟友",
+        "1": "灵能范围翻倍",
+        "2": "幻象显现时间减半"
+      }
     },
     "tdDqvp9ksNmR4Iwb": {
       "name": "心智迷雾",
-      "description": "<p>效果：你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• *[2] 激活动作降为动作</p>",
+      "description": "<p>你侵入敌人心智，遮蔽其思绪、减慢认知、钝化神智。范围内所有敌人被朦胧与混乱笼罩，必须通过难度6 意志检定，否则立刻陷入妨碍（2）与蹒跚。</p><p>心智迷雾消耗心神巨大，每维持1 回合受到1 点震慑值。</p>",
       "effects": {
         "g81gZ9jQbZimqW0p": {
           "name": "心智迷雾"
         }
+      },
+      "potency": {
+        "0": "射程+10 米",
+        "1": "激活动作降为动作"
       }
     },
     "teAnMOnOqgQrfhho": {
@@ -3025,10 +3291,12 @@
         "HoQoF2OFDw2bq2TS": {
           "name": "不朽生机"
         }
-      }
+      },
+      "description": "<p>腐化之力维系你的生命，无论伤势多重、无论你多么渴望死亡都不会死。这种看似不朽的状态代价恐怖，腐化会不断索取。你与非自然恐怖的联结持续加深，几乎注定变为混沌卵。</p><p>效果：你无法死亡。每当你承受重创，获得[[/r 1d6]] 腐化点数。</p>"
     },
     "telJRS8B2dxA7ILp": {
-      "name": "喷火"
+      "name": "喷火器",
+      "description": "<p>结构粗暴简单：将粘稠的液态钷素推射出枪管，越过稳定的引信火舌。点燃的液态流体会黏附在一切接触的表面，融化血肉与塑钢。</p>"
     },
     "tmTD1fKwqxX32xS8": {
       "name": "腐蚀胆汁"
@@ -3064,11 +3332,16 @@
         "8Ij46lblBMH43Wgh": {
           "name": "觉醒之道"
         }
-      }
+      },
+      "description": "<p>你投入大量时间练习审视周遭，将心智向外聚焦，以此平静灵魂。警觉（智力）检定（Awareness (Int) Tests）获得等级奖励骰。</p>"
     },
     "uQKBlm3iW0GYDy83": {
       "name": "隐匿/揭示",
-      "description": "<p>效果：你以心智延伸，掌控阴影并按意志塑形。激活后选择一项效果：（1）隐匿：你收拢阴影如斗篷掩盖方位。维持期间，你与5 米内所有盟友防御值+1，潜行（敏捷）检定+1 奖励骰。</p><p>（2）揭示：你将范围内目标的阴影驱散，使其暴露。以范围内一名敌人为中心，产生6 米爆炸范围；维持期间，该区域内所有敌人无法因掩体获得防御或潜行加成。威能等级增幅：</p><p>• [3] 隐匿：防御+1、潜行奖励骰+1</p><p>• *[2] 揭示：范围提升至10 米爆炸</p>"
+      "description": "<p>你以心智延伸，掌控阴影并按意志塑形。激活后选择一项效果：（1）隐匿：你收拢阴影如斗篷掩盖方位。维持期间，你与5 米内所有盟友防御值+1，潜行（敏捷）检定+1 奖励骰。</p><p>（2）揭示：你将范围内目标的阴影驱散，使其暴露。以范围内一名敌人为中心，产生6 米爆炸范围；维持期间，该区域内所有敌人无法因掩体获得防御或潜行加成。</p>",
+      "potency": {
+        "0": "隐匿：防御+1、潜行奖励骰+1",
+        "1": "揭示：范围提升至10 米爆炸"
+      }
     },
     "ueTuXr4xkzevIL4X": {
       "name": "星镖手枪",
@@ -3079,10 +3352,15 @@
       "description": "<p>作为爆弹枪族中体型最为庞大的成员，这款重型武器的恐怖威力名副其实。凭借持续不断的凶猛火力，这些巨型枪械足以将重装步兵与轻型载具，彻底化为一堆无法辨认的焦黑残骸。</p>"
     },
     "v7JwPCMySiGtM0uy": {
-      "name": "占卜者凝视"
+      "name": "卜者凝视",
+      "description": "<p>你将心智远程投射，窥探范围内另一处的景象。你必须知晓目标地点，并大致了解方位；否则需花费10 分钟锁定。</p><p>维持卜者凝视时，你无法移动或行动，对自身周遭完全无知觉。卜者凝视极为消耗心神：每维持10 分钟，受到1 点震慑值，且维持期间无法恢复震慑。</p>",
+      "potency": {
+        "0": "范围×10"
+      }
     },
     "vJBgqIdvw1tG5toY": {
-      "name": "爆燃爆破枪"
+      "name": "爆燃爆破枪",
+      "description": "<p>来自远古时代的古老遗物，沃尔基武器发射聚焦的炼狱级热射光束，能从内部将敌人融化。</p><p>机械修会远程武器（ADEPTUSMECHANICUSRANGEDWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程短/中/长</p><p>射速特性价值</p><p>稀有度关键词</p><p>电弧手枪</p>"
     },
     "vZp4dj9eXhFcVwOB": {
       "name": "服饰",
@@ -3122,15 +3400,17 @@
       }
     },
     "wSJOv4Sre6LbqbBF": {
-      "name": "震击槌"
+      "name": "震击槌",
+      "description": "<p>法务庭的审判者与执法者使用这种带电的断骨警棍，用来击晕嫌疑人、驱散非法集会。</p><p>特殊近战武器（EXOTICMELEEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度</p><p>关键词</p><p>鞭（Whip）(力量</p><p>剧痛</p>"
     },
     "wU6zHX58UoGKcSRp": {
-      "name": "额外肢体（强壮手臂）",
+      "name": "强韧手臂",
       "effects": {
         "6BxRro2eDjFE8Ht0": {
           "name": "额外肢体（强壮手臂）"
         }
-      }
+      },
+      "description": "<p>你可以像使用惯用手一样灵活运用这条手臂。效果：可使用该手臂进行多重攻击或多重动作，并可忽略这些动作的首次+ 2DN 惩罚。</p>"
     },
     "wZFIPf5OaMDPNHid": {
       "name": "瓦尔之心",
@@ -3162,14 +3442,16 @@
         "NER5Rd7uOEm4QEl3": {
           "name": "深陷鏖战"
         }
-      }
+      },
+      "description": "<p>每有一名盟友与你一同围攻同一个目标，你在近战攻击检定中便获得+等级（Rank）的奖励骰</p>"
     },
     "xlS9J5LEJMDAqjFQ": {
       "name": "动力拳",
       "description": "<p>沉重的机械拳套内部藏有力场发生器，将拳锋包裹在能量之中，让穿戴者能像撕裂纸片一般撕碎陶钢与精金甲板。</p>"
     },
     "xvMyh3BqJSjVuyE0": {
-      "name": "微光盾"
+      "name": "微光盾",
+      "description": "<p>灵族工艺的巅峰之作。辉光盾投射的闪烁力场不仅庇护穿戴者，也能守护附近盟友。所有在微光盾5 米内的盟友获得力场（Power Field）特性，可进行毅力检定抵御致命伤。</p>"
     },
     "xw3yHvVq0OUNvTeF": {
       "name": "长官小心！",
@@ -3177,29 +3459,37 @@
         "X2CKmwkG325AnDvM": {
           "name": "长官小心！"
         }
-      }
+      },
+      "description": "<p>你早已接受过舍身救友的训练。每场战斗中，你可以用一次反应动作（Reflexive Action），移动至多自身速度一半，去为受攻击的盟友挡下伤害。此时攻击者将改为对你的韧性（Resilience）进行判定，可能对你造成承伤（Wounds）。</p><p>在计算此次伤害时，韧性将获得+等级（Rank）的加成。</p>"
     },
     "y1M2pnCq0WahubRE": {
       "name": "粉碎",
-      "description": "<p>激活动作：动作</p><p>效果：你用无形之力钳制敌人，并不断收紧将其碾碎。成功激活后，目标受到10+1 额外伤害骰伤害，且必须通过难度5 力量或意志检定（自选），否则陷入束缚。</p><p>陷入束缚的目标，回合内只能以全回合动作进行力量或意志检定尝试挣脱。若目标未能逃脱，你维持能力期间，它在你每回合开始时额外受到10+1 额外伤害骰伤害。</p><p>威能等级增幅：</p><p>• [2] 力量或意志检定难度+1</p><p>• [3] 额外伤害骰+1（提升每回合持续伤害）</p>",
+      "description": "<p>你用无形之力钳制敌人，并不断收紧将其碾碎。成功激活后，目标受到10+1 额外伤害骰伤害，且必须通过难度5 力量或意志检定（自选），否则陷入束缚。</p><p>陷入束缚的目标，回合内只能以全回合动作进行力量或意志检定尝试挣脱。若目标未能逃脱，你维持能力期间，它在你每回合开始时额外受到10+1 额外伤害骰伤害。</p>",
       "effects": {
         "cUYZjppvMxlfgddH": {
           "name": "束缚"
         }
+      },
+      "potency": {
+        "0": "额外伤害骰+1（提升每回合持续伤害）",
+        "1": "力量或意志检定难度+1"
       }
     },
     "y8C2bw94yuEdXhvw": {
-      "name": "天罚破魔锤"
+      "name": "天罚破魔锤",
+      "description": "<p>由神秘的灰骑士中拥有灵能天赋的审判官所挥舞，这类沉重而威猛的武器以物理与灵能双重能量重击敌人。</p><p>灵能武器（FORCEWEAPONS）</p><p>名称伤害</p><p>额外伤害骰</p><p>穿甲值</p><p>射程特性价值</p><p>稀有度关键词</p><p>灵能法杖(力量</p>"
     },
     "yGdYJq6FWVgYE7GA": {
       "name": "动力剑",
       "description": "<p>专为声名显赫的英雄与功勋卓著的军官配备的稀有武器，剑刃上跳动的能量既是警告，也是对所有敌人的挑战。</p>"
     },
     "yZe3P1nI6QLhZdBf": {
-      "name": "额外肢体（头部）"
+      "name": "头颅",
+      "description": "<p>你的肩膀上长出一个与你面容相似的缩小头颅。效果：每场战役中，GM 可消耗1 点毁灭值，强制你进行一次信念检定（DN 5）。若失败，这个缩小头颅会尽其所能给你制造麻烦，例如说出最不合时宜的话、咬向伸出的援手、大喊暴露你的位置。</p>"
     },
     "yadYCYOWB1R89FaV": {
-      "name": "9-70 型工兵铲"
+      "name": "9-70 型掘壕工具",
+      "description": "<p>远非普通泥铲，此工具的复合材料刃口可破开最坚硬的夯土。效果：挖掘战壕、散兵坑与土制工事的时间减半。同时也是一件坚固的临时武器，无数星界军士兵均可作证。</p><p>价值：2</p>"
     },
     "yeeRcMImcpe5tkbr": {
       "name": "铁颚",
@@ -3242,7 +3532,12 @@
     },
     "z0yVCoSxjKpyDrXw": {
       "name": "恐惧",
-      "description": "<p>效果：你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。威能等级增幅：</p><p>• [1] 射程+10 米</p><p>• [2] 恐惧检定难度+1</p><p>• *[2] 激活动作降为任一动作</p>"
+      "description": "<p>你以心智延伸，从敌人潜意识中抽取潜藏恐惧，强行将其放大浮现。范围内所有敌人被对你和盟友的超自然恐惧笼罩，必须进行难度5 恐惧检定。</p>",
+      "potency": {
+        "0": "恐惧检定难度+1",
+        "1": "激活动作降为任一动作",
+        "2": "射程+10 米"
+      }
     },
     "z8tIAF58HbO2X0ho": {
       "name": "战斗霰弹枪",
@@ -3292,154 +3587,299 @@
       "description": "<p>替换常规弹匣的大型供弹鼓。</p><p>效果：可额外携带1 份弹药。</p>"
     },
     "1TbplwZV3WYZkQEk": {
-      "description": "<p>机械修会（ADEPTUS MECHANICUS）</p><p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
+      "description": "<p>机械神教信徒，以火星为根基的机械教派，为帝国提供先进科技，并守护其运作的神圣知识。</p>"
     },
     "4yENo806TiqYbPWA": {
-      "description": "<p>黑暗机械教（DARK MECHANICUM）</p><p>原机械神教信徒的叛徒与变节者，崇拜混沌、滥用禁忌科技、肆意创新，甚至犯下将恶魔与机械融合的滔天罪孽。</p>"
+      "description": "<p>原机械神教信徒的叛徒与变节者，崇拜混沌、滥用禁忌科技、肆意创新，甚至犯下将恶魔与机械融合的滔天罪孽。</p>"
     },
     "5oRJf2YMspBEFTGn": {
-      "description": "<p>克鲁特（KROOT）</p><p>擅长征战的异形种族，能通过吞噬其他生命掌控自身进化方向。</p>"
+      "description": "<p>擅长征战的异形种族，能通过吞噬其他生命掌控自身进化方向。</p>"
     },
     "8ClpaSxfFA9q6TMG": {
-      "description": "<p>基因窃取者教派（GENESTEALER CULT）</p><p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
+      "description": "<p>基因窃取者以生命周期感染其他生物，扭曲其心智与躯体，侍奉可怖的泰伦虫族，积蓄力量策划全面叛乱。被洗脑改造、崇拜基因窃取者教主的混血生物，被称作基因窃取者教徒。</p>"
     },
     "8amzbZgIpkHiXn3C": {
-      "description": "<p>风暴军（MILITARUM TEMPESTUS）</p><p>星界军下辖精锐特种作战部队。</p>"
+      "description": "<p>星界军下辖精锐特种作战部队。</p>"
     },
     "9ODd4iU4wN399EqI": {
-      "description": "<p>灵族（AELDARI）</p><p>古老的异形种族，其盛极一时的帝国曾横跨银河。天生具备灵能，</p>"
+      "description": "<p>古老的异形种族，其盛极一时的帝国曾横跨银河。天生具备灵能，寿命悠长，是人类帝国的宿敌。</p>"
     },
     "AIDhVkSIsCH9Jfbx": {
-      "description": "<p>帝国海航（AERONAUTICA IMPERIALIS）</p><p>隶属于帝国海军，负责帝国大气层内航空作战。</p>"
+      "description": "<p>隶属于帝国海军，负责帝国大气层内航空作战。</p>"
     },
     "BSkZI5bwVrdTEUGP": {
-      "description": "<p>纳垢（NURGLE）</p><p>混沌邪神之一，瘟疫之神，主宰疾病、腐朽与熵灭。</p>"
+      "description": "<p>混沌邪神之一，瘟疫之神，主宰疾病、腐朽与熵灭。</p>"
     },
     "CLNosYIpUPPODQ15": {
-      "description": "<p>帝国海军（NAVIS IMPERIALIS）</p><p>负责运作与使用虚空舰的帝国机构，运送星界军奔赴百万战场，并与帝国诸多太空敌人展开虚空作战。</p>"
+      "description": "<p>负责运作与使用虚空舰的帝国机构，运送星界军奔赴百万战场，并与帝国诸多太空敌人展开虚空作战。</p>"
     },
     "EJaustUbSPwcZBYu": {
-      "description": "<p>政委厅（OFFICIO PREFECTUS）</p><p>负责招募与训练政委的帝国机构。</p>"
+      "description": "<p>负责招募与训练政委的帝国机构。</p>"
     },
     "GPdnpJ0D9Nd2fozp": {
-      "description": "<p>太空死灵（NECRON）</p><p>亘古不朽的机械异形种族，沉睡万年之后再度苏醒，凭借远超其他活体种族的科技，试图重新征服银河。</p>"
+      "description": "<p>亘古不朽的机械异形种族，沉睡万年之后再度苏醒，凭借远超其他活体种族的科技，试图重新征服银河。</p>"
     },
     "J42hmCJz2eXOINI4": {
-      "description": "<p>丑角（HARLEQUIN）</p><p>欢笑之神西乐高(Cegorach)的神秘信徒，灵族丑角剧团游历银河，上演灵族历史的戏剧重现，并以致命效率介入战斗。</p>"
+      "description": "<p>欢笑之神西乐高(Cegorach)的神秘信徒，灵族丑角剧团游历银河，上演灵族历史的戏剧重现，并以致命效率介入战斗。</p>"
     },
     "KiNbJ09wqnmccwb0": {
-      "description": "<p>阿斯塔特修会（ADEPTUS ASTARTES）</p><p>星际战士，经基因改造的超人战士，无所畏惧。</p>"
+      "description": "<p>星际战士，经基因改造的超人战士，无所畏惧。</p>"
     },
     "QHHtVdn1chwzmxen": {
-      "description": "<p>死神军（YNNARI）</p><p>灵族新兴的宗教分支，致力于团结方舟灵族、黑暗灵族、丑角与流亡者。他们的终极使命是唤醒灵族死神因尼德(Ynnead)，击败饥渴女士，重夺银河主宰之位。</p>"
+      "description": "<p>灵族新兴的宗教分支，致力于团结方舟灵族、黑暗灵族、丑角与流亡者。他们的终极使命是唤醒灵族死神因尼德(Ynnead)，击败饥渴女士，重夺银河主宰之位。</p>"
     },
     "SQEgHsRqEIlQqU6b": {
-      "description": "<p>色孽（SLAANESH）</p><p>混沌邪神之一，纵欲之主——灵族称其为饥渴女士，主宰堕落、享乐与对极致完美的追逐。</p>"
+      "description": "<p>混沌邪神之一，纵欲之主——灵族称其为饥渴女士，主宰堕落、享乐与对极致完美的追逐。</p>"
     },
     "TleOqKjYft44AGSQ": {
-      "description": "<p>国教庭（ADEPTUS MINISTORUM）</p><p>帝国国教，宣扬并维系对神皇的崇拜，团结帝皇子民。</p>"
+      "description": "<p>帝国国教，宣扬并维系对神皇的崇拜，团结帝皇子民。</p>"
     },
     "TujuT6TkhTSvZJLF": {
-      "description": "<p>混沌（CHAOS）</p><p>混沌诸神的势力与信徒。</p>"
+      "description": "<p>混沌诸神的势力与信徒。</p>"
     },
     "VNDuTpYwjRCAF9Ta": {
-      "description": "<p>制图厅（ASTRA CARTOGRAPHICA）</p><p>行政庭下属机构，负责测绘浩瀚银河的广袤疆域。</p>"
+      "description": "<p>行政庭下属机构，负责测绘浩瀚银河的广袤疆域。</p>"
     },
     "Vf7SDGLw2rcDMTda": {
-      "description": "<p>兽人（ORK）</p><p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
+      "description": "<p>崇尚暴力、只为战争而生的残暴异形种族。</p>"
     },
     "WynBkEBsU3T6shtu": {
-      "description": "<p>修女会（ADEPTA SORORITAS）</p><p>由虔信善战的修女组成的教派，隶属于帝国国教，发动信仰之战以践行神皇意志。</p>"
+      "description": "<p>由虔信善战的修女组成的教派，隶属于帝国国教，发动信仰之战以践行神皇意志。</p>"
     },
     "XZ2U4oxYoLpDhdYv": {
-      "description": "<p>太空猿猴（JOKAERO）</p><p>形似猿猴的异形种族，拥有与生俱来的超凡科技天赋。</p>"
+      "description": "<p>形似猿猴的异形种族，拥有与生俱来的超凡科技天赋。</p>"
     },
     "ZToFj9VDNnmNnuEj": {
-      "description": "<p>灵能学院（SCHOLASTIA PSYKANA）</p><p>星语庭下辖机构，负责考核黑船送往泰拉的灵能者，并训练筛选出对帝国有用的人才。</p>"
+      "description": "<p>星语庭下辖机构，负责考核黑船送往泰拉的灵能者，并训练筛选出对帝国有用的人才。</p>"
     },
     "aDPxxSPWTfKDgQDu": {
-      "description": "<p>审判庭（INQUISITION）</p><p>被赋予无上权力的秘密组织，对抗帝国最致命的威胁——异端、</p>"
+      "description": "<p>被赋予无上权力的秘密组织，对抗帝国最致命的威胁——异端、异形与恶魔。</p>"
     },
     "aUAMm5Mj7DUSCrFl": {
-      "description": "<p>泰伦虫族（TYRANID）</p><p>来自银河之外的群居异形种族，一心吞噬所有生命。它们演化出多种适应型生物形态（包括可怖的基因窃取者），受虫巢意志统御，目标单一且致命，使用污秽的生化武器作战。</p>"
+      "description": "<p>来自银河之外的群居异形种族，一心吞噬所有生命。它们演化出多种适应型生物形态（包括可怖的基因窃取者），受虫巢意志统御，目标单一且致命，使用污秽的生化武器作战。</p>"
     },
     "bYconzaxfxRNvSry": {
-      "description": "<p>刺客庭（OFFICIO ASSASSINORUM）</p><p>秘密训练人类顶尖刺客的帝国秘密机构。</p>"
+      "description": "<p>秘密训练人类顶尖刺客的帝国秘密机构。</p>"
     },
     "c1eM1YGFaqKckprQ": {
-      "description": "<p>人类帝国（IMPERIUM）</p><p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
+      "description": "<p>人类的浩瀚星际帝国，疆域横跨百万世界，由帝皇自神圣泰拉统领。</p>"
     },
     "d5Xy5zQcnIn6pDhw": {
-      "description": "<p>原铸（PRIMARIS）</p><p>新一代超人类星际战士，实力远超阿斯塔特修会的前辈。</p>"
+      "description": "<p>新一代超人类星际战士，实力远超阿斯塔特修会的前辈。</p>"
     },
     "dkAXAGFYHtZsYRfU": {
-      "description": "<p>骑士（QUESTOR MECHANICUS）</p><p>高哥特语中对骑士机甲的称呼。这些古老机甲镇守帝国的骑士世界，单台骑士凭借传承万年的战斗知识，便能扭转战局。</p>"
+      "description": "<p>高哥特语中对骑士机甲的称呼。这些古老机甲镇守帝国的骑士世界，单台骑士凭借传承万年的战斗知识，便能扭转战局。</p>"
     },
     "eeSvJvzZBjQvtZq0": {
-      "description": "<p>恶魔（DAEMON）</p><p>诞生于亚空间的扭曲造物，由亚空间能量构成，被视作混沌邪神的爪牙。</p>"
+      "description": "<p>诞生于亚空间的扭曲造物，由亚空间能量构成，被视作混沌邪神的爪牙。</p>"
     },
     "fCWW0sRdowURgnyL": {
-      "description": "<p>野兽（BEAST）</p><p>不具备人类自我意识与高等智慧的低智生物。</p>"
+      "description": "<p>不具备人类自我意识与高等智慧的低智生物。</p>"
     },
     "fR1jOMfYimktU1bl": {
-      "description": "<p>奸奇（TZEENTCH）</p><p>混沌邪神之一，万变之主，主宰命运、野心与巫术。</p>"
+      "description": "<p>混沌邪神之一，万变之主，主宰命运、野心与巫术。</p>"
     },
     "hJVifByFUI3hWClE": {
-      "description": "<p>星界军辅助军（MILITARUM AUXILLA）</p><p>星界军下辖部队，由亚人组成。</p>"
+      "description": "<p>星界军下辖部队，由亚人组成。</p>"
     },
     "jNCYSarOX5DGsd8S": {
-      "description": "<p>护教军（SKITARII）</p><p>经过高度机械改造的人类，是机械神教誓死效忠的机械化军队。</p>"
+      "description": "<p>经过高度机械改造的人类，是机械神教誓死效忠的机械化军队。</p>"
     },
     "kZUQtnE0gqH81t98": {
-      "description": "<p>异端（HERETIC）</p><p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
+      "description": "<p>犯下罪孽、亵渎神明，或背叛帝皇光辉的人，被称作异端。</p>"
     },
     "l5jukesLuUb0UIbT": {
-      "description": "<p>黑暗灵族（DRUKHARI）</p><p>残忍堕落的“黑暗灵族”，彻底沉溺于自身无尽享乐欲的灵族。自灵族陨落以来，他们藏身于网道都市科摩罗(Commorragh)，靠吸食无数奴隶遭受苦难时散发出的灵能维系扭曲的灵魂。</p>"
+      "description": "<p>残忍堕落的“黑暗灵族”，彻底沉溺于自身无尽享乐欲的灵族。自灵族陨落以来，他们藏身于网道都市科摩罗(Commorragh)，靠吸食无数奴隶遭受苦难时散发出的灵能维系扭曲的灵魂。</p>"
     },
     "lcgeFO2YjCbkJJtn": {
-      "description": "<p>魂石构装体（WRAITH CONSTRUCT）</p><p>每位方舟灵族都携有魂石，灵魂消散时会被其捕获，免遭饥渴女士吞噬。魂石可嵌入灵骨科技，以灵族灵魂的初生灵能驱动。魂石构装体是以魂石供能的人造躯体，让灵族死后得以延续存在。</p>"
+      "description": "<p>每位方舟灵族都携有魂石，灵魂消散时会被其捕获，免遭饥渴女士吞噬。魂石可嵌入灵骨科技，以灵族灵魂的初生灵能驱动。魂石构装体是以魂石供能的人造躯体，让灵族死后得以延续存在。</p>"
     },
     "mqwRRs7PGybjDZRj": {
-      "description": "<p>恐虐（KHORNE）</p><p>混沌邪神之一，血神，主宰暴力、杀戮与暴行。</p>"
+      "description": "<p>混沌邪神之一，血神，主宰暴力、杀戮与暴行。</p>"
     },
     "mwUwIIpDYKgOcXgN": {
-      "description": "<p>方舟灵族（ASURYANI）</p><p>灵族对居住在方舟世界、恪守戒律的族人的称呼。</p>"
+      "description": "<p>灵族对居住在方舟世界、恪守戒律的族人的称呼。</p>"
     },
     "q3m2xbmCFfUEPTMb": {
-      "description": "<p>机仆（SERVITOR）</p><p>人工智能，即可憎的智能，是机械神教的禁忌之罪。教团制造的诸多机械仆从，皆以生物大脑为核心，辅以神圣机械构造。</p>"
+      "description": "<p>人工智能，即可憎的智能，是机械神教的禁忌之罪。教团制造的诸多机械仆从，皆以生物大脑为核心，辅以神圣机械构造。</p>"
     },
     "qb0rybF2RrcWP7e9": {
-      "description": "<p>匪帮（SCUM）</p><p>活跃于其他阵营之外、游走于法律边缘的帝国底层渣滓。</p>"
+      "description": "<p>活跃于其他阵营之外、游走于法律边缘的帝国底层渣滓。</p>"
     },
     "ruFFhegKdhcMyLFr": {
-      "description": "<p>行商浪人（ROGUE TRADER）</p><p>持有贸易特许状的人，获权在帝国疆域之外探索、征服与贸易，拓展帝皇的疆域。</p>"
+      "description": "<p>持有贸易特许状的人，获权在帝国疆域之外探索、征服与贸易，拓展帝皇的疆域。</p>"
     },
     "sZ1aS0kdkGJhzlyy": {
-      "description": "<p>钛（T'AU）</p><p>年轻却科技先进的异形种族，钛帝国在银河东翼迅速扩张。</p>"
+      "description": "<p>年轻却科技先进的异形种族，钛帝国在银河东翼迅速扩张。</p>"
     },
     "uF7ttdXLt2Otla0b": {
-      "description": "<p>支派武士（ASPECT WARRIOR）</p><p>行走战士之道的方舟灵族，献身于战神凯恩的某一特定道途，被称作支派武士。</p>"
+      "description": "<p>行走战士之道的方舟灵族，献身于战神凯恩的某一特定道途，被称作支派武士。</p>"
     },
     "vrdG89pRrXMvl2VZ": {
-      "description": "<p>亚人（ABHUMAN）</p><p>智人的部分变异族群，如体格壮硕、身形高大且绝对忠诚的欧格林人(Ogryns)，因具备利用价值，被帝国部分区域授予公民身份，这些变种人被称作亚人。</p>"
+      "description": "<p>智人的部分变异族群，如体格壮硕、身形高大且绝对忠诚的欧格林人(Ogryns)，因具备利用价值，被帝国部分区域授予公民身份，这些变种人被称作亚人。</p>"
     },
     "xheKMxyCGB40zGiP": {
-      "description": "<p>导航者家族（NAVIS NOBILITE）</p><p>由合法人类变种人组成的古老贵族世家，全员天生拥有导航能力，能在变幻莫测的亚空间中指引虚空舰穿越星海。</p>"
+      "description": "<p>由合法人类变种人组成的古老贵族世家，全员天生拥有导航能力，能在变幻莫测的亚空间中指引虚空舰穿越星海。</p>"
     },
     "xmheh9BsPxK1eYk3": {
-      "description": "<p>星界军（ASTRA MILITARUM）</p><p>帝国规模最庞大的军事力量，由数十亿凡人组成。</p>"
+      "description": "<p>帝国规模最庞大的军事力量，由数十亿凡人组成。</p>"
     },
     "y2Dq93WvRNlY9vYS": {
-      "description": "<p>灵族海盗（ANHRATHE）</p><p>灵族对海盗的称呼，这些流亡者组成海盗团，在星海间劫掠。</p>"
+      "description": "<p>灵族对海盗的称呼，这些流亡者组成海盗团，在星海间劫掠。</p>"
     },
     "yp63szKuBXuWf9mc": {
-      "description": "<p>行政庭（ADEPTUS ADMINISTRATUM）</p><p>统御人类帝国的庞大官僚机构，负责记录档案、征收什一税、调配军备，以及无数其他文书事务。</p>"
+      "description": "<p>统御人类帝国的庞大官僚机构，负责记录档案、征收什一税、调配军备，以及无数其他文书事务。</p>"
     },
     "yxJN7jxjuXtslAgn": {
-      "description": "<p>星语庭（ADEPTUS ASTRA TELEPATHICA）</p><p>负责为帝国征召并训练灵能者的机构。</p>"
+      "description": "<p>负责为帝国征召并训练灵能者的机构。</p>"
     },
     "zEnKjOI5QgxbNM6w": {
-      "description": "<p>变种人（MUTANT）</p><p>因亚空间邪恶影响，偏离国教定义的纯净人类形态的人类，被称作变种人。</p>"
+      "description": "<p>因亚空间邪恶影响，偏离国教定义的纯净人类形态的人类，被称作变种人。</p>"
+    },
+    "4V1B69832DiYO0PD": {
+      "description": "<p>纪律严明而骄傲，极限战士的勇气在帝国动荡的历史中反复得到证明。他们的原体罗伯特·基里曼撰写了《阿斯塔特圣典》，极限战士正是其典范，以战术灵活性与战略克制作战。</p><p>战术多变《阿斯塔特圣典》的典范，极限战士以极致的灵活性作战，能将任何局势转化为自身优势。</p><p>·可以在一次检定中进行灵活调用（Shift）两回荣耀（Glory）。</p><p>奥特拉玛之傲（传统）帝国将极限战士视为阿斯塔特美德典范，每位战士都力求不负这份声誉：体魄强健，心智克制，是战术清晰、头脑冷静的人类守护者。</p><p>·你每次开局时拥有1 点愤怒点（Wrath Point），而非2 点。</p>"
+    },
+    "59DPdTnGLzqwnD2F": {
+      "description": "<p>被其他氏族视为\"不够兽人\"，血斧采用非正统的\"战术\"——诸如制定计划、运用策略，甚至与帝国交易以获取更优质的战争装备。</p><p>奖励：领导力（意志）检定（Leadership (Wil) Tests）与潜行（敏捷）检定（Stealth(A) Test）获得等级奖励骰</p>"
+    },
+    "7kKA6gq3OCYdkmoO": {
+      "description": "<p>医疗修会为除阿斯塔特修会外的所有军事分支提供医疗援助，治愈盟友的肉体与灵魂。</p>"
+    },
+    "9peM1a3bm0Y3hDCp": {
+      "description": "<p>该氏族生长\"牙\"（Teef）速度远超其他氏族，因此最为富有，得以享用最精良的食物和最炫目的武器——这些特质令它们无比自豪。</p><p>奖励：每个活动（session）结束时财富值+1。</p>"
+    },
+    "9xPkqWBMKhBRenxv": {
+      "description": "<p>狡诈的拾荒者，死颅们偷窃、掠夺或搜刮一切能到手的东西。以囤积闻名，比其他氏族更频繁地\"交易\"和改装装备。</p><p>奖励：科技（智力）检定（Tech (Int) Tests）与影响力检定（Influence Tests）获得等级奖励骰</p>"
+    },
+    "ClXO12xuPPE0HUC1": {
+      "description": "<p>归化修会与银河传教团（Missionarus Galaxia）合作，能将半异端的原始世界，转化为高声歌颂帝皇荣光的文明社会。她们的先知渗透进社会各处，私下传播帝皇圣言，煽动正义的起义。</p>"
+    },
+    "DwmdP3dFNE6ShEm1": {
+      "description": "<p>科摩罗的黑暗灵族涌向巫灵斗教的夜间竞技场，观赏致命杀戮表演，以此汲取养分。他们沉醉于暴力与痛苦的展演，为堕落的灵魂提供食粮。每个cult都以独特技巧、战斗药剂与武器上演华丽屠戮。</p><p>示例：纷争斗教、咒诅毒刃、猩红悲恸（Cult of Strife, Cult of the Cursed Blade, Cult of the Red Grief）</p>"
+    },
+    "Fu3XD3XXN8AoHDA9": {
+      "description": "<p>异形猎手</p><p>在银河的边境线上，他们与各类可憎的异形种族交锋，致力于在异星威胁危及人类之前，对其展开调查并予以肃清。他们的行动中，常常会与死亡守望（Deathwatch）星际战士并肩作战。</p><p>·精通一门异形语言，且在进行任何与已知异形相关的学识检定（Scholar）与调查检定（Investigation）时，获得+2 奖励骰。</p>"
+    },
+    "JzMiZceE9nfKMgjD": {
+      "description": "<p>海盗团是灵族海盗的集体，这群投机的太空海盗皆抛弃过往生活，投身冒险与享乐。海盗团以情谊与共同目标维系的松散组织，可吸纳方舟灵族与黑暗灵族成员。</p><p>示例：绿钢海盗团、伊瑞尔的诡谲掠夺者、阳焰兄弟会、虚空之龙（Greensteel Corsairs,Yriel’s Eldritch Raiders, Sunblitz Brotherhood, Void Dragons）</p>"
+    },
+    "LwKVIIhbafoIEGjp": {
+      "description": "<p>刻意保持原始状态，部落化的蛇咬们宁愿依靠厚皮也不穿人造护甲，为自己靠山吃山的能力感到自豪。</p><p>奖励：生存（意志）检定（Survival (Wil) Tests）获得双倍等级奖励骰</p>"
+    },
+    "OAYUCsmiP8fTK8Ib": {
+      "description": "<p>绝大多数黑暗灵族隶属于邪恶的阴谋团，一支支流窜的劫掠者与奴隶主，借由网道洗劫银河。每个阴谋团由拥有扭曲目标的执政官统领。</p><p>示例：黑心团、剔肉血颅、剧毒之舌、黑曜蔷薇（Black Heart, Flayed Skull, Poisoned Tongue, Obsidian Rose）</p>"
+    },
+    "SQrawGH3xkikvu0q": {
+      "description": "<p>战斗修女是国教军队，分为不同修会，各有其传统与战术。殉道圣女修会（Order of Our Martyred Lady）精通运用净化火焰来肃清仇敌，而基列德星系的圣盾修会则更擅长以坚不可摧的防御阵型迎击异端，并发起反击。</p>"
+    },
+    "SSn39MsMswMdkQf2": {
+      "description": "<p>该关键词可替换为你选择的任意其他关键词。绝大多数情况下，选择阵营关键词最为合适。请与游戏主持人及队友商议你的选择，确保契合游戏剧情设定。</p>"
+    },
+    "T3IDFgusrXOCuXpB": {
+      "description": "<p>机械神教占据诸多帝国星球，掠夺矿产资源，将星球表面改造为庞大互联的铸造厂群。每个铸造世界都有独特文化、崇拜欧姆弥赛亚的方式，以及专属的专精制造工艺。</p><p>示例：阿瓦克鲁斯(Avachrus)、火星(Mars)、瑞扎(Ryza)、钢球(Metalica)</p>"
+    },
+    "TXRdb9GJ55fjSODX": {
+      "description": "<p>崇拜混沌邪神者可能获赐混沌印记，是黑暗诸神恩宠的邪恶显现，标志着凡人成为混沌仆从。多数叛徒身上烙有混沌无分的八芒星印记，也有部分人专一崇拜某位邪神，获得专属印记。</p>"
+    },
+    "TsClLxC4Y6WaXQpq": {
+      "description": "<p>遗技修女是帝国最神圣圣物的守护者、营救者与保管者，确保圣器不会落入仇敌的污秽之手。她们以在回收上古遗物的圣战中展现的决心而闻名。</p><p>修女会职业位阶职业描述页码医护修女（Sister Hospitaller）兼具心灵与肉体治愈能力的战地医者战斗修女（Sister of Battle）怀揣狂热决心的苦修战士</p><p>修女会背景设定起源属性+1神圣感召：你追随帝国圣人的足迹，参与过朝圣、航行或战役。精神偶像将信仰推向了新高度。</p><p>决心值Resolve</p><p>复仇异端：你在一场残酷的异端袭击中幸存。巨大的牺牲让你浴火重生，而敌人的攻击，反倒让你对帝皇的信仰愈发坚定。</p>"
+    },
+    "UUGekRgJ71rMSyGV": {
+      "description": "<p>赋予行商浪人权柄的贸易特许状常世代传承，其家族的财富与影响力也随之累积。每个王朝都拥有截然不同的传承资源与需要捍卫的声誉。</p><p>示例：瓦罗尼乌斯(Varonius)、卡利西安(Kahlixian)、阿门加德(Armengarde)</p>"
+    },
+    "aHoBEH1OaCo8opVX": {
+      "description": "<p>混沌星际战士的叛变军团各自以不同方式崇拜混沌诸神，却皆是卑劣的叛徒。有的军团人数成千上万，有的则是由共同目标维系的小型战帮，散布于银河与恐怖的亚空间之中。</p><p>示例：黑色军团、死亡守卫、怀言者</p>"
+    },
+    "asRSLQC15YfyRtF3": {
+      "description": "<p>猎巫人</p><p>作为规模最大的修会，其使命是铲除帝国内部的敌人：变异者、叛乱分子、异端信徒与灵能者。他们监管着帝国的其他部门，在所有组织中肃清异见分子。其最常见的盟友，是国教的战斗修会——战斗修女会。</p><p>你可获得以下任一加成：</p><p>·抵御灵能力量的检定，获得+2 奖励骰</p><p>·腐化检定（Corruption Tests），获得+2 奖励骰</p>"
+    },
+    "eL1vf7e7Not8Kje8": {
+      "description": "<p>痴迷于速度，邪日们沉醉于引擎的咆哮、钷素的燃烧味，以及极速狂飙的快感。。奖励：速度+1；当乘坐载具并以最高速度移动时，所有检定获得等级奖励骰</p>"
+    },
+    "fvasDPet09tciRqr": {
+      "description": "<p>血伶人是精通酷刑与血肉改造技艺的黑暗灵族，常集结成秘社追寻扭曲目标，麾下簇拥着他们制造的畸形怪物。</p><p>示例：血肉先知（Prophets of Flesh）、黑暗信条（Dark Creed）、十二宫（Coven of Twelve）</p>"
+    },
+    "gzduE8kKkLPi14vS": {
+      "description": "<p>役仆修女负责促成帝国贵族间的外交联盟，确保封建社会的车轮朝着有益于帝皇的方向转动。她们以卧底身份为他人提供建议，在高层社会中拆解异端阴谋。</p>"
+    },
+    "n6YJvYT99ukt2Fxu": {
+      "description": "<p>方舟世界是如小型行星般巨大的灵骨虚空舰，居住着大量方舟灵族。每个方舟世界都有独特文化，由收纳逝者灵魂的无限回路供能。</p><p>示例：乌卡里(Ul-Khari)、艾达洛克(Alaitoc)、贝尔坦(Biel-Tan)、伊扬登(Iyanden)</p>"
+    },
+    "qbe0LR368fw37Ovz": {
+      "description": "<p>宣讲修女是语言学家与学者，她们研究并解读神圣与亵渎的古老经文。作为通讯专家，她们确保修女会的祷言与命令能被听见，并破译异形语言的讯息。</p>"
+    },
+    "01uJI9S9jFpVS1gw": {
+      "name": "灵能敏感",
+      "description": "<p>你可选择获得灵能者（<a class=\"keyword\">PSYKER</a>）关键词。</p>"
+    },
+    "0GfGFQi5aa39XAG3": {
+      "name": "情感炽烈",
+      "description": "<p>所有决心检定（Resolve Tests）的难度值（DN）+ 1。</p><p>若在涉及情感的场景中，未通过基于意志的检定，GM 将获得1 点毁灭点（Ruin）。</p>"
+    },
+    "5Z9C9z2KFraHemsb": {
+      "name": "兽人本色",
+      "description": "<p>所有威吓检定（Intimidation Tests）可获得1 枚奖励骰。</p>"
+    },
+    "IxTgoFgfdfsFyAb9": {
+      "name": "越大越强",
+      "description": "<p>以力量属性替代魅力属性，计算角色的影响力（Influence）。</p>"
+    },
+    "Q7XQjvvFaJda69od": {
+      "name": "星际战士植入体",
+      "description": "<p>免疫流血状态（Bleeding Condition）；若GM 认定合理，进行对22 种植入体相关检定时，可获得1 枚奖励骰（详见第75 页）。</p><p>相关条目：@UUID[JournalEntry.Girbd971EjPMBF75.JournalEntryPage.rnA6cw0aB2iieTwp#space-marine-implants]{22 implants}</p>"
+    },
+    "R76ZpKmhtUtJT0WL": {
+      "name": "荣耀战团",
+      "description": "<p>需服从战团长的命令，坚守所属战团的信仰与传统；决心（Resolve）属性+ 1。</p>"
+    },
+    "ZUUEMSGXTAC0AOR7": {
+      "name": "守护人类",
+      "description": "<p>对集群敌人发起的所有成功攻击，均可附加等同于等级的标识（Rank Icons）。</p>"
+    },
+    "iwx0e4VJJyiDOv9k": {
+      "name": "忠诚悲悯",
+      "description": "<p>对带有「帝国（<a class=\"keyword\">IMPERIUM</a>）」关键词的角色进行[医疗（智力）检定Medicae (Int) Test]时，获得双倍等级奖励骰。</p>"
+    },
+    "izHtSVbTI8lq9MOW": {
+      "name": "内部敌人内敌",
+      "description": "<p>对带有帝国（<a class=\"keyword\">IMPERIUM</a>）关键词的目标进行欺诈（魅力）检定（Deception (Fel) Tests）时，你获得双倍等级奖励骰。</p>"
+    },
+    "rI6KRxZ2pIHwB257": {
+      "name": "荣耀战团（原铸）",
+      "description": "<p>需服从战团长的命令，坚守所属战团的信仰与传统；决心属性+ 1；作为原铸阿斯塔特战士，可无视战团基因种子中的任何杂质，同时额外+ 3 承伤值（Wounds.）。</p>"
+    },
+    "xHaFIqsBGMhkXTDr": {
+      "name": "信仰之纯",
+      "description": "<p>你与15 米范围内的所有盟友，在腐化检定（Corruption Tests）中可获得等同于两倍等级奖励骰。</p><p>你在抵抗任何灵能（Psychic Power）效果的检定中，可获得等同于两倍等级奖励骰。</p>"
+    },
+    "Hif3ZGul8fonuLrP": {
+      "name": "方舟灵族灵能者",
+      "description": "<p>方舟灵族（<a class=\"keyword\">ASURYANI</a>）灵能已修炼亿万年，纪律严明；他们深知潜藏在灵能力量源头的危险。若你是拥有[方舟灵族]关键词的灵能，每次检定可重投1 颗触发异变的怒火骰一次。</p>"
+    },
+    "aa6WeGrfelRwvOle": {
+      "name": "灵族灵能者",
+      "description": "<p>灵族能感受极致的情感，他们的灵魂在亚空间中闪耀明亮。色孽贪婪地注视着每一个，等待纪律松懈的一刻，吞噬这个衰落种族的又一员。</p><p>若你是灵族且触发亚空间灾厄，必须投2d6；高点永远作为d66 的十位，低点作为个位。</p>"
+    },
+    "c0VRz0sqp0BNiLFu": {
+      "description": "<p>保护自身</p><p>加成：任何维修(Test mrepair)载具或武器的检定，获得+等级(Rank)奖励骰</p>"
+    },
+    "c3vDL5zHx7Do0clo": {
+      "description": "<p>立，便绝不溃散</p><p>加成：决心检定（Resolve Tests）获得+等级奖励骰</p>"
+    },
+    "z60MCiniyeizoiCz": {
+      "description": "<p>生存而战。</p><p>加成：生存（意志）检定（Survival (Wil) Tests）获得等级奖励骰</p>"
+    },
+    "FurpSeVFb0zgy4SI": {
+      "description": "<p>面罩的面容，都令人不寒而栗。</p><p>加成：威吓（意志）检定（(Wil)Tests）获得等级奖励骰</p>"
+    },
+    "m4TzzXebbbwyvaiE": {
+      "description": "<p>失在沙尘暴中。</p><p>加成：驾驶（敏捷）检定（Pilot(A) Tests）获得等级奖励骰</p>"
+    },
+    "MjidIjkWzz0APyZ3": {
+      "description": "<p>胜。</p><p>加成：毅力检定（Determination Tests）获得等级奖励骰</p>"
+    },
+    "zcQGGLpyO8lRDals": {
+      "description": "<p>视为荣耀，即便在永夜（Noctis送援军</p><p>加成：领导力（意志）检定（Leadership (Wil)Tests）获得等级奖励骰</p>"
     }
   }
 }
